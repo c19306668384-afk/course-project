@@ -1,0 +1,7 @@
+# 超过100MB的大文件使用 Git LFS 存储
+Conputer_basics/ispace/data/venv/Lib/site-packages/tensorflow/python/_pywrap_tensorflow_common.dll filter=lfs diff=lfs merge=lfs -text
+工程原理/工程原理-Multisim/NI_Circuit_Design_Suite_14_0.exe filter=lfs diff=lfs merge=lfs -text
+工程原理/电子电路入门终章--搭建电子称系统并校准1111.pptx filter=lfs diff=lfs merge=lfs -text
+robot_basis/陈丽婷、刘娅逸、王睿.zip filter=lfs diff=lfs merge=lfs -text
+robot_basis/陈丽婷、刘娅逸、王睿/项目期末汇报PPT.pptx filter=lfs diff=lfs merge=lfs -text
+量化工程分析/简单几何的漂浮稳定性.docx filter=lfs diff=lfs merge=lfs -text
