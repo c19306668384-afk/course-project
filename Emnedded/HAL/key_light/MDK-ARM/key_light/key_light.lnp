@@ -1,0 +1,28 @@
+--cpu=Cortex-M4.fp.sp
+"key_light\startup_stm32f411xe.o"
+"key_light\main.o"
+"key_light\gpio.o"
+"key_light\tim.o"
+"key_light\stm32f4xx_it.o"
+"key_light\stm32f4xx_hal_msp.o"
+"key_light\stm32f4xx_hal_tim.o"
+"key_light\stm32f4xx_hal_tim_ex.o"
+"key_light\stm32f4xx_hal_rcc.o"
+"key_light\stm32f4xx_hal_rcc_ex.o"
+"key_light\stm32f4xx_hal_flash.o"
+"key_light\stm32f4xx_hal_flash_ex.o"
+"key_light\stm32f4xx_hal_flash_ramfunc.o"
+"key_light\stm32f4xx_hal_gpio.o"
+"key_light\stm32f4xx_hal_dma_ex.o"
+"key_light\stm32f4xx_hal_dma.o"
+"key_light\stm32f4xx_hal_pwr.o"
+"key_light\stm32f4xx_hal_pwr_ex.o"
+"key_light\stm32f4xx_hal_cortex.o"
+"key_light\stm32f4xx_hal.o"
+"key_light\stm32f4xx_hal_exti.o"
+"key_light\system_stm32f4xx.o"
+"key_light\key.o"
+--strict --scatter "key_light\key_light.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "key_light.map" -o key_light\key_light.axf

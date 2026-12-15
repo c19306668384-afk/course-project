@@ -1,0 +1,12 @@
+free_411_uart\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/port.c
+free_411_uart\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+free_411_uart\port.o: E:\keil5\ARM\ARMCC\Bin\..\include\stddef.h
+free_411_uart\port.o: E:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+free_411_uart\port.o: ../Core/Inc/FreeRTOSConfig.h
+free_411_uart\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+free_411_uart\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+free_411_uart\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+free_411_uart\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+free_411_uart\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+free_411_uart\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+free_411_uart\port.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
