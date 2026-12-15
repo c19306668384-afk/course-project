@@ -1,0 +1,7 @@
+{
+  "name": "SmartFace Meeting Booking",
+  "description": "Intelligent meeting room booking system with face authentication.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
