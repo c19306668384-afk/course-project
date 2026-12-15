@@ -1,0 +1,28 @@
+创建数据库--example库
+CREATE database example;
+
+切换到example数据库
+use example；
+
+# 默认-用户名root，密码123456或12345678或root
+# 默认地址localhost:8080
+
+用户登录表--user表
+CREATE TABLE `example_user` (
+  `username` char(8) COLLATE utf8_unicode_ci NOT NULL,
+  `password` char(8) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `created_at` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`username`)
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
+
+测试详情表--info表
+CREATE TABLE `example_info` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `情绪状态` varchar(255) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `video_path` varchar(255) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `置信度` float DEFAULT NULL,
+  `执行时间` timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`)
+) ENGINE=MyISAM AUTO_INCREMENT=2 DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
