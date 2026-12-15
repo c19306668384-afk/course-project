@@ -1,0 +1,28 @@
+1. **安装依赖包**
+pip install flask flask-cors pymysql
+
+2. **创建数据库（云端，如要新建表及时与老师沟通）**
+默认会有两个表（所有权限）
+
+3. **配置数据库连接**
+编辑 `db_con.py` 中的数据库配置：
+db_config = {
+    'host': "47.106.222.181",
+    'user': "group1",    #（云端为小组名
+    'password': 'group1',#（云端为小组名
+    'database': 'ClassDB',
+    'post':25083
+}
+
+4.撰写功能的代码（这里用user_add作为案例）
+5.在all_server_open.py导入好蓝图，定义好蓝图
+
+6. **启动服务**
+python all_server_open.py
+
+
+### Q: 如何修改数据库连接配置？
+A: 编辑 `db_con.py` 文件中的 `db_config` 字典，修改相应的连接参数。
+
+### Q: 如何添加新的 API 接口？
+A: 创建新的 Blueprint 模块，然后在 `all_server_open.py` 中注册该 Blueprint。
