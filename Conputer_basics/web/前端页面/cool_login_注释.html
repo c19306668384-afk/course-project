@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Login</title>
+    
+    <!-- ========================================== -->
+    <!-- ✅ <style> 标签：负责页面的【外观样式】        -->
+    <!-- 作用：定义CSS样式，控制颜色、大小、布局、动画等视觉效果 -->
+    <!-- 位置：通常放在 <head> 中，页面加载时先解析      -->
+    <!-- ========================================== -->
+    <style>
+        /* 1. 全局重置与字体 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* 2. 动态背景 */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: #161623; /* 深色背景 */
+            overflow: hidden;
+        }
+
+        /* 3. 背景漂浮的彩色光球 */
+        body::before {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: linear-gradient(#ff005e, #ff00de);
+            border-radius: 50%;
+            transform: translate(-250px, -120px);
+            animation: float 6s infinite ease-in-out alternate;
+        }
+
+        body::after {
+            content: '';
+            position: absolute;
+            width: 350px;
+            height: 350px;
+            background: linear-gradient(#2196f3, #31ff38);
+            border-radius: 50%;
+            transform: translate(250px, 150px);
+            animation: float 6s infinite ease-in-out alternate-reverse;
+        }
+
+        /* 光球浮动动画 */
+        @keyframes float {
+            0% { transform: translate(-250px, -120px); }
+            100% { transform: translate(-220px, -150px); }
+        }
+
+        /* 4. 玻璃拟态卡片核心样式 */
+        .login-card {
+            position: relative;
+            width: 350px;
+            min-height: 400px;
+            background: rgba(255, 255, 255, 0.1); /* 半透明白色 */
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            backdrop-filter: blur(10px); /* 关键：背景磨砂模糊 */
+            box-shadow: 0 25px 45px rgba(0,0,0,0.2); /* 投影增加层次 */
+            border: 1px solid rgba(255, 255, 255, 0.5); /* 微微发光的边框 */
+            border-right: 1px solid rgba(255, 255, 255, 0.2);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 40px;
+            z-index: 10; /* 确保卡片在光球之上 */
+        }
+
+        h2 {
+            color: #fff;
+            margin-bottom: 30px;
+            font-weight: 600;
+            letter-spacing: 2px;
+        }
+
+        /* 5. 输入框样式 */
+        .input-box {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .input-box input {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            outline: none;
+            padding: 10px 20px;
+            border-radius: 35px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            border-right: 1px solid rgba(255, 255, 255, 0.2);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 16px;
+            color: #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .input-box input::placeholder {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* 6. 按钮样式 */
+        .btn {
+            background: #fff;
+            color: #666;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 35px;
+            font-weight: 600;
+            border: none;
+            margin-top: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #fff;
+            color: #ff005e;
+            letter-spacing: 2px; /* 悬停时文字间距变宽 */
+        }
+    </style>
+</head>
+
+<!-- ========================================== -->
+<!-- ✅ <body> 标签内容：相当于【Template 模板】部分   -->
+<!-- 作用：定义页面的HTML结构，即"骨架"              -->
+<!-- 说明：在传统HTML中没有 <template> 标签，        -->
+<!--       但 <body> 内的内容就是"模板结构"          -->
+<!-- 在Vue/Angular等框架中，会用 <template> 包裹     -->
+<!-- ========================================== -->
+<body>
+
+    <div class="login-card">
+        <h2>LOGIN</h2>
+        <form>
+            <div class="input-box">
+                <input type="text" placeholder="Username">
+            </div>
+            <div class="input-box">
+                <input type="password" placeholder="Password">
+            </div>
+            <button type="submit" class="btn">Sign In</button>
+        </form>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- ✅ <script> 标签：负责页面的【交互逻辑】         -->
+    <!-- 作用：编写JavaScript代码，处理用户点击、        -->
+    <!--       数据计算、动态修改页面内容等              -->
+    <!-- 位置：通常放在 <body> 末尾，确保DOM加载完成    -->
+    <!-- ========================================== -->
+    <script>
+        const btn = document.querySelector('.btn');
+        btn.addEventListener('click', (e) => {
+            e.preventDefault(); // 阻止表单默认提交
+            btn.innerHTML = 'Logging in...';
+            setTimeout(() => {
+                alert('酷！你已经成功运行了这个前端页面。');
+                btn.innerHTML = 'Sign In';
+            }, 1000);
+        });
+    </script>
+
+</body>
+</html>

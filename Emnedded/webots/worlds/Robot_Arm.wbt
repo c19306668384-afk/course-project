@@ -1,0 +1,25 @@
+#VRML_SIM R2021a utf8
+WorldInfo {
+  coordinateSystem "NUE"
+}
+Viewpoint {
+  orientation 0.0017115891096315876 -0.997233074860787 -0.07431867104853057 3.2229009624434646
+  position 0.11037781834938105 0.34332673178229733 -1.0237792398800891
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Floor {
+}
+TexturedBackgroundLight {
+}
+armRobot {
+  hidden position_0_0 0.0006315216969912663
+  hidden rotation_1 0 0 1 0.0006315216967827042
+  hidden position_1_0 0.00031576084849563313
+  hidden rotation_2 0.9999999750738636 -0.0001578804732185736 0.00015787979010362563 1.5708000249261367
+  hidden position_2_0 0.00031576084849563313
+  hidden rotation_3 0 0 1 0.0003157608491655237
+  controller "my_controller"
+}

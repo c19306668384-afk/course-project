@@ -1,0 +1,144 @@
+#VRML_SIM R2021a utf8
+# license: Apache License 2.0
+# license url: http:/www.apache.org/licenses/LICENSE-2.0
+# This is a proto file for Webots for the Robot.SLDASM
+# Extracted from: D:/Webots_model/12_19robot_arm/robot_arm/robot.SLDASM.urdf
+
+PROTO armRobot [
+  field  SFVec3f     translation     0 0.05 0
+  field  SFRotation  rotation        1 0 0 -1.5703
+  field  SFString    name            "armRobot"  # Is `Robot.name`.
+  field  SFString    controller      "void"          # Is `Robot.controller`.
+  field  MFString    controllerArgs  []              # Is `Robot.controllerArgs`.
+  field  SFString    customData      ""              # Is `Robot.customData`.
+  field  SFBool      supervisor      FALSE           # Is `Robot.supervisor`.
+  field  SFBool      synchronization TRUE            # Is `Robot.synchronization`.
+  field  SFBool      selfCollision   FALSE           # Is `Robot.selfCollision`.
+]
+{
+  Robot {
+    translation IS translation
+    rotation IS rotation
+    controller IS controller
+    controllerArgs IS controllerArgs
+    customData IS customData
+    supervisor IS supervisor
+    synchronization IS synchronization
+    selfCollision IS selfCollision
+    children [
+      Shape {
+        appearance DEF steel PBRAppearance {
+          baseColor 0.698040 0.698040 0.698040
+          roughness 1.000000
+          metalness 0
+        }
+        geometry DEF base_link Mesh {
+          url "meshes/base_link.STL"
+        }
+      }
+      HingeJoint {
+        jointParameters HingeJointParameters {
+          axis 0.000000 0.000000 1.000000
+          dampingConstant 10.0
+          staticFriction 3.0
+        }
+        device [
+          RotationalMotor {
+            name "motor1"
+            maxVelocity 3.0
+            minPosition -3.14
+            maxPosition 3.14
+            maxTorque 3.0
+          }
+          PositionSensor {
+            name "motor1_sensor"
+          }
+        ]
+        endPoint Solid {
+          children [
+            Shape {
+              appearance USE steel
+              geometry DEF link1 Mesh {
+                url "meshes/link1.STL"
+              }
+            }
+            HingeJoint {
+              jointParameters HingeJointParameters {
+                axis 0.000000 -1.000000 -0.000004
+                anchor 0.000000 -0.011000 0.074000
+                dampingConstant 10.0
+                staticFriction 3.0
+              }
+              device [
+                RotationalMotor {
+                  name "motor2"
+                  maxVelocity 3.0
+                  maxPosition 3.14
+                  maxTorque 3.0
+                }
+                PositionSensor {
+                  name "motor2_sensor"
+                }
+              ]
+              endPoint Solid {
+                translation 0.000000 -0.011000 0.074000
+                rotation 1.000000 0.000000 0.000000 1.570800
+                children [
+                  Shape {
+                    appearance USE steel
+                    geometry DEF link2 Mesh {
+                      url "meshes/link2.STL"
+                    }
+                  }
+                  HingeJoint {
+                    jointParameters HingeJointParameters {
+                      axis 0.000000 0.000000 1.000000
+                      anchor 0.140000 0.000000 0.000000
+                      dampingConstant 10.0
+                      staticFriction 3.0
+                    }
+                    device [
+                      RotationalMotor {
+                        name "motor3"
+                        maxVelocity 3.0
+                        minPosition -1.04
+                        maxPosition 1.04
+                        maxTorque 3.0
+                      }
+                      PositionSensor {
+                        name "motor3_sensor"
+                      }
+                    ]
+                    endPoint Solid {
+                      translation 0.140000 0.000000 0.000000
+                      children [
+                        Shape {
+                          appearance USE steel
+                          geometry DEF link3 Mesh {
+                            url "meshes/link3.STL"
+                          }
+                        }
+                      ]
+                      name "link3"
+                      boundingObject USE link3
+                      
+                    }
+                  }
+                ]
+                name "link2"
+                boundingObject USE link2
+                
+              }
+            }
+          ]
+          name "link1"
+          boundingObject USE link1
+          
+        }
+      }
+    ]
+    name IS name
+    boundingObject USE base_link
+    
+  }
+}
