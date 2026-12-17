@@ -1,0 +1,8 @@
+prefix=/home/spark/sagittarius_ws/devel
+
+Name: sagittarius_perception_modules
+Description: Description of sagittarius_perception_modules
+Version: 0.0.0
+Cflags: -I/home/spark/sagittarius_ws/devel/include
+Libs: -L${prefix}/lib 
+Requires: apriltag_ros cv_bridge message_runtime pcl_conversions pcl_ros roscpp rospy tf2_ros tf2_geometry_msgs

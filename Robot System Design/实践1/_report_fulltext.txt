@@ -1,0 +1,517 @@
+《机器人系统设计》
+深度调研报告
+智能复合机器人（底盘+机械臂）技术
+工业方向（CNC上下料与车间内部物流）
+组员：陈丽婷、黄麟杰、邱锋
+指导教师：王慧元、苏伯超
+日期：2026 年 10 月
+# 摘要
+制造业正加速向“多品种、小批量、高频换线”的柔性生产模式转型，固定式工业机器人受限于固定工位而缺乏空间柔性，AGV/AMR 则具备移动能力却无操作能力，二者之间的能力空白，正是复合机器人（Mobile Manipulator，即 AMR 底盘与机械臂一体化的“感知—决策—执行”闭环系统）兴起的根本动因。本报告聚焦工业场景（CNC/数控加工中心上下料与车间内部物流），以国际机器人联合会（IFR）统计、《具身智能复合移动机器人产业发展蓝皮书（2025 版）》及 KUKA KMR iiwa 定量部署研究等一手材料为依据，采用“市场—痛点—原理—对比”的分析框架，系统解构复合机器人的底盘运动学与自主导航、机械臂运动学与轨迹规划、视觉感知与手眼标定、视觉伺服与力控、底盘—机械臂协同控制五大技术支柱，并完成 AGV/AMR/复合机器人、规划算法、手眼布局、协同方式与国内外代表产品的多维对比。主要结论为：末端操作精度是一条由“底盘停靠—臂重复定位—视觉纠偏—标定偏置”四个环节串联而成的精度链，而非单点指标；导航定位精度可由纯航迹推算的近百毫米量级，经 SLAM 建图与视觉补偿改善至亚毫米微调；复合机器人是移动机器人赛道中少数逆势高增长的细分品类，2025 年上半年中国企业销量（含出口）已超 1500 台、金额近 10 亿元，其中约 30% 为海外订单，半导体为最核心应用领域；其工程真难点不在单点算法，而在导航、识别、控制、规划的紧耦合实时集成与安全标准体系衔接。
+关键词：复合机器人，移动操作，自主导航，底盘—机械臂协同，视觉伺服
+# 第1章 引言
+## 1.1 调研背景：从全球机器人扩产到细分赛道的高增长
+据国际机器人联合会（IFR）《World Robotics 2025》统计，2024 年全球新安装工业机器人约 54.2 万台，连续第四年超过 50 万台；全球在役工业机器人存量约 466 万台，同比增长约 9%[1]。中国是全球最大的单一市场，2024 年新装工业机器人约 29.5 万台、约占全球 54%，在役存量已超过 200 万台；从区域分布看，亚洲贡献了 2024 年新装量的约 74%，欧洲约 16%、美洲约 9%[1]。IFR 同时预测 2025 年全球新装量将回升至约 57.5 万台，并在 2028 年突破 70 万台[1]。
+与固定工业机器人并行扩张的，是服务与物流机器人。2024 年全球专业服务机器人销量超过 19.9 万台、同比增长约 9%，其中运输与物流机器人达 10.29 万台、同比增长约 14%，占专业服务机器人比重过半，为第一大应用类[2,3]。回到国内，CMR 产业联盟与新战略移动机器人产业研究所发布的蓝皮书显示，2024 年中国移动机器人（AGV/AMR）销售规模约 221 亿元、销量约 13.9 万台[4]。在庞大的移动机器人大盘中，“复合型（AGV+机械手）”本体仍是一个小而快的细分：2024 年销量约 1560 台、同比增长约 24.8%；2025 年上半年中国企业复合机器人销量（含出口）已超过 1500 台（接近 2024 年全年水平）、销售金额近 10 亿元，其中约 30% 为海外订单且高度集中于半导体制造领域[4]。
+## 1.2 为何选择工业方向
+在蓝皮书披露的 2025 年应用结构中，半导体制造占比约 51%，3C 电子约 13%，医疗与生命科学约 5%，工业制造（含半导体、机加工 CNC 上下料、跨区域物料转运与上下料一体化）是当前唯一实现规模化部署的方向[4]。本报告将方向进一步收敛为“CNC/数控加工中心上下料 + 车间内部物流”，理由有三：其一，该场景同时需要“移动配送”与“精密操作”两种能力，恰好是复合机器人区别于纯 AGV/AMR 的价值落点，可直接回应“固定设备覆盖范围有限、多环节衔接效率低、柔性生产需求高”的痛点[4]；其二，CNC 加工中心属于高价值、易损、节拍刚性设备，对停靠精度、振动抑制与人机安全的要求最严苛，技术矛盾暴露最充分，便于把抽象算法落到可量化的工程指标；其三，该方向正落在国家政策明确点名支持的制造业关键环节内，选题的产业契合度高。
+## 1.3 核心痛点：生产端、技术端与产业端三层结构
+生产端——物流是整厂效率的“隐性瓶颈”。在多品种小批量模式下，换线意味着物料分拣与配送路径频繁切换，路径僵化的传统 AGV 容易出现错料、漏料与配送延迟；高自动化产线一旦遇到手工低效搬运，JIT 节拍便被打乱，物料到得太晚报停线、到得太早则堆积占用资金。叠加制造业人工成本逐年上行、招工留存难，厂内物流的自动化与可视化成为释放产能的前提。
+技术端——复合机器人“不是 AMR 加机械臂那么简单”。其核心矛盾在于：底盘是“会动的、相对软的”，机械臂却是“要求静态稳定、高精度的”，二者耦合产生了单机不存在的新问题，包括停靠精度链、振动传递、手眼协同与标定、两套控制系统的统一集成，以及动态非结构化环境下的实时感知决策。IFR 亦指出，适应特定行业需求的复杂性是移动机器人规模化普及的主要挑战之一[5]。
+产业端——技术成熟度、可靠性与成本仍是门槛。前期投资高、行业价格战激烈导致部分企业“增收不增利”，生态参与者众多且碎片化；同时复合机器人整体仍处于早期，2025 年上半年中国企业销量（含出口）仅千余台量级，“轮式底盘 + 人形半身”形态虽已试点却未规模落地[4]。
+## 1.4 调研目标与意义
+本报告的总目标是：以工业车间物料配送与工位操作为切入场景，系统解构复合机器人的技术体系，并通过多维对比厘清国内外技术路线与差距。政策层面，《“十四五”机器人产业发展规划》提出制造业机器人密度翻番、产业营收年均增速超 20%[6]；《“机器人+”应用行动实施方案》聚焦搬运、码垛、打磨、焊接等制造业关键环节[7]；2025 年 12 月 25 日印发、2026 年 1 月 7 日对外发布的《“人工智能+制造”专项行动实施意见》（工信部联科〔2025〕279 号，八部门联合）进一步提出推广 500 个典型应用场景、选树 1000 家标杆企业[8]。解构“移动 + 操作”融合的技术原理与落地规律，既是对上述战略方向的学术回应，也有助于客观认识国产方案在半导体等高端场景批量交付背后的优势与短板。
+# 第2章 技术原理与文献综述
+## 2.1 定义、系统组成与“感知—决策—执行”闭环总览
+复合机器人在工程上通常被称为移动操作机器人（Mobile Manipulator）。依据 IFR 移动机器人白皮书援引的 ANSI/RIA R15.08-1-2020，工业移动机器人按构型分为三类：Type A 为仅含自主移动平台的底盘；Type B 为 Type A 加非操作臂附件；Type C 即“mobile manipulator”，指原本静止安装时属于工业机器人的操作臂，现安装在可为 Type A 或 AGV 的移动平台上[5]。这一界定把“底盘”与“臂”的法律—安全身份一并固定下来，是后续安全标准讨论的基础。
+从系统组成看，复合机器人并非硬件堆叠，而是一个“感知—决策—执行”的闭环：感知层以激光雷达、深度相机、IMU、轮速里程计乃至力觉传感器融合，获得自身位姿与环境状态；决策层由导航规划、目标识别与作业规划构成，完成从“我在哪、去哪”到“抓什么、怎么抓”的推理；执行层由底盘运动与机械臂关节运动共同完成动作。安全功能（安全激光、急停、协作力限制）与上层业务系统（MES/WMS/FMS 调度）则作为横切层贯穿三层。
+图2-1　复合机器人“感知—决策—执行”三层系统架构（安全与 MES 为横切层）
+以下是AGV、AMR 与复合机器人三者的能力边界：
+表2-1　AGV / AMR / 复合机器人三者对比
+## 2.2 底盘运动学与自主导航
+### 2.2.1 底盘运动学：全向移动与 Y 向打滑
+工业复合机器人底盘以轮式为主。差分驱动底盘结构简单、成本低，但需原地转向才能改变横向位置；全向底盘则以麦克纳姆轮（Mecanum）为代表。以 KMR iiwa 的 KMP omniMove 400 四轮麦克纳姆轮底盘为实测对象：四轮 Mecanum 轮使底盘在二维平面内具有 3 个自由度，可在不改变车体朝向的情况下任意方向平移（横移 strafing），在狭窄车间通道中灵活性高[9]。其运动机理存在不对称性：X 向（纵向）行进时四轮同向转动即可实现；Y 向（横移）却需前后两对轮反向转动，更易因摩擦与打滑出错——实验实测 Y 向误差比 X 向大约 20%[9]。这一非对称性解释了为何横移工况往往是精度瓶颈。
+### 2.2.2 SLAM 建图、AMCL 定位与多传感器融合
+移动机器人经典导航框架由建图、定位、全局规划、局部规划四个模块组成：定位算法使机器人了解自身与目标的关系，SLAM 构建地图提供环境先验，全局规划抽象出连接自身与目标的无碰撞路径[10]。在 KMR iiwa 的实测部署中，2D 激光扫描仪使机器人能用 SLAM（同时定位与建图）自主定位导航；配合 AMCL（自适应蒙特卡洛定位），粒子按传感器观测数据调整权重并收敛到真实位姿，在门前还额外做一次激光扫描、通过机器人与门的对齐来修正位姿[9]。定位并非单一传感器之功，而是激光雷达、深度相机、IMU 与轮速里程计的多传感器融合，以互补各自缺陷[4]。
+### 2.2.3 全局规划：Dijkstra、A* 与 JPS
+全局规划在已知地图上求解从当前位姿到目标的无碰撞路径。依据导航技术综述的归纳：Dijkstra 为每个状态赋到起点的已知最短距离 g(n)，通过维护 OPEN/CLOSED 表得到最短路；A* 在 Dijkstra 之上叠加指向终点的启发函数（heuristic）h(n)，以总代价 f(n) 评判，扩展的节点更少、搜索效率更高[10]。
+（2-1）
+其中 g(n) 为从起点到节点 n 的已知实际代价，h(n) 为从 n 到终点的启发估计代价；在树搜索下，当 h 可采纳（admissible，不高估真实代价）时 A* 即可保证最优，且通常比 Dijkstra 扩展更少节点。在使用闭表（CLOSED）的图搜索中，通常还要求启发函数一致（consistent，也称单调），即 h(n) ≤ c(n,n′)+h(n′)（c(n,n′) 为相邻节点 n 到 n′ 的边代价），以保证节点第一次被扩展时即为最优；一致性蕴含可采纳性，因此一致性是更强的条件。跳点搜索（JPS）则在 A* 之上消除路径对称、进一步压缩搜索节点，自提出至今仍属先进；此外还有面向多查询的 PRM（概率路标图）、双向增广的 Bi-RRT、带最优性剪枝的 RRT* 以及允许任意角度连接的 Theta*[10]。这些算法的本质权衡是实时性、完备性与最优性三者之间的取舍。
+### 2.2.4 局部规划与动态避障：DWA、TEB 与 Nav2
+全局路径是“地图上的理想线”，真正执行时还需局部规划面对行人、临时堆放物料等动态障碍，在毫秒级输出可执行的速度指令，其本质是反应式控制而非全局搜索。工程上虽有以采样法做带运动学约束的局部重规划之变体，但分类口径须与此一致。在 ROS 2 工程实践中，局部规划与动态避障的主流实现是动态窗口法（DWA/DWB）、时间弹性带（TEB）及导航栈 Nav2——这些属 ROS 2 导航栈的工程实现惯例，而非前述导航综述原文逐字点名的算法[10]。
+表2-2　全局与局部规划算法对比
+### 2.2.5 导航定位精度的实测证据
+理论之外，最有说服力的是真值测量。在 KMR iiwa 部署研究中，研究者用 Leica AT901 激光跟踪仪（精度 10 µm）与 Vicon 动捕系统标定绝对误差约 0.5 mm，在 3 m×3 m 场地、三种速度下每工况重复 10 次：纯编码器航迹推算（无建图）时，旋转工况合成误差高达 93.29 mm，多次运行后 X/Y 累计超过 100 mm；开启激光建图定位后，横移误差改善超过 85%、旋转误差改善达 98%、总体精度改善超过 90%，建图后各速度横移精度均优于 2 mm，以 0.16 m/s 最优；最差情况（旋转、建图）重复性优于 7 mm，真实低速工况精度与误差均小于 2.5 mm，速度越快误差越大[9]。值得警醒的是，底盘自报位姿偏差（亚毫米）比激光跟踪仪实测（约 3.5–5 mm）更乐观——底盘会高估自身精度，这正是复合机器人不能只信本体回传数据的原因[9]。
+表2-3　底盘导航定位方案对比
+## 2.3 机械臂运动学与规划
+### 2.3.1 DH 参数与正/逆运动学
+机械臂由连杆与关节串联而成。描述相邻连杆几何关系的标准工具是 Denavit–Hartenberg（DH）参数：通过为每个关节建立坐标系、用四个参数（杆长、杆扭、偏距、关节角）刻画变换链，即可由关节角正向求解末端位姿（正运动学），或由期望末端位姿反解关节角（逆运动学）。工业协作臂多为 6 或 7 自由度：KMR iiwa 车载臂即 KUKA LBR iiwa（7 DoF 协作臂），标称重复定位精度约 ±0.1 mm，整机为 KMP omniMove 400 全向底盘 + LBR iiwa14 R820 + 双 SICK S300 安全激光扫描仪[9,13]。
+### 2.3.2 轨迹规划、MoveIt 与碰撞检测
+逆解给出的是“位姿点”，作业还需一段无碰撞、平滑、满足关节限位的轨迹。在 ROS 生态中，机械臂运动规划的工程实现框架是 MoveIt，它把运动学求解、碰撞检测与规划器组织在一起[14]。对复杂或拥挤工位，常采用随机轨迹优化（STOMP）：在一条均值轨迹附近迭代采样带噪声的轨迹，用代价函数评估并沿降本方向平移均值直至收敛，代价项包括贴近障碍惩罚、超关节限位惩罚、末端位置/姿态约束惩罚、关节力矩与时长等[15]。动态避障方面，KittingBot 系统在执行中持续监视未来段轨迹、检测到未来碰撞即停止并重规划，实测重规划耗时约 0.39 s，在臂速不快、碰撞点足够远时可不停机避障[15]。
+## 2.4 视觉感知与手眼标定
+### 2.4.1 目标检测、深度估计与 6DoF 位姿估计
+机械臂要“抓得到”，视觉必须回答三个问题：目标在哪、以什么姿态、怎么够到。在 KittingBot 的感知流水线中：先基于 RGB-D 做边缘检测与线段/几何基元配准，完成容器（运输箱/托盘）的检测与位姿估计；再对容器内零件做分割并生成抓取；抓取后对零件分类（变体识别）以验证放料正确[15]。这一“检测—位姿—抓取—核验”流程，是工业无序上下料的典型范式。
+### 2.4.2 Eye-in-Hand 与 Eye-to-Hand 两种布局
+相机安装位置决定了视觉系统的分工。KittingBot 的视觉传感器分两处：在底盘顶部竖直传感器杆的云台（PTU）上搭载 PTSS（Pan-Tilt Sensor System，云台传感器系统），PTSS 集成一套立体相机系统与一台 ToF（time-of-flight）深度相机，云台可转动、对操作区提供全局视图——注意 PTSS 是车载、随机器人移动的云台，并非固定在环境里的顶视相机；此外 iiwa 腕部另装一台立体相机（wrist camera，Eye-in-Hand），负责近距离精确测量被抓物体。多传感器互补以规避单一传感器缺陷[15]。
+表2-4　Eye-in-Hand 与 Eye-to-Hand 对比
+### 2.4.3 手眼标定方程 AX=XB
+两种布局都要解决"相机看到的坐标"如何换算到"机器人基坐标"的问题，其经典数学形式为手眼标定方程。依据 Tsai–Lenz 方法：
+（2-2）
+为避免符号方向含混，约定 TP,Q 表示"坐标系 Q 在坐标系 P 中的位姿"（即把 Q 中坐标映射到 P 的齐次变换）。
+Eye-in-Hand（相机固连在末端、标定板固定于环境）：
+Gi = Tbase, gripper：第 i 个位姿时末端在基座系中的位姿，由机械臂正运动学直接给出（已知）；
+Ci = Tcamera, target：第 i 个位姿时固定标定板在相机系中的位姿，由相机外参标定解算；
+X = Tgripper, camera：相机在末端系中的位姿（camera-to-gripper），即待求的固定手眼变换。
+由于标定板在世界系中固定不动，沿"基座—末端—相机—标定板"闭环在两个位姿 i、j 下描述同一物理点，消去固定的基座—标定板变换，可得：
+Gj−1·Gi·X = X·Cj·Ci−1，
+即 A·X = X·B，其中：
+A = Gj−1·Gi：末端（gripper）在两次位姿间的相对运动（已知）；
+B = Cj·Ci−1：由相机对固定不动标定板的观测变化反算出的相机相对运动；
+X = camera-to-gripper（未知）。
+需特别澄清：eye-in-hand 下标定板在世界系中固定不动、其世界系运动恒为零，因此 B 不是"标定板的运动"，而是相机自身的运动（只是借对固定板的观测来求得）。更准确地说，A 表达基座—末端系中的末端相对运动，B 表达相机—标定板系中的相机相对运动，二者被固定变换 X 分隔在运动学闭环的两侧，故方程中 A 在 X 左、B 在 X 右（互为共轭）。
+Eye-to-Hand（相机固定于环境、标定板/标志物固连在末端）： 此时相机在世界系中不动、标定板随末端运动，同一闭环推导得
+Gj·Gi−1·X = X·Cj·Ci−1，
+即 A = Gj·Gi−1（末端相对运动，base 系），B = Cj·Ci−1（装在末端的标定板在固定相机系中的相对运动），X = Tbase, camera（camera-to-base，相机在基座系中的位姿）。
+两种构型方程形式均为 A·X = X·B，区别仅在 A 的乘积顺序与 X 的方向；采集多组（一般 ≥3 组含非平凡旋转）位姿即可解出 X，把视觉量测统一到机器人坐标系下[16]。工程上，视觉被认为是处理位置不确定最有效的手段：James 等在移动平台上的视觉补偿研究实现了约 0.19 mm 的偏移补偿、优于单纯精定位与激光雷达反馈[12]；而 KMR iiwa 部署研究显示，纯 SLAM 定位偏差常达 50–100 mm，引入 AR Tags 与视觉系统后可降到 ≤10 mm[9]。
+## 2.5 视觉伺服与力控
+视觉伺服指用视觉系统对物体位姿的估计，连续伺服末端趋近目标位姿，形成闭环以提升动态操作鲁棒性[17]。按反馈量不同，可分为基于位置的视觉伺服（先估计目标三维位姿再规划关节运动）与基于图像的视觉伺服（直接在图像特征空间设计控制律）。对需要接触的作业，仅有位置精度还不够。在高价值制造部署研究中，相控阵超声检测（NDT）滚轮探头要求接触力精度约 0.5 N、位置精度优于 0.5 mm、角度精度优于 0.1°；LBR iiwa 可在柔顺（compliance）模式下运行以实现接触力控制[9]。力控与柔顺控制因此成为精密上下料、检测等接触作业的关键。还需指出，完全自主的移动操作在工作空间模型不准确时可能损坏昂贵设备（如 CNC 机床），故工程上常采用半自主策略：机器人自主规划动作并把计划与仿真呈现给人工审批，在高不确定区域由人工遥操作接管[18]。
+## 2.6 底盘—机械臂协同控制：复合机器人最关键技术
+### 2.6.1 停靠精度链：末端精度是“链”不是“点”
+复合机器人末端操作精度并非某一环节的单点指标，而是一条串联的精度链；但“串联”是指各环节位置误差在末端合成，而非彼此相乘——各环节误差同为长度量纲（mm），相乘在量纲与物理意义上均不成立。按误差性质，合成方式分两种：
+（2-3）
+（2-4）
+式（2-3）为有界系统误差（含固定偏置）的最坏情况代数和，给出末端误差上界；式（2-4）适用于各环节为相互独立、零均值随机误差的情形，按均方根合成，反映随机误差部分抵消后的典型水平。其中/ 为底盘停靠误差、/ 为机械臂重复定位误差、/ 为视觉纠偏残差， 为未消除的标定/安装偏置。
+其证据链为：底盘纯航迹推算误差可达约 93–100 mm，经建图定位后降至 <2.5–7 mm，到站再用固定参考点/视觉重定位到亚毫米级，臂重复定位精度约 ±0.1 mm，最后由腕部视觉做毫米/亚毫米级精调——任一环节误差增大都会抬高末端总误差并可能导致整体失败[9,19]。正因如此，KMR iiwa 研究的结论是“底盘先到达合适位置、由机械臂用更精细动作做最终微调”，底盘与臂组合即可满足高精度需求，而非要求底盘单独达到臂级精度[9]。
+### 2.6.2 到站重定位、振动传递与三种协同方式
+停靠之后，车身微小晃动、地面不平整与臂加减速反作用力都会传递到末端造成抖动，需主动减振与实时补偿。Stäubli HelMo 的工程做法极具代表性：抵达工作区域后先做任务准备，通过参考工位上的三个固定定位点将自身重新定位，误差不超过 0.1 mm，再通过组合连接系（对接机构）机械锁紧后才开始作业；其 TX2-90L 臂载重 15 kg、行程 1200 mm，重复定位精度 ±0.035 mm[19,20,53]。按底盘与臂在作业中的时序关系，可归纳为三种协同方式：
+表2-5　底盘—机械臂三种协同方式对比
+ARPLACE 提出“动作相关站位”思想，即让底盘选择与待执行动作相匹配的停靠位姿，从规划源头降低臂的求解难度；ReLMoGen 则把运动生成集成进强化学习，探索底盘与臂的一体化运动策略[21,22]。移动操作系统设计的真正挑战，是把导航、识别、控制、规划紧耦合集成以达到实时性能——同一硬件、三支队伍、三种软件平台的对比实验表明，系统鲁棒性主要取决于视觉与集成，而非单点算法[17]。现场故障也印证了这一点：激光雷达在黑色漆面/水面会返回虚假值并被用于路径规划，故障摇杆的错误值甚至可能恰与反转指令重合，导致机器人反向运动[11]；大规模部署（30 台以上）中，订单履约本质是调度、路径优化与包装的联合优化问题，鲁棒仿真与部署前客户数据建模至关重要[23]。
+## 2.7 国内外研究现状综述与对比
+国外方面，KUKA KMR iiwa 以全向底盘 + LBR iiwa 协作臂 + 双安全激光为构型，产品页标称定位约 ±5 mm[13,24]；MiR 于 2024 年底推出 MiR MC600，将 MiR600 底盘与 UR20/UR30 机械臂组合，底盘负载达 600 kg，主打高负载自主移动与精密操作结合[25]；Omron LD-250 为 250 kg 负载的自主移动平台，速度约 1200 mm/s、续航约 13 h（空载）/10 h（满载）[26]；Fetch 则是经典移动操作研究平台，整机约 113.3 kg、共 13 自由度，其中 7 自由度臂负载 6 kg，配 2D 激光（量程 25 m、220°）与 RGB-D 相机，原生运行 ROS/Navigation/MoveIt 栈[14]。
+表2-6　国外代表移动/复合机器人参数对比
+国内方面，蓝皮书将竞争格局归纳为三类玩家向“融合”汇聚：AGV/AMR 系（新松、海康、仙工、快仓等）、工业/协作机械臂系（节卡、越疆、艾利特等）、以及大模型/人形系[4]。新松多可（DUCO）提供智能搬运与复合方案，臂负载覆盖 3–20 kg、重复精度最高可达 ±0.05 mm[28]；斯坦德机器人提出“1+N+X”复合机器人平台化方案，以平台化复用降低多场景定制成本，并在半导体洁净车间物料配送中实现批量交付[4,29]。学术研究方面，国内学界在移动操作方向亦有系统积累：罗欣、丁晓军对地面移动作业机器人的运动规划与控制进行了综述，指出该类机器人因自由度高度冗余与“移动平台—操作臂”强耦合，面临等效动力学建模、高维动态作业规划、动态稳定性与实时控制等难题，与本报告 2.6 节的底盘—机械臂协同控制分析相互印证[54]。
+表2-7　国内代表厂商方案对比
+整体看，国外产品在整机集成、安全认证与长期数据积累上领先；国内厂商则依托半导体等高端场景的批量交付与成本、响应优势快速追赶，海外订单约 30%、高度集中于半导体制造，显示出“场景适配性 + 成本竞争力 + 快速响应能力”的三重优势[4]。
+## 2.8 安全与标准体系
+复合机器人横跨“无人驾驶工业车辆”“固定工业机器人”“协作机器人”三类对象，因此其安全标准不是单一标准，而是一组标准的衔接。ANSI/RIA R15.08-1-2020 按 Type A/B/C 给工业移动机器人分类，Type C 移动操作臂在静止安装时即属工业机器人[5]。现行国际标准中：ISO 3691-4:2023 针对无人驾驶工业车辆及其系统；ISO 10218-1/-2:2025 针对工业机器人本体与集成系统；ISO/TS 15066:2016 针对协作机器人的安全要求。
+表2-8　安全标准对照表
+三者的关系可概括为：底盘移动部分受 ISO 3691-4 约束，机械臂本体与集成受 ISO 10218 约束，人与机器人共享工作空间时的协作安全要求则已随 2025 版 10218 落地。值得注意的是，正如机械臂精度测试尚缺移动操作专门标准，复合机器人在“移动 + 操作”耦合工况下的安全与性能测试体系仍在完善之中，这既是产业落地的合规门槛，也是未来标准化工作的方向[9]。
+# 第3章 应用案例深度分析
+## 3.1 成功案例：Universal Robots（UR）固定协作机器人用于 CNC 上下料
+### 3.1.1 企业背景与产品定位
+Universal Robots A/S 2005 年成立于丹麦欧登塞，2008 年推出首款商用协作臂 UR5，2015 年被 Teradyne 收购（协议基础价 2.85 亿美元、另含最高 6500 万美元附条件对价）。其 e-Series 产品线（UR5e/UR10e/UR20）定位为固定工位协作机械臂——这一点必须先讲清：UR 卖的是“放在机床边不动的一只臂”，而不是“底盘加臂”的移动复合机器人。之所以选它作为成功案例，是因为它把"机械臂做 CNC 上下料"这件事的易用性、安全合规与商业回报跑到了可复制的程度，是后文讨论"移动化"时最扎实的对照基准。
+UR10e 的官方关键参数（一手规格书，2025-05 版）如表3-1。
+表3-1　UR10e 官方关键参数（一手规格书口径）[33]
+### 3.1.2 四个具名客户案例
+RCM Industries（芝加哥，压铸/机加工，500–1000 人）：部署 2 台 UR10e，分处两个相同工位单元，每个单元在同一循环内各服务 2 台双主轴 CNC 车床（消费类水暖件），用力控做卡盘自找正与不良件剔除。据其工程技术总监陈述，部署后吞吐量立即提升约 15%，一个单元减少 6 名操作工、另减少夜班/换班任务 2 人，机器人“不到 1 年即收回成本”，UR10e 重复定位达 50 微米，经初始风险评估后可不设安全围栏运行[35]。
+WST Fab（美国威斯康星，合同机加工/钣金）：到货当天大客户订单取消，团队在数天内重新编程、调整夹具、3D 打印新夹爪，现可在系统上运行约 12 种不同零件。其总经理对比称：一台固定工业机器人约需 55 万美元，而一台可移动重载协作臂约为其三分之一成本，重新部署“以小时计而非天计”[36]。
+Endutec GmbH（欧洲，专用机床制造商，5–25 人）：1 台 UR10e 给 CNC 上料，接管夜班无人化生产，白天把熟练工从重复上下料中解放出来去编程。关键边界是：因工件锋利且重型，该应用及上料站仍配置了必要的安全防护围栏[37]——这直接说明“本体带安全功能”不等于“每个应用都能免围栏”。
+Temar Sp. z o.o.（波兰，灯具制造，家族企业）：部署 4 台 UR10e（焊接拾放、喷漆房、冲压机上下料、激光切割上下料），由集成商 ProCobot 支持、客户自主集成；客户估计投资回收期最长 2 年，选择理由是臂展需大于 1 m 半径、带内置力传感器、可在风险评估后不装围栏部署[38]。
+### 3.1.3 市场反应与成功原因的深层剖析
+规模上，UR 官网历史里程碑页面载明其累计交付协作机器人于 2025 年达到 10 万台（全系列，非 UR10e 单型号）[57]；其 2023 年机床上下料事实表另载“超 5 万台协作臂已安装”，并称按 Interact Analysis 数据约占全球协作臂市场 40%[40]。需要说明，Teradyne 披露的 Robotics 分部（UR+MiR 合计）2024 年营收为 3.648 亿美元、同比下降 2.8%，这是分部口径而非 UR 单独营收[41]。
+这些数字背后，UR 的成功不是“臂做得多准”这么简单，而是一套系统工程层面的组合：
+1. 易用性与低门槛：示教器图形化编程、手动拖拽示教、3D 打印夹爪即可转产，使 WST Fab 这类中小合同厂在订单突变后数天内完成约 12 种零件的切换，把“机器人重部署”从工程外包变成车间日常。
+2. 内置安全与合规：17 项可配置安全功能（均经 TÜV NORD 认证）、PLd Cat.3 认证，使“协作”有标准可依；但正如 Endutec 案例所示，本体安全功能只提供了合规基础，能否免围栏仍以逐应用的风险评估为准[32,34]。
+3. UR+ 生态：官方称 500+ 种认证夹爪、视觉与软件产品，把“选末端、选视觉、接上机床”的集成工作量大幅压缩，这正是 Fusion OEM 能快速铺到 14 台 Haas 的原因。
+4. 总成本与柔性：WST Fab 客户口头对比约为传统工业机器人三分之一的代价，加上以小时计的重部署，使其在“高混低批量”里比固定式专机更划算。
+5. 编程/重部署效率：RTDE 500 Hz 实时接口与开放协议（Modbus TCP、EtherNet/IP、PROFINET、ROS/ROS2）让二次开发与数据采集可行。
+## 3.2 失败/受限案例：Fetch Robotics 被 Zebra 收购后又被处置
+### 3.2.1 公司与产品
+Fetch Robotics 2014 年由 Melonee Wise 创立于加州 San Jose；2015–2017 年发布 Fetch Mobile Manipulator（带臂移动操作机器人）与 Freight（纯底盘），随后在 2017–2020 年间把产品线重心从移动操作转向纯 AMR 搬运（CartConnect、RollerTop、Shelf 等），带臂版主要保留为研究平台。其研究版硬件规格（2017 规格书）为：整机 113.3 kg，总自由度 13，7 轴臂全伸展负载 6 kg，2D 激光 25 m/220°，头部 RGB-D 相机，跑在 Ubuntu+ROS（Navigation、MoveIt!）上；Freight 纯底盘重 68 kg、最大速度 2.0 m/s[14]。
+### 3.2.2 完整时间线
+表3-2　Zebra 处置 Fetch 业务的关键时间线（美元）
+### 3.2.3 市场反应与原因分层论证
+需要把“分析师观点”与“官方口径”严格分开：Zebra 官方只称此举为“更好匹配战略重点”，并未做技术归因；下表分层原因主要来自 Interact Analysis 研究副总裁 Ash Sharma 的分析[47]：
+估值/收购周期层——Fetch 是在 AMR hype 周期顶点被收购，价格接近其年收入的约 30 倍，收购时很可能仍在亏损。横向看，ABB（2021 年收购西班牙 ASTI）、Teradyne（2018 年收购 MiR）、Zebra（2021 年收购 Fetch）三家都遇到整合与规模化的困难，但结局须分清：只有 Zebra 真正在 2026 年把该业务出售给 Skild AI；ABB 已把 ASTI 整合进自有 Flexley AMR 系列并持续销售（2026 年 Flexley Mover P603 仍获 iF 设计奖），Teradyne 则将 MiR 保留在 Teradyne Robotics 旗下（2024 年仍推出 MiR MC600）。因此“收购方最终都剥离”并不成立，真正退出的仅 Zebra 一家。
+市场结构与细分错配层——AMR 行业如今年规模超 40 亿美元/年且双位数增长，但它不是单一可寻址市场，而是多个各需特定机型的细分；Zebra/Fetch 瞄准的那个细分仅值数亿美元。
+地域格局层——中国制造并安装了全球一半以上的 AMR，市场并非西方厂商主导。
+规模化与商业模式层——早期 AMR 多卖给只买几台的小客户，缺乏广泛分销网络者难规模化；如今放量主要来自大型零售商与 3PL（单部署点数百台、全网数千台），其采购流程与早期采用者根本不同。
+### 3.2.4 关键边界（批判性思维）与工程化改进方向
+这是一次经营路线退出，而非带臂产品经证实的技术失败。由此得出三条边界：其一，不能由 2000 万美元出售对价与 2021 年 3.01 亿美元收购价直接相减称“亏了 2.8 亿”——两者交易范围、期间经营、成本与减值口径均不同；其二，公开文件中并无 Fetch 带臂产品独立经营损益或现场抓取成功率，不能把出售归因于“抓取失败”；其三，恰恰相反，研究版 Fetch 是 OpenAI 多目标强化学习与 Hindsight Experience Replay 等经典研究的标准仿真/硬件平台[48]，技术价值仍被学术界认可。
+对本方案真正有用的，是把教训转成工程设计输入。综合部署经验与故障研究[11,23]，本组提出以下工程化改进方向：
+表3-3　面向移动操作的工程化改进方向
+UR 证明了“固定操作”的成熟，Fetch/Zebra 证明了“移动+操作”在市场规模化上的艰难。两者合起来指向同一命题——移动复合机器人的价值不在炫技，而在于能否以可接受的成本与可靠性，在分散、错峰、会调整的车间里，把一台臂的操作能力复用到多个工位上。
+# 第4章 创新方案详细设计：多机台 CNC 共享上下料复合机器人
+## 4.1 需求分析
+本方案不预设"复合机器人一定更优"，而是先逐条取证：哪些公开证据支持"存在真实需求"，哪些证据不能推出本方案已具商业优势。
+表4-1　需求证据与边界逐条判定
+## 4.2 场景定义、用户故事与任务边界
+目标用户画像：珠三角地区一家中小型精密机械加工企业（员工约 30–80 人、CNC 约 20–40 台），主要为自动化设备、通信、液压行业做配套，承制法兰、支座、连接块等结构件。其共同特征是：订单多品种、小批量（单批通常 200–500 件）、每周换型数次；设备按工艺分散布置在两排以上，难以共用一台固定式机械臂；利润偏薄，无力为每台机床都配置自动化；并长期受"招工难、夜班留人更难"困扰。本方案的服务对象，正是这类"有自动化意愿、但预算与布局都不支持全面固定自动化"的中小机加企业，以及其中负责生产与夜班的基层管理者。
+典型场景一：具体环境。选取该企业某车间内一个由 3 台立式加工中心（VMC）组成的加工单元作为首轮试点。3 台机床分两排布置、彼此相距约 3–6 m，不在任何一台固定式机械臂的可达范围内；机床防护门、气动/液压夹具与 I/O 接口经评估可改造；地面为平整水泥地、最窄通道约 1.2 m，可满足一台全向移动复合机器人通行与到站。需强调：3 台、同类型机床、标准托盘是为控制首轮风险而设的试点参数，并非行业普遍配置。
+典型场景二：工件、批次与班次。试点只锁定一个可由同一夹爪（或快换夹爪）可靠抓取的工件族，例如外形规则、单件质量不超过数千克的铝/钢质法兰与支座类零件；毛坯与成品均使用标准托盘、按固定方向摆放；单批 200–500 件，单台机床一个加工循环约 8 min（与 §4.6 算例 Tc=480 s 一致）。班次上，企业实行白班加傍晚班，深夜时段本应继续运转，却因无人上下料而停机或仅能完成少量在制品——这正是本方案希望释放的产能窗口。
+现状痛点：白班熟练工大量时间被"开门—取件—装料—按启动"的重复动作占用，无暇编程与调机；深夜要么停床，要么靠少数值班工人兼顾多台机床，劳动强度大，且易装错料、漏关门；管理者同时承受"夜班招不到人、招到也留不住"与"夜间机床空转、订单交期紧张"的双重压力。
+用户故事（主要角色，化名）：老周，42 岁，车间生产主管兼夜班总负责人，对产量、质量与安全负总责。他的一天是这样的——傍晚下班前要把当晚加工的工件、托盘和程序逐台安排好，过去这意味着深夜仍需留人值守、随时被叫醒处理；他真正想要的是把这 3 台机床的夜班交给一台复合机器人：机床一加工完，机器人能自动开门、取成品、装毛坯、关门并请求启动，全程无需人动手；只有遇到异常（工件没夹好、信号对不上、有人进入、刀具疑似异常）时，机器人才先安全停机，把问题与现场信息推送给他，由他或值班熟练工判断是否接管；第二天一早，他能看到一份完整记录——每台机床服务了多少次、多少件一次合格、出现过几次报警、每次如何处理。对老周而言，价值不是"完全无人"，而是"夜班少人值守、异常可控、过程可追溯"。
+围绕同一试点还有两类相关用户：工艺工程师小李希望换型时不必重写整段程序，只需调用或修改对应的"工位模板"（门位、夹具、工件位、程序号），且取件、装夹、启动每一步都自动留痕，便于追溯错件原因；安全员王师傅则要求任何异常都"先安全停机、再人工接管"，机器人不得自行绕过互锁或"猜"着继续动作，人员一旦进入工作区必须可靠停机。
+该场景下机器人的任务流程为：接收工单 → 移动到目标机床待命位 → 到站二次定位 → 读取并核对 CNC 状态与程序号 → 开门、取成品并确认 → 抓取毛坯、装入夹具并确认 → 退出危险区、关门并确认夹紧 → 请求启动机床 → 记录并转向下一任务；任一确认环节不通过即进入安全停机与人工接管分支（完整状态机见附录 A）。
+任务边界：
+- 允许自动执行：标准化托盘中已知工件族；固定工位、可读 CNC 状态与门/夹紧信号。
+- 禁止自动执行：未知工件、刀具破损、夹具卡死、工件跌落后盲抓、夹紧信号不一致、人员侵入；故障注入时机器人必须停机报警，不自动绕过互锁。
+- 核心评价指标（试点目标值，非承诺值）：单次服务时间、机床等待时间、成功完成率、人工接管率、误装件数、非计划停机时间。首轮试点可据此设定量化门槛，例如上下料一次成功率不低于 95%、不因机器人原因增加机床等待、夜间仅需 1 人远程值班并按需到场接管；与原人工班次按同工件、同订单结构比较，并如实披露样本量。
+## 4.3 系统总体架构
+控制链为：生产任务/MES → 调度器选可服务工位 → AMR 导航至待命位 → Docking 到站 → 局部视觉/工位基准重新配准 → CNC 状态与程序核对 → 成品取出并确认 → 毛坯抓取与确认 → 装入夹具并确认 → 机械臂退出危险区 → 门与夹紧互锁确认 → CNC 允许启动 → 留痕并转下一任务。
+图4-1　多机台车间布局：一台移动复合机器人在分散的 2–3 台 CNC 间巡回服务
+接口与安全是红线：机床控制权不交给 ROS 2 或视觉程序；开门许可、夹紧到位、主轴停止、机器人退出、防护门闭合等必须在经风险评估的机床/安全 PLC 互锁链中实现（符合 ISO 3691-4 与 ISO 10218 的功能安全要求[30,31]）；上位系统只能请求动作、读状态，不能软件绕过硬件互锁。
+图4-2　系统总体架构框图：MES—感知层/决策层/执行层与独立安全互锁（自绘示意图）
+表4-2　分层架构与选型理由
+## 4.4 技术选型论证
+底盘：按"工件+托盘+夹爪+臂总质量、地面平整度、最窄通道、停靠重复性、充电与安全认证"选取，不预先指定标称速度；走廊通行与到站位姿是两回事。
+臂：按"最差工位开门后有效伸入深度、夹具干涉、最大工件质量与姿态、可达性、重复定位、防护等级"选取；固定协作臂的成熟生态（如 UR+）可作为末端与视觉选型参考。
+末端：优先覆盖一个工件族；多品种靠夹爪快换+工件模板，不追求一只夹爪通吃。
+视觉：导航激光与操作视觉分工——前者用于安全通行与粗定位，后者用于到站局部配准与抓取确认；基准标记（如 AprilTag）仅为候选，必须在油污、切屑、反光条件下实测。
+接口：协议跟随目标机床实际 I/O，缺什么网关再补什么。
+## 4.5 工作流程与精度链
+图4-3　移动上下料工作流程状态机：正常顺序、异常重试与安全停机→人工接管分支
+AMR 车间定位只负责"抵达正确机台附近"；Docking 把底盘约束到可重复工位区；局部相机读工位固定基准与工件/夹具特征、更新工位坐标系；臂按更新后位姿执行；导向面/夹具/末端柔顺吸收残余导入误差；最终由夹紧到位、工件在位、过程信号确认。误差在每层重测收敛，不能把 AMR 标称导航误差直接当作最终装夹误差——已有量化研究表明纯航迹误差可达近百毫米，经建图与视觉补偿后可压到毫米级[9]。Stäubli HelMo 的工程实践也印证了这一路线：到站后用工位三个固定定位点自定位、误差不超过 0.1 mm 后再机械锁紧，安全功能达 SIL3/PLe[19]。
+图4-4　到站局部二次定位：底盘粗到站后读取工位固定基准、更新工件坐标系
+图4-5　CNC 上下料：臂开门后取成品、装毛坯，经夹紧/在位确认后才允许主轴启动
+图4-6　安全停机与人工接管：人员侵入或信号冲突触发安全停机，保留事务状态等待人工处理
+## 4.6 可行性分析
+(a) 技术可行性与分阶段验证路线。已有技术基础齐备：工业 AMR 到站、机械臂机床上下料、视觉局部配准、PLC 状态互锁、任务调度均有现成产品；真正的风险在于把"跨分散机台自主移动"与"可恢复操作"合成一个可靠系统。据此设四阶段门槛：①台架阶段——一套工件/夹具/模拟 CNC I/O，做抓取、放置、在位确认、状态机与故障注入；②单机阶段——接一台真实 CNC，先不动底盘，核对开门/夹紧/主轴停止/退出等互锁并完成安全评估；③双机移动阶段——在两台 CNC 间测导航、Docking、局部配准、资源调度与任务中断恢复；④现场试运行——与人工/固定臂/行走轴按同工件族比较，连续记录服务次数、失败类别、人工接管、机床等待与非计划停机。夹紧/在位误判、错误程序启动、人员侵入不停机等安全问题一旦出现即立即暂停。
+(b) 经济可行性。先给评价框架，再嵌入一组说明性算例。
+TCO/增量 NPV 框架：设评价期 T 年、折现率 r。
+（4-1）
+（4-2）
+所有变量必须来自现场台账或正式报价；只有当移动方案相对人工、固定臂、行走轴的 ΔNPV 都为正，才有优先投资理由。关键变量须现场采集，不预填漂亮数字：
+表4-3　经济评价关键变量现场采集表（待现场采集）
+以下为展示评价方法而构造的假设性算例，所有时间、价格、收益均非实测，取值为行业常见区间的中性假设；正式结论必须用现场台账与正式报价按同一公式重算。
+表4-4　算例时间参数假设（单位：s，估算）
+表4-5　算例成本与收益参数假设（单位：元，估算）
+（4-3）
+（4-4）
+（4-5）
+（4-6）
+（4-7）
+表4-6　单台机器人可零等待服务机台数（Ts=45 s；格内为 Nmax / 实用 Nprac，估算）
+表4-7　机器人利用率与巡回时间（Tc=480 s，Ts+Tt=105 s，估算）
+表4-8　四方案年化总成本对比（元/年，估算）
+表4-9　移动机器人相对人工的简单回收期（夜间新增 5 h/天、300 天、N=4，估算）
+注（口径说明）：本表夜间新增产量按一台机器人可零等待服务的机台上限 N=4 测算"产能潜力"；而本组推荐配置按经济临界 N*≈3 取值（见表4-8 与下文算例结论）。二者回答的问题不同——N=4 用于估计收益上限，N*≈3 用于给出稳健的落地配置，故不存在"算 N=4 却建议 3 台"的矛盾。
+算例结论（估算）：①在 Tc=8 min、转场 60 s 基准下，一台移动复合机器人最多可对约 4 台 CNC 实现"完工即服务"，考虑波动建议配置 3 台（ρ≈66%），超过 4 台将出现排队等待；②经济临界机台数 N*≈3——与每台 CNC 配固定协作臂相比，N=2 时移动方案年化成本反而高约 1.2 万元，N≥3 后更省、N=4 时每年节省约 15.7 万元，这是最稳健、不依赖夜间订单假设的论据；③相对人工的回收期对"夜间/周末是否有真实订单"高度敏感，区间约 1.2–12.8 年、基准约 2.8 年，"释放工时"若仅为转岗不能计为节省；④机台若能排成直线且布局长期稳定，桁架/行走轴（年化约 21–23 万元）通常更可靠，应优先选用，移动复合方案的价值集中在机台分散、多排布局、负荷错峰且布局会调整的车间；⑤上述全部数值为估算，临界条件须由现场实测 Tc/Ts/Tt、同口径报价与订单数据求解；任一前提不成立（N<3、无夜间订单、集成严重超支）应停止商业化论证。
+## 4.7 创新点与价值
+本方案的创新点不是 AMR、机械臂、相机、基准标记或状态机本身——这些都有现成产品，国内复合机器人市场亦在快速增长[4]。真正的创新在于以"机台工位模板"为复用单位，把分层定位、物料与程序三方交叉核对、每步操作结果确认、有限自主恢复、人工接管边界与任务事务回滚，组织成一套面向分散 CNC 的可恢复控制策略。本组将其定位为系统集成与应用模式优化，不声称新算法专利，也不声称行业首创。其价值成立的前提是：可移动性真实扩大了服务范围，且跨机转场时间不吞噬等待时间收益。
+## 4.8 潜在风险与应对
+表4-10　风险登记与应对（诚实声明，含不可达情形）
+# 第5章 总结与展望
+## 5.1 主要发现与结论
+本报告围绕“智能复合机器人（底盘+机械臂）在工业 CNC 上下料与车间物流中的价值”展开调研，形成三点结论。
+复合机器人的价值定位是“操作能力的流动化”，而非“更好的机械臂”。UR 的成功案例表明，固定工位协作臂做 CNC 上下料已成熟到可规模复制——易用编程、内置安全、UR+ 生态与柔性重部署共同压低了自动化门槛；但一台臂只能守一个工位。
+案例教训说明边界比能力更重要：Fetch 被 Zebra 收购又在 2026 年以约 2000 万美元对价出售给 Skild，这是一次经营路线退出而非技术失败——它警示我们在 hype 周期顶点收购、瞄准仅数亿美元的细分、面对中国制造占据全球一半以上 AMR 的格局时，规模化远比做出一台样机困难。
+本组创新方案“多机台 CNC 共享上下料复合机器人”只在特定条件下成立，它以“机台工位模板”为复用单位，用分层定位与每步确认收敛误差，用硬件安全互锁守住红线；说明性算例（全部为估算）显示经济临界机台数 N*≈3、相对人工基准回收期约 2.8 年，而直线布局下桁架/行走轴更优。
+## 5.2 趋势展望
+基于本次调研发现与行业证据，对四个方向作有理有据的前瞻。
+其一，具身智能与大模型（VLA/任务规划）。Fetch 研究版之所以仍是 OpenAI 多目标强化学习与 HER 的标准平台[48]，说明“大模型+移动操作”的科研热度正在从仿真走向真机；但半自主机床服务研究也表明，工作空间模型不准会损坏昂贵设备，因此近中期更现实的形态不是“端到端大模型全自动干活”，而是可变自主（variable autonomy）——高层任务由模型规划、关键动作由人审批、高不确定区切遥操作[18,52]。
+其二，5G 与云化机器人将调度、地图与日志上移，使多台复合机器人的交通管理与工位模板远程下发成为可能，但断网安全态、事务回滚必须留在本地。
+其三，数字孪生的价值在于把“工位模板预配置+现场验证”前置到仿真，减少现场试错——但正如部署经验所强调，仿真不能替代实测 SLAM 与现场安全验证[23]。
+其四，多机协同调度是放量的关键：当单台机器人只能经济地服务约 3 台 CNC 时，车间级效率取决于多机调度如何错峰排队，这与 Fetch 时代“卖几台给小客户”的商业模式根本不同。
+总体看，复合机器人的下一程不是追逐“更像人”，而是把可靠性、可恢复性与经济性做成可被现场检验的工程指标。
+# 参考文献
+[1] International Federation of Robotics (IFR), "World Robotics 2025 report – Industrial Robots: Global Robot Demand in Factories Doubles Over 10 Years," press release, Frankfurt, Sep. 25, 2025. [Online]. Available: https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years (accessed Oct. 4, 2026).
+[2] IFR, "Presentation of World Robotics 2025 – Service Robots," World Robotics 2025, Sep. 2025. [Online]. Available: https://ifr.org/downloads/press_docs/Press_Conference_2025_SR.pdf (accessed Oct. 4, 2026).
+[3] IFR Statistical Department, "Executive Summary: World Robotics 2025 – Service Robots," 2025. [Online]. Available: https://ifr.org/img/worldrobotics/Executive_Summary_WR_2025_Service_Robots.pdf (accessed Oct. 4, 2026).
+[4] 移动机器人（AGV/AMR）产业联盟（CMR）, 新战略移动机器人产业研究所. 具身智能复合移动机器人产业发展蓝皮书（2025版）[R/OL]. 2025 [2026-10-04]. 2025-10-29 发布于“2025具身智能移动机器人产业峰会”（上海）. Available: https://www.eet-china.com/mp/a448652.html（蓝皮书发布报道）.
+[5] International Federation of Robotics (IFR), "A Mobile Revolution: How Mobility Is Reshaping Robotics," white paper, Jun. 2021. [Online]. Available: https://ifr.org/post/the-mobile-revolution (accessed Oct. 4, 2026).
+[6] 工业和信息化部, 国家发展改革委等十五部门. 关于印发《“十四五”机器人产业发展规划》的通知（工信部联规〔2021〕206号）[EB/OL]. 2021-12-21 [2026-10-04]. Available: https://www.gov.cn/zhengce/zhengceku/2021-12/28/content_5664988.htm.
+[7] 工业和信息化部等十七部门. 关于印发《“机器人+”应用行动实施方案》的通知（工信部联通装〔2022〕187号）[EB/OL]. 2023-01-18 [2026-10-04]. Available: https://www.gov.cn/zhengce/zhengceku/2023-01/19/content_5738112.htm.
+[8] 工业和信息化部, 中央网信办, 国家发展改革委等八部门. 关于印发《“人工智能+制造”专项行动实施意见》的通知（工信部联科〔2025〕279号）[EB/OL]. 2025-12-25 [2026-10-04]. Available: https://www.gov.cn/zhengce/zhengceku/202601/content_7054201.htm.
+[9] A. Hifi, W. Jackson, C. Loukas, M. Shields, A. Poole, E. Mohseni, C. N. MacLeod, G. Dobie, S. G. Pierce, T. O'Hare, G. Munro, J. O'Brian-O'Reilly, and R. W. K. Vithanage, "A Quantitative Investigation for Deployment of Mobile Collaborative Robots in High-Value Manufacturing," arXiv:2406.06353, 2024. [Online]. Available: https://arxiv.org/abs/2406.06353 (accessed Oct. 4, 2026).
+[10] 姚陈鹏, 石文博, 刘成菊, 陈虹, 陈启军. 移动机器人导航技术综述[J]. 中国科学: 信息科学, 2023, 53(12): 2303–2324. DOI: 10.1360/SSI-2022-0420. [Online]. Available: http://scis.scichina.com/cn/2023/SSI-2022-0420.pdf (accessed Oct. 4, 2026).
+[11] R. Parasuraman, "Few Common Failure Cases in Mobile Robots," arXiv:1508.03000, Aug. 12, 2015. [Online]. Available: https://arxiv.org/abs/1508.03000 (accessed Oct. 4, 2026).
+[12] J. James, G. Clarke, R. Mathew, B. Mulkeen, and N. Papakostas, "On Reducing the Localisation Error of Modern Mobile Robotic Platforms," Procedia CIRP, vol. 112, pp. 168–173, 2022 (15th CIRP Int. Conf. on Intelligent Computation in Manufacturing Engineering). DOI: 10.1016/j.procir.2022.09.067. [Online]. Available: https://doi.org/10.1016/j.procir.2022.09.067 (accessed Oct. 5, 2026).
+[13] H. Fakhruldeen, D. Marquez-Gamez, and A. I. Cooper, "Development of a ROS Driver and Support Stack for the KMR iiwa Mobile Manipulator," in Towards Autonomous Robotic Systems: 22nd Annual Conference (TAROS 2021), Proceedings. Cham: Springer, 2021, pp. 304–314. DOI: 10.1007/978-3-030-89177-0_31. [Online]. Available: https://lcas.lincoln.ac.uk/wp/wp-content/uploads/2021/09/t6.2-TAROS2021paper33.pdf (accessed Oct. 4, 2026).
+[14] Fetch Robotics, Inc., "Fetch & Freight Manual – Research Edition (ROS Noetic documentation)," incl. robot hardware specifications and product discontinuation notice (no longer supported or sold by Zebra Technologies as of 2024). [Online]. Available: https://fetchrobotics.github.io/docs/ (accessed Oct. 7, 2026).
+[15] D. Pavlichenko, G. Martín García, S. Koo, and S. Beetz, "KittingBot: A Mobile Manipulation Robot for Collaborative Kitting in Automotive Logistics," in Proc. 15th Int. Conf. Intelligent Autonomous Systems (IAS-15), 2018; arXiv:1809.05380. [Online]. Available: https://arxiv.org/abs/1809.05380 (accessed Oct. 4, 2026).
+[16] R. Y. Tsai and R. K. Lenz, "A new technique for fully autonomous and efficient 3D robotics hand/eye calibration," IEEE Trans. Robotics and Automation, vol. 5, no. 3, pp. 345–358, Jun. 1989. DOI: 10.1109/70.34770.
+[17] C. Anderson, B. Axelrod, J. P. Case, J. Choi, M. Engel, G. Gupta, F. Hecht, J. Hutchison, N. Krishnamurthi, J. Lee, H. D. Nguyen, R. Roberts, J. G. Rogers, A. J. B. Trevor, H. I. Christensen, and C. Kemp, "Mobile Manipulation: A Challenge in Integration," in Proc. SPIE 6962, Unmanned Systems Technology X, 69620L, 2008, pp. 195–203. DOI: 10.1117/12.777329. [Online]. Available: https://www.spiedigitallibrary.org/conference-proceedings-of-spie/6962/1/Mobile-manipulation-a-challenge-in-integration/10.1117/12.777329.short (accessed Oct. 4, 2026).
+[18] S. Al-Hussaini, S. Thakar, H. Kim, P. Rajendran, B. C. Shah, J. A. Marvel, and S. K. Gupta, "Human-Supervised Semi-Autonomous Mobile Manipulators for Safely and Efficiently Executing Machine Tending Tasks," arXiv:2010.04899, 2020. [Online]. Available: https://arxiv.org/abs/2010.04899 (accessed Oct. 4, 2026).
+[19] Stäubli Robotics, "Mobile Robot System MRS90 (formerly HelMo)," product page. [Online]. Available: https://www.staubli.com/bg/en/robotics/products/mobile-robot-system.html (accessed Oct. 4, 2026).
+[20] Zurich University of Applied Sciences (ZHAW), "Swiss Digital Learning Factory SmartPro 40" (Stäubli TX2-90L collaborative robot), Institute of Mechatronic Systems (IMS) equipment page. [Online]. Available: https://www.zhaw.ch/en/engineering/institutes-centres/ims/swiss-digital-learning-factory-smart-pro-40 (accessed Oct. 5, 2026).
+[21] F. Stulp, A. Fedrizzi, and M. Beetz, "Action-Related Place-Based Mobile Manipulation," in Proc. 2009 IEEE/RSJ Int. Conf. Intelligent Robots and Systems (IROS 2009), St. Louis, MO, USA, 2009, pp. 3115–3120. [Online]. Available: https://ieeexplore.ieee.org/document/5354281/ (accessed Oct. 4, 2026).
+[22] F. Xia, C. Li, R. Martín-Martín, O. Litany, A. Toshev, and S. Savarese, "ReLMoGen: Integrating Motion Generation in Reinforcement Learning for Mobile Manipulation," in Proc. 2021 IEEE Int. Conf. Robotics and Automation (ICRA), 2021. [Online]. Available: https://ieeexplore.ieee.org/document/9561315/ (accessed Oct. 4, 2026).
+[23] S. Elliott, C. Raimbert, D. King, S. Fuchs, and B. Clune, "Lessons Learned from Large-Scale Mobile Robot Deployments in Warehouse Environments," in Proc. RSS 2022 Workshop "Mind the Gap: Opportunities and Challenges in the Transition Between Research and Industry," Columbia University, New York, NY, USA (hybrid), Jul. 1, 2022. [Online]. Available: https://realworldrobots.github.io/assets/files/Warehouse_Deployments.pdf (accessed Oct. 4, 2026).
+[24] KUKA AG, "KMR iiwa – Autonomous Mobile Robot System," product page. [Online]. Available: https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iiwa (accessed Oct. 4, 2026).
+[25] Mobile Industrial Robots (MiR), "New Mobile Collaborative Robot Combines High-Payload Autonomous Mobility and Precision Robotics Arm (MiR MC600)," press release, Odense, Denmark, Nov. 20, 2024. [Online]. Available: https://www.mobile-industrial-robots.com.cn/zh/news-center/new-mobile-collaborative-robot-combines-high-payload-autonomous-mobility-and-precision-robotics-arm-to-drive-industrial-automation-to-new-heights (accessed Oct. 4, 2026).
+[26] OMRON Robotics, "LD-250 Autonomous Mobile Robot," product page. [Online]. Available: https://robotics.omron.com/products/mobile-robots/ld-series/ld-250/ (accessed Oct. 4, 2026).
+[27] KUKA AG, "KMR iiwa – a New Generation of Mobile Robotics," product presentation, Apr. 2016, p. 21 (KMP omniMove 400: additional payload max. 200 kg; self-weight approx. 400 kg). [Online]. Available: https://www.kuka.com/-/media/kuka-corporate/documents/products/20160411_productpresentation_kmr-iiwa_en.pdf (accessed Oct. 5, 2026).
+[28] 中科新松多可机器人 (DUCO), “新松多可智能搬运/复合方案,” 新闻中心. [Online]. Available: https://ducorobots.cn/newsinfo/360.html (accessed Oct. 4, 2026).
+[29] 斯坦德机器人. 以“1+N+X”理念提供复合机器人高效解决方案[EB/OL]. [2026-10-07]. Available: https://www.163.com/dy/article/JMO1248J0530UFIR.html.
+[30] International Organization for Standardization (ISO), "ISO 3691-4:2023 – Industrial trucks – Safety requirements and verification – Part 4: Driverless industrial trucks and their systems," 2nd ed., 2023. [Online]. Available: https://www.iso.org/standard/83545.html (accessed Oct. 4, 2026).
+[31] ISO, "Industrial robot safety bundle – ISO 10218-1:2025 & ISO 10218-2:2025: Robotics – Safety requirements," 2025. [Online]. Available: https://www.iso.org/publication/PUB200102.html (accessed Oct. 4, 2026).
+[32] ISO, "ISO/TS 15066:2016 – Robots and robotic devices – Collaborative robots," 2016. [Online]. Available: https://www.iso.org/standard/62996.html (accessed Oct. 4, 2026).
+[33] Universal Robots A/S, "UR10e – e-Series Datasheet," product technical datasheet (updated Dec. 2024). [Online]. Available: https://www.universal-robots.com/media/1807466/ur10e_e-series_datasheets_web.pdf (accessed Oct. 4, 2026).
+[34] Universal Robots A/S, "UR10e Product Fact Sheet," version 5.1.4.3, Jun. 2023 (17 configurable safety functions, certified by TÜV NORD). [Online]. Available: https://www.universal-robots.com/media/1828411/ur-product-factsheets-ur10e-06_2023-en-version-5-1-4-3.pdf (accessed Oct. 5, 2026).
+[35] Universal Robots, "Dual-Spindle CNC Tending | UR10e at RCM Industries," Cobot Case Stories. [Online]. Available: https://www.universal-robots.com/case-stories/rcm-industries/ (accessed Oct. 4, 2026).
+[36] Universal Robots, "Versatile Machine Tending Cobot Is Quickly Redeployed to Meet Changing Demand (WST Fab)," Cobot Case Stories. [Online]. Available: https://www.universal-robots.com/case-stories/wst-fab/ (accessed Oct. 4, 2026).
+[37] Universal Robots, "CNC Milling Parts | UR10e at Endutec GmbH," Cobot Case Stories. [Online]. Available: https://www.universal-robots.com/case-stories/endutec-gmbh/ (accessed Oct. 4, 2026).
+[38] Universal Robots, "Temar Sp. z o.o.," Cobot Case Stories. [Online]. Available: https://www.universal-robots.com/case-stories/temar-sp-z-oo/ (accessed Oct. 4, 2026).
+[39] Robotiq, "Fusion OEM Doubles Production Capacity in CNC Machining Operations," written customer case study, May 9, 2019. [Online]. Available: https://blog.robotiq.com/hubfs/Robotiq%20Kits%20for%20Partners/UR%20Robotiq%20Kit%20for%20Partners/Plug%20and%20Play%20Components/2F-85%20and%202F-140%20Adaptive%20Grippers/Case%20studies/Fusion%20OEM/Written%20Story/Case_Study_Fusion_OEM.pdf (accessed Oct. 5, 2026).
+[40] Universal Robots, "Machine Tending Fact Sheet (2023)," 2023. [Online]. Available: https://www.universal-robots.com/media/1826972/universal-robots-machine-tending-fact-sheet-2023.pdf (accessed Oct. 4, 2026).
+[41] Teradyne, Inc., "Form 10-K for the fiscal year ended December 31, 2024," filed Feb. 20, 2025, SEC EDGAR, Accession No. 0000950170-25-023784. [Online]. Available: https://www.sec.gov/Archives/edgar/data/97210/000095017025023784/ter-20241231.htm (accessed Oct. 4, 2026).
+[42] Zebra Technologies Corporation, "Form 10-K for the fiscal year ended December 31, 2025," filed Feb. 12, 2026, SEC EDGAR, Accession 0001628280-26-007668. [Online]. Available: https://www.sec.gov/Archives/edgar/data/877212/000162828026007668/zbra-20251231.htm (accessed Oct. 4, 2026).
+[43] Zebra Technologies Corporation, "Form 8-K," dated Dec. 9, 2025 (filed Dec. 15, 2025), SEC EDGAR, Accession 0001628280-25-056882. [Online]. Available: https://www.sec.gov/Archives/edgar/data/877212/000162828025056882/zbra-20251209.htm (accessed Oct. 4, 2026).
+[44] Zebra Technologies Corporation, "Form 10-Q for the quarterly period ended April 4, 2026," SEC EDGAR, Accession 0001628280-26-034109. [Online]. Available: https://www.sec.gov/Archives/edgar/data/877212/000162828026034109/zbra-20260404.htm (accessed Oct. 4, 2026).
+[45] Zebra Technologies Corporation, "Form 10-Q for the quarterly period ended July 4, 2026," SEC EDGAR, Accession 0001628280-26-052550. [Online]. Available: https://www.sec.gov/Archives/edgar/data/877212/000162828026052550/zbra-20260704.htm (accessed Oct. 4, 2026).
+[46] Skild AI Team, "Skild AI Acquires Zebra Technologies' Robotics Arm to Bring Omni-Bodied Intelligence to Warehouses," Skild AI Blog, Apr. 15, 2026. [Online]. Available: https://www.skild.ai/blogs/skild-zebra (accessed Oct. 4, 2026).
+[47] A. Sharma, "Zebra Technologies Winds Down AMR Division: Analysis," Interact Analysis (via Connectivity4IR), 2025. [Online]. Available: https://www.connectivity4ir.co.uk/article/219910/Zebra-Technologies-winds-down-AMR-division--Analysis.aspx (accessed Oct. 4, 2026).
+[48] M. Andrychowicz, F. Wolski, A. Ray, J. Schneider, R. Fong, P. Welinder, B. McGrew, J. Tobin, P. Abbeel, and W. Zaremba, "Hindsight Experience Replay," in Proc. Advances in Neural Information Processing Systems (NeurIPS) 30, 2018; arXiv:1707.01495. [Online]. Available: https://arxiv.org/abs/1707.01495 (accessed Oct. 4, 2026).
+[49] 新华社（新华网）, “通用技术沈阳机床：‘黑灯工厂’24小时不间断运转,” 新华社沈阳电（记者武江民、洪可润）, Sep. 7, 2026. [Online]. Available: http://www.xinhuanet.com/fortune/20260907/ba31ba19ba6c44e9b04f6cc75c7989ea/c.html (accessed Oct. 5, 2026).
+[50] 芜湖市产业创新中心, “场景应用能力清单（第八批）：埃夫特 ER210 行走轴加工单元,” 政府发布（企业申报口径）, Jan. 12, 2024. [Online]. Available: https://cczx.wuhu.gov.cn/whscjcxyy/cjnlqd/8568138.html (accessed Oct. 5, 2026).
+[51] Enabled Robotics (now hosted by Mobile Industrial Robots), "ER-FLEX Mobile Cobot (MiR mobile base + Universal Robots arm)," product page and 2024 brochure. [Online]. Available: https://mobile-industrial-robots.com/products/mir-go/enabled-robotics-MC250 (accessed Oct. 5, 2026).
+[52] C. A. Contreras, A. Rastegarpanah, R. Stolkin, and M. Chiou, "A Mini-Review on Mobile Manipulators with Variable Autonomy," in Proc. IEEE RO-MAN 2024 Workshop on Variable Autonomy for Human-Robot Teaming, 2024; arXiv:2408.10887. [Online]. Available: https://arxiv.org/abs/2408.10887 (accessed Oct. 4, 2026).
+[53] Stäubli Robotics, "HelMo Mobile Robot System – Workstation Relocalization," product briefing, China International Industry Fair (CIIF), Shanghai, 2018.
+[54] 罗欣, 丁晓军. 地面移动作业机器人运动规划与控制研究综述[J]. 哈尔滨工业大学学报, 2021, 53(1): 1-15. DOI: 10.11918/201910067.
+[55] 节卡机器人. JAKA Zu7 协作机器人[EB/OL]. [2026-10-07]. Available: https://www.jaka.com/zh/productDetails/JAKA_Zu7.
+[56] 遨博智能. AUBO-i 系列机械臂用户手册[EB/OL]. [2026-10-07]. Available: https://developer.aubo-robotics.cn/hardware/user_manual/robot_arm_i_user_manual.html.
+[57] Universal Robots A/S, "History – Universal Robots Through the Years" (2025: 100,000 cobots and counting). [Online]. Available: https://www.universal-robots.com/about-us/history/ (accessed Oct. 7, 2026).
+# 附录A 移动上下料“任务状态机”伪代码
+STATE = IDLE
+on TASK_RECEIVE(task):                       # task: {machine_id, part_id, program_no}
+STATE = NAVIGATE_TO_STANDBY
+loop:
+switch STATE:
+case IDLE:            wait next task
+case NAVIGATE_TO_STANDBY:
+navigate(machine.standby_pose);  if blocked -> SAFETY_STOP("obstacle")
+STATE = DOCK
+case DOCK:
+repeat_dock();  if dock_quality < MIN -> SAFETY_STOP("dock_failed")
+STATE = LOCAL_LOCALIZE
+case LOCAL_LOCALIZE:
+read_fixture_reference();  update(workpiece_frame)
+if marker_missing or confidence<MIN -> SAFETY_STOP("localization_drift")
+STATE = VERIFY_CNC
+case VERIFY_CNC:
+read(cnc.state, door, chuck, spindle);
+assert(task.program_no == cnc.program_no and task.part_id == workpiece.id)
+if mismatch -> LOCK_AND_HUMAN("part/program_mismatch")
+if spindle_not_stopped or door_not_openable -> LOCK_AND_HUMAN("cnc_not_ready")
+STATE = WAIT_CYCLE_DONE
+case WAIT_CYCLE_DONE:
+wait(cnc.cycle_complete == true)   # robot must not open door early
+STATE = REQUEST_DOOR_OPEN
+case REQUEST_DOOR_OPEN:                  # 仅“请求”，不直接驱动门
+request(open_door);  wait(door_open == true);
+if timeout -> LOCK_AND_HUMAN("door_open_timeout")
+STATE = EXTRACT_FINISHED
+case EXTRACT_FINISHED:
+arm.move(to_finished_part); grasp(); verify(gripper_closed, force_ok)
+if not closed: release_and_retreat(); retry = retry+1
+if retry > 1 -> SAFETY_STOP("pick_failed")
+STATE = LOAD_BLANK
+case LOAD_BLANK:
+arm.move(to_blank); place_in_chuck(); wait(chuck_engaged == true)
+if chuck_signal_inconsistent -> SAFETY_STOP("chuck_conflict")
+STATE = ARM_EXIT
+case ARM_EXIT:
+arm.move_to_safe_zone(); if collision_risk -> SAFETY_STOP("arm_collision_risk")
+STATE = CLOSE_DOOR_AND_START
+case CLOSE_DOOR_AND_START:               # 全部走硬件互锁，软件不绕过
+request(close_door); wait(door_closed); request(cnc.start)
+if door_not_closed or start_denied -> LOCK_AND_HUMAN("interlock_denied")
+log(task, result=DONE); STATE = IDLE
+# 异常公共分支（任何状态可进入）
+on ESTOP or PERSON_IN_ZONE:
+SAFETY_STOP("e-stop/person")
+on NETWORK_LOSS:
+hold_current_safe_state; do NOT move by cached plan;
+on reconnection: re-read(cnc, chuck, door, workpiece) from PHYSICAL state
+then resume from checkpoint, not from cache
+on ANY_FAULT unrecoverable:
+LOCK_AND_HUMAN(reason)   # 保留事务{取出/装入/未启动}，等待人工接管
+# 附录B 底盘导航主循环伪代码
+# 定位 -> 全局规划 -> 局部规划/避障 -> Docking 的主循环
+map = load_map(workshop.yaml)
+amcl = init_amcl(map)                 # SLAM 先验图 + AMCL 自适应蒙特卡洛定位
+planner_global = AStarPlanner(map)   # f = g + h，兼顾实时性与完备性[10]
+planner_local  = DWAPlanner()        # 局部避障，输出速度指令
+on waypoint_goal(target):
+pose = amcl.update(lidar_scan, odom, imu)     # 融合航迹与观测
+if pose.uncertainty > MAX:
+relocalize_near_fixed_reference(); continue
+path = planner_global.plan(pose, target.coarse_pose)
+if path is None: replan(alternate_route); timeout -> REPORT_BLOCKED
+while not arrived_at(target.coarse_pose):
+scan = safety_lidar.read()                # 独立安全激光，与导航激光隔离
+if scan.person_or_obstacle_in_stop_zone():
+robot.speed = 0; safety_stop(); continue
+cmd = planner_local.compute_velocity(pose, path, scan)
+robot.drive(cmd)
+pose = amcl.update(lidar_scan, odom, imu)
+# 粗到站完成后进入 Docking：粗定位 ≠ 装夹定位
+robot.speed = slow_docking_speed
+while docking.quality < MIN:
+read(target.fiducial or fixture_reference)
+refine(base_pose, reference_observation)   # 视觉/基准二次定位[9]
+if attempts > MAX:
+return_to_standby(); REPORT("dock_failed")
+dock_locked = True
+notify(task_layer("DOCKED"))                  # 交还任务状态机执行臂操作
+
+[表格1]
+维度 | AGV（自动导引车） | AMR（自主移动机器人） | 复合机器人（Mobile Manipulator）
+导航方式 | 依赖导引线、磁条、二维码等外部标记，不能自行建图 | 用传感器检测障碍、在自由空间实时计算无碰撞路径并重规划，而非预设路径[5] | 在 AMR 之上集成操作臂，兼具自主移动与作业能力[5]
+柔性 | 低，路径固定、改线需改造基础设施 | 高，可动态避障、重规划 | 高，可随工位/工件变化重新分配移动与作业任务
+操作能力 | 无（仅搬运） | 无（或仅被动附件） | 有（上下料、取放、对接、检测）
+典型场景 | 固定产线间物料搬运 | 车间/仓储内部物流配送 | CNC/机床上下料、半导体晶圆盒转运与上下料、车间物流+工位操作一体化[4]
+
+[表格2]
+算法 | 类型 | 完备性 | 最优性 | 实时性 | 适用场景
+Dijkstra | 全局/图搜索 | 完备 | 最优 | 较慢 | 小地图、需最短路[10]
+A*（f=g+h） | 全局/图搜索 | 完备 | 启发可采纳时最优 | 快于 Dijkstra | 通用全局路径规划[10]
+JPS | 全局/图搜索 | 完备 | 最优 | 更快 | 栅格地图大规模搜索[10]
+PRM | 全局/采样 | 概率完备 | 基本 PRM 不保证最优 | 多查询复用快 | 高维构型空间[10]
+RRT/Bi-RRT、RRT* | 全局/采样 | 概率完备 | 普通 RRT 不保证最优；RRT* 渐近最优 | 高维构型空间搜索快 | 高维全局路径、机械臂构型规划[10]
+DWA/DWB、TEB（Nav2 控制器） | 局部/速度空间 | 不完备 | 局部最优 | 强实时（毫秒级） | ROS 2 工程动态避障（工程实现惯例）[10]
+
+[表格3]
+方案 | 传感器/原理 | 典型精度 | 优点 | 缺点
+纯航迹推算（轮速编码器） | 轮式里程计积分 | 旋转工况误差约 93 mm、累计 >100 mm | 无源、无外部设施 | 误差随时间累积、漂移大[9]
+SLAM + AMCL 激光建图 | 2D 激光 + 自适应蒙特卡洛定位 | 建图后横移 <2 mm、低速工况 <2.5 mm、最差重复性 <7 mm | 自主建图、免磁条 | 受黑色漆面/水面等虚假激光值干扰[9,11]
+多传感器融合（行业口径） | 激光+深度相机+IMU+里程计（+力觉） | 约 ±5 cm 定位、200 ms 感知决策 | 鲁棒、数万平方米一次建图 | 系统复杂、实时集成难[4]
+视觉/AR 标签二次纠偏 | 纯 SLAM 偏差 50–100 mm → AR Tags+视觉 ≤10 mm | 降低 >80%；独立视觉补偿研究达 0.19 mm（非 KMR 实测） | 消除底盘定位不确定最有效 | 依赖光照与目标可见性[9,12]
+
+[表格4]
+维度 | Eye-in-Hand（腕部相机） | Eye-to-Hand（固定相机）
+安装位置 | 装在机械臂腕部/末端 | 固定于环境、俯视工作区
+视野 | 随臂移动，近距局部精细 | 固定全局视野、覆盖整个工位
+标定 | 需标定相机与末端执行器间变换 | 需标定相机与机器人基坐标系间变换
+优点 | 近距离精度高、可主动靠近目标 | 全局布局稳定、不受臂运动遮挡[15]
+缺点 | 视野受限、可能被工件遮挡 | 距离远、近距细节不足
+
+[表格5]
+协同方式 | 底盘状态 | 精度 | 效率 | 代表工作/实例
+① 先移动后固定操作 | 到站后锁紧/重定位，臂静态作业 | 高（到站重定位 ≤0.1 mm + 臂精调） | 中（到站准备耗时） | HelMo 三参考点重定位+机械锁紧[19,53]；“底盘到位+臂精调”[9]
+② 底盘边到边调后操作 | 底盘微动补偿，臂在微动上作业 | 较高 | 较高 | 精度链串联微调[9]
+③ 移动操作一体化规划 | 底盘与臂联合运动规划 | 取决于协同算法 | 高 | ARPLACE（基于动作相关站位的移动操作）[21]；ReLMoGen（强化学习中集成运动生成）[22]
+
+[表格6]
+产品 | 导航/定位 | 负载 | 臂配置 | 传感器 | 典型场景
+KUKA KMR iiwa | 麦克纳姆轮全向底盘（KMP omniMove 400），标称 ±5 mm[24] | 平台额外部载 ≤200 kg；机械臂 14 kg（LBR iiwa 14 R820）[9,27] | LBR iiwa 7 DoF（可选 7/14 R820），重复约 ±0.1 mm[9] | 双 SICK S300 安全激光[13] | 高价值制造、NDT 检测[9]
+MiR MC600 | 自主移动 | 底盘 600 kg[25] | MiR600 + UR20/UR30[25] | 自研 AMR 传感 | 高负载工业自动化[25]
+Omron LD-250 | 自主移动 | 250 kg，1200 mm/s，续航 13 h（空载）/10 h（满载）[26] | 可加装臂 | 2D 激光导航 | 车间物流搬运[26]
+Fetch | ROS Navigation 栈 | 整机 113.3 kg | 7 DoF 臂，负载 6 kg[14] | 2D 激光 25 m/220° + RGB-D[14] | 科研/仓储研究平台[14]
+
+[表格7]
+厂商 | 形态定位 | 负载 | 精度（厂商口径） | 特点
+新松多可 DUCO | AGV/AMR 系 + 机械臂复合 | 臂负载 3–20 kg[28] | 重复精度最高 ±0.05 mm[28] | 国内复合本体先行者，半导体封测出口[4]
+斯坦德 | AMR 系复合平台 | 半导体场景 AMR 平台 | 平台化方案，工程强调到站视觉二次纠偏[29] | “1+N+X”平台化，洁净车间晶圆/封测配送[29]
+节卡 | 协作机械臂系 | 臂负载 3–30 kg（Zu 系列）[55] | 重复定位精度 ±0.02 mm（Zu7，臂展 819 mm）[55] | 协作臂技术向移动复合延伸[4,55]
+遨博（AUBO）等协作臂厂商 | 协作机械臂系 | 臂负载 3–20 kg（i 系列）[56] | 重复定位精度 ±0.02 mm（i 系列，工作半径 886.5 mm）[56] | 与底盘厂商组合成复合方案[4,56]
+
+[表格8]
+标准号（现行版本） | 适用对象 | 关键内容
+ISO 3691-4:2023 | 无人驾驶工业车辆（AGV）及其系统 | 无人驾驶工业车辆的安全要求与验证[30]
+ISO 10218-1:2025 / -2:2025 | 工业机器人本体（-1）与集成系统（-2） | 工业机器人安全要求；复合臂静止安装部分适用[31]
+ISO/TS 15066:2016 | 协作机器人 | 人机协作安全规范；其功率与力限制等技术内容已并入 ISO 10218-2:2025[31,32]
+
+[表格9]
+参数项 | 官方数值
+负载 Payload | 12.5 kg
+工作半径（臂展） | 1300 mm
+自由度 | 6 个旋转关节
+位姿重复性（按 ISO 9283） | ±0.05 mm
+最大 TCP 速度 | 4 m/s（标称最大值，非协作作业允许速度）
+整机重量（含线缆） | 33.5 kg
+末端法兰六维力/扭矩传感器—量程 | 力 ±100 N；扭矩 ±10 N·m
+末端力/扭矩—精密度 / 准确度 | 力 ±5.0 N / ±5.5 N；扭矩 ±0.2 N·m / ±0.5 N·m
+可配置安全功能 | 17 项（均经 TÜV NORD 认证；官方 Fact Sheet v5.1.4.3）[34]
+合规标准 | EN ISO 13849-1（PLd Cat.3）、EN ISO 10218-1[31]
+实时接口 RTDE | 最高 500 Hz（控制器资源不足时可能跳包）
+
+[表格10]
+时间 | 事件 | 金额 / 关键事实
+2014 | Melonee Wise 创立 Fetch Robotics | —
+2015–2017 | 发布带臂 Fetch + Freight 底盘 | —
+2017–2020 | 重心转向纯 AMR 搬运，带臂版留作研究平台 | —
+2021-08-09 | Zebra 完成收购 Fetch | 总对价 3.01 亿（2.90 亿净现金 + 约 1100 万原持股公允价值）[42]
+2025-12-09 | 提交 Form 8-K，宣布决定处置或退出机器人自动化业务 | 当时预计一次性税前费用最高 8000 万（[43]
+FY2025（10-K） | 记载实际退出费用 | 约 5500 万一次性费用，其中约 4500 万为长期资产减值＝无形 3400 万 + 使用权租赁 800 万 + PP&E 300 万；2025 全年净销售额 53.96 亿；同年以 13.03 亿购 Elo、约 6200 万购 Photoneo[42]
+2026-03-27 | 向 Skild AI 完成出售机器人自动化业务 | 现金+非现金对价合计约 2000 万，Q1 确认税前净收益约 500 万[44]
+2026 Q2 | 拆分 2000 万对价构成 | 900 万首付现金 + 约 900 万 Skild 少数股权 + 200 万托管款[45]
+2026-04-15 | 双方发布新闻稿确认交易 | 公告未披露对价；Skild 看中 Symmetry 履约调度平台，拟叠加其“omni-bodied”基座模型[46]
+
+[表格11]
+# | 问题 | 改进技术方案
+1 | 多物料抓取覆盖 | 多模态末端：气动夹爪+吸盘二合一快换，按物体形状自动切换
+2 | Handoff 误差（底盘停靠→臂可达） | 分层定位：AMR 粗到站后读固定工位基准估计目标位姿，可达性不足则重新 Dock，视觉伺服修正末端轨迹[9]
+3 | 动态环境通行 | 路线分区、交通规则、安全扫描器先行；预测模块与保护停机逻辑隔离
+4 | 低置信度抓取的人工接管成本 | 分层抓取：先抓高置信度 SKU，低置信度标记“需人工”、机器人只搬运到工作站
+5 | 工位/布局差异的重新配置 | 工位模板、地图、路径预配置后现场定位/接口/安全验证，仿真不能替代实测 SLAM
+6 | 任务边界（是否真需臂） | 从“搬运工具”升级为“作业节点”，直接对接产线/货架完成“搬+取+放”一体化
+
+[表格12]
+证据 | 公开内容 | 支持判断 | 不能推出
+沈阳机床"黑灯工厂"报道（新华社具名工厂）[49] | 过去一人最多管 1–2 台机床且需人工上下料；自动化产线整体效率提高 50% | 上下料占用人员、产线级自动化有价值 | 50% 不是移动复合机器人单项收益；AGV 配送+机械臂装夹 ≠ 一体化复合机器人
+芜湖市产业创新中心应用清单（企业申报，政府发布）[50] | 埃夫特行走轴机械臂服务 7 台 CNC、替代 2 人、效率提升 10%（厂商/清单口径，埃夫特官网另载 3 台） | 多机共享一个机械臂是真实工业需求；行走轴是现成竞争方案 | 非自主 AMR 案例；10% 为清单陈述、非第三方实测，不外推本方案
+一线机加工人证言（Fusion OEM） | "我可以把更多时间用来编程，不必自己上下料"[39] | 重复上下料占用熟练工时间 | 供应商网页收录的美国客户证言，非本地调研、非移动机器人效果
+移动操作产品（Enabled Robotics ER-FLEX，MMG）[51] | ER-FLEX 为 MiR 底盘 + UR 臂的移动操作产品，官方定位含机加工上下料； | 移动操作产品已商用、与机床/MES 串联有产品基础 | 该三工位案例未获官方一手证实，未证明已跨分散 CNC 自主移动，未披露可核对 ROI
+半自主移动机床服务研究（Al-Hussaini 等） | 完全自主时工作空间模型不准可能损坏昂贵 CNC，故用人审批仿真+高不确定区遥操作[18] | 不确定条件下人机接管、操作前确认有技术动机 | 初步用户试验 ≠ 量产部署或商业成功
+
+[表格13]
+层级 | 建议构成 | 为什么需要
+业务与任务（决策层） | MES/工单、任务调度、工位模板、状态机、恢复管理器、事件日志 | 防错件/错程序；工位差异留在模板中复用
+移动与到站 | 室内 SLAM/AMCL 定位、全局/局部规划、避障、Docking、充电、交通管理[10] | "到达工位附近"与"进入可操作位姿"分开；导航精度≠装夹精度
+感知层 | 导航 LiDAR/编码器/IMU；独立安全激光扫描器；腕部或工位工业相机；工位基准；夹爪位置/力反馈；CNC I/O | 分别解决走廊导航、人身安全、局部配准、抓取确认、机床状态；基准标记只是候选，须验证油污/反光/遮挡
+操作（执行层） | 机械臂运动规划、碰撞检查、工件位姿估计、受限插装、末端夹爪；可选导向夹具/柔顺机构[15] | 规划器出路径、工业伺服执行轨迹；最终配合由夹具/导向/确认信号共同保证
+接口与安全 | 机床 PLC/CNC I/O（必要时 OPC UA/PROFINET/EtherNet/IP 网关）；安全 PLC、急停、门锁、区域监控 | 协议按目标机床实际接口选型；不能把 ROS 2 当安全总线
+
+[表格14]
+关键变量 | 现场如何采集 | 为什么决定收益
+有效服务机台数 N | 记录实际可共用夹爪/接口、且机器人时间窗不冲突的机台 | 机台名义数量 ≠ 可服务数量
+节拍与机器人占用 | 逐台记录加工、开门/取件/装件/确认/转场/充电用时及波动 | 排队与转场若使机床继续等待，共享反而降产出
+人工可避免成本 | 统计每班人时、岗位调整方案、夜班补贴、新增人员需求 | "释放工时" ≠ 裁员或省工资
+产能变现 | 订单缺口、瓶颈机台、合格率、单件贡献毛利 | 只把有订单且能通过后工序的新增产量计入收益
+完整投资与风险 | AMR、臂、夹爪、工位改造、CNC 接口、安全集成、软件、维保、停机损失报价 | 系统集成及可靠性可能抵消硬件节约
+
+[表格15]
+符号 | 含义 | 基准取值
+Tc | 单台 CNC 一个加工循环时间 | 480（8 min，另取 360/600/900 敏感性）
+Ts | 机器人在机台旁服务时间 | 45
+Tt | 相邻机台转场时间（导航+Docking+二次定位） | 60（另取 45/90 敏感性）
+N | 一台机器人巡回服务的机台数 | 待求
+
+[表格16]
+符号 | 含义 | 基准取值
+Imob | 移动复合机器人部署到位价 | 500,000（区间 40万–60万）
+mmob / emob | 年维保软件费率 / 年能耗 | 10% / 6,000
+Ifix | 每台固定协作臂部署到位价 | 250,000（区间 20万–30万）
+mfix / efix | 固定臂年维保费率 / 单台年能耗 | 8% / 2,000
+Igan | 桁架/行走轴投资 = 350,000 轨道 + 200,000 臂 + 30,000×N 工位 | N=4 时 670,000
+mgan / egan | 桁架年维保软件费率 / 桁架年能耗（估算） | 8% / 8,000
+r / T | 折现率 / 评价期 | 8% / 5 年
+CL | 一名操作工年综合用工成本 | 100,000
+mp | 新增合格零件单件贡献毛利 | 6（区间 4–10）
+
+[表格17]
+Tc（行）／Tt（列） | 45 s | 60 s | 90 s
+360 s | 4 / 3 | 3 / 2 | 2 / 2
+480 s | 5 / 4 | 4 / 3 | 3 / 3
+600 s | 6 / 5 | 5 / 4 | 4 / 3
+900 s | 10 / 8 | 8 / 7 | 6 / 5
+
+[表格18]
+N | ρ | Tround（s） | 说明
+2 | 43.8% | 210 | 富余大
+3 | 65.6% | 315 | 推荐（裕量充足）
+4 | 87.5% | 420 | 零等待上限附近
+5 | 109.4% | 525 | 超出 Tc，机台每循环等待约 45 s
+
+[表格19]
+N | 每台固定臂 | 移动复合 | 移动相对固定节省 | 桁架/行走轴（仅直线可行）
+2 | 169,228 | 181,228 | −12,000（移动更贵） | 209,578
+3 | 253,842 | 181,228 | +72,614 | 219,492
+4 | 338,456 | 181,228 | +157,228 | 229,406
+
+[表格20]
+情景 | 可避免人工（人） | 产量实现率 | mp（元） | 年净现金（元） | 回收期
+悲观 | 0.5 | 25% | 4 | 39,000 | 12.8 年/不建议
+基准 | 1.0 | 50% | 6 | 179,000 | 2.79 年
+乐观 | 1.5 | 75% | 10 | 431,500 | 1.16 年
+
+[表格21]
+风险 | 后果 | 控制与验证
+机台状态/程序错配 | 错件/错程序致报废、设备损伤 | 工单、工件 ID、机台程序号三方核对；冲突即锁定，不允许启动
+Docking/标定漂移 | 臂目标位姿偏离、夹具干涉 | 每次到站复测工位基准；置信度不足不运动；周期手眼标定[16]
+油污/切屑/反光 | 视觉误识别、夹爪打滑、工件坐不实 | 抗污染布置、照明、吹扫/清洁；抓取与放置独立确认
+安全区域与机床互锁 | 人员受伤、机床碰撞 | 现场风险评估、安全扫描器/安全 PLC/门锁/急停；故障安全停机
+网络/软件中断 | 状态丢失、重复装夹、机床空等 | 事务日志、幂等命令、重读物理状态后恢复；断网保持安全态
+机器人资源冲突 | 多机同时完工、排队等待 | 调度仿真与现场节拍校核；必要时减机台或改固定方案
+经济性不达标 | 投入不能回收 | 小范围试点、分阶段放量、与人工/行走轴真实报价对比；不达标即停

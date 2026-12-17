@@ -1,0 +1,133 @@
+image_topic: /camera/color/image_raw
+depth_topic: /camera/aligned_depth_to_color/image_raw
+camera_info_topic: /camera/color/camera_info
+base_frame: sgr532/base_link
+arm_group: sagittarius_arm
+gripper_group: sagittarius_gripper
+initial_pose_name: sleep
+initial_state_tolerance_rad: 0.15
+home_pose_name: home
+observation_pose_name: sleep
+placement_fixed_frame: odom
+rotate_base_for_placement: true
+turn_action_name: /turn_body
+base_turn_degrees: -90.0
+base_turn_speed_rad_s: 0.50
+base_turn_timeout_s: 30.0
+turn_action_wait_s: 10.0
+# Seconds to let the motor settle and the odom TF tree update after each
+# base-turn action returns.
+base_turn_settle_time_s: 0.2
+# Hard safety threshold for the TF-measured yaw error after each base
+# rotation. Constant-velocity mode has ~5-15° inertia overshoot which is
+# fine because downstream placement code always uses the *live* odom→base
+# TF (``_drop_zone_in_current_base``) and therefore adapts automatically.
+# Anything above 25° means the odom/TF tree is corrupted (robot picked up,
+# odom reset, ...) and we abort immediately.
+base_yaw_compensation_max_deg: 25.0
+grasp_check_service: get_servo_info
+gripper_servo_id: 7
+
+color_order: ""
+place_order: ""
+
+hsv_ranges:
+  # OpenCV HSV: H is 0..179; S and V are 0..255.
+  # Tune these bounds from the live D435 image under the actual room lighting.
+  # Red wraps around H=0, so keep both the low-H and high-H ranges.
+  # Increase/decrease H to include the cube's hue; lower S/V minima only if
+  # cube pixels are missing. Lower minima also admit more pale/dark background.
+  red:
+    - [[0, 80, 50], [10, 255, 255]]
+    - [[170, 80, 50], [180, 255, 255]]
+  blue:
+    - [[90, 70, 40], [130, 255, 255]]
+  green:
+    - [[35, 55, 40], [89, 255, 255]]
+min_contour_area: 500
+# Two consecutive frames is enough to confirm that the detected pixel and
+# depth are real (not a transient D435 speckle).  pixel/depth tolerances are
+# both generous (15 px / 3 cm) so even the occasional slight jitter passes.
+# 3 frames = ~0.15 s @20 Hz; 2 frames shaves ~0.05 s off every first-pick.
+stable_frames: 2
+stable_pixel_tolerance: 15.0
+stable_depth_tolerance_m: 0.030
+depth_min_m: 0.12
+depth_max_m: 1.50
+depth_sample_radius_px: 4
+min_depth_samples: 3
+# Fraction of extreme depth samples to discard per side before averaging the
+# inside-contour estimate. 0.15 drops the lowest 15% and highest 15%. This
+# strips reflective D435 outliers from glossy cube surfaces while keeping the
+# rest of the surface depth for the truncated mean. Set to 0.0 to disable.
+depth_trim_fraction: 0.15
+
+# ROS1 XML-RPC cannot load YAML null values. Keep any future uncalibrated
+# motion parameters as the string UNCONFIGURED so startup validation rejects them.
+workspace_bounds:
+  min: [0.10, -0.25, -0.116]
+  max: [0.50, 0.25, 0.35]
+# Zone centers are defined in the initial base frame. After the -90 degree
+# chassis turn, all three land at X=+0.35 m (original Y=-0.35) along the
+# arm's +X reach axis and Y = ±0.07 / 0.00 m laterally. Spacing is 0.07 m
+# centre-to-centre (0.04 m cube + 0.03 m edge gap).
+drop_zones:
+  "1": [0.01, -0.35, -0.0956]
+  "2": [-0.09, -0.34, -0.0956]
+  "3": [-0.16, -0.35, -0.0956]
+grasp_orientation_xyzw: [0.0000, 0.7068, 0.0000, 0.7074]
+place_orientation_xyzw: [0.0000, 0.5646, 0.0000, 0.8253]
+# Small manual Z fine-tune on top of the geometric-centre correction.
+# cube_height_m below drops the grasp point from the detected cube TOP face
+# down to the cube's half-height; set grasp_z_offset_m only if the gripper
+# still misses by a few mm after tuning cube_height_m.
+grasp_z_offset_m: 0.013
+# Manual X / Y fine-tune offsets (meters) applied AFTER the camera→base TF
+# conversion and cube_height Z correction.  Positive X shifts the grasp point
+# toward base +X, positive Y toward base +Y.  Y=-0.02 shifts 2 cm toward -Y.
+grasp_x_offset_m: 0.00
+grasp_y_offset_m: -0.02
+cube_height_m: 0.04
+place_z_offset_m: 0.05
+# Approach and retreat heights above the cube top face (meters).
+# pregrasp: arm descends this distance from pregrasp to grasp.
+# lift:     arm rises this distance from grasp/lift to clear neighbouring cubes.
+# Keep both large enough to avoid the desktop (Z=-0.0956) and neighbouring
+# cube tops (Z=-0.0556).
+pregrasp_height_m: 0.06
+lift_height_m: 0.08
+# Arm velocity / acceleration scaling factors (0.0 -- 1.0).
+# Hardware caps are 3.14 rad/s and 1.57 rad/s^2 for every joint.
+# Actual on-wire speed = velocity_scaling / trajectory_execution_duration_scaling
+# (in launch).  With duration_scaling=1.2 (factory default), 0.40/0.35 delivers
+# ~33% of hardware max -- this has been verified on the real robot to run
+# without TIMED_OUT.  0.45/0.40 exceeds the controller's physical throughput
+# on long reach motions and the trajectory execution gets cut off.
+velocity_scaling: 0.40
+acceleration_scaling: 0.35
+# Gripper velocity / acceleration scaling factors.  The gripper only opens
+# and closes symmetrically along one axis (no multi-joint inertia) so it can
+# safely run faster than the arm.  Falls back to velocity_scaling if omitted.
+gripper_velocity_scaling: 1.0
+gripper_acceleration_scaling: 1.00
+# Planner choice and per-motion planning-time budget.
+# RRTConnectkConfigDefault is the fastest deterministic planner MoveIt ships.
+# 2.0 s keeps a safety margin for the harder sleep→pregrasp reach motions
+# (large joint-span plans can exceed 1 s).  Fail fast if planning hangs.
+arm_planner_id: RRTConnectkConfigDefault
+arm_planning_time_s: 2.0
+# Allow MoveIt to re-plan if the trajectory collides with something at
+# execution time.  Off by default so that any deviation from the plan fails
+# loudly -- enabling it makes the pipeline far more robust to small
+# environmental surprises.
+allow_replanning: true
+target_wait_timeout_s: 10.0
+place_verify_tolerance_m: 0.06
+verify_placement_visually: false
+
+# Memorise the base-frame grasp coordinates detected for each colour on the
+# FIRST pick, and reuse that exact coordinate for any subsequent picks of the
+# same colour.  Set false to re-run the full vision+depth pipeline every time.
+memorize_grasp_coords: true
+
+grasp_check_threshold: 24

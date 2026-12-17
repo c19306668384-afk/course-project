@@ -1,0 +1,2 @@
+set(apriltag_ros_MESSAGE_FILES "/home/spark/sagittarius_ws/src/sagittarius_arm_ros/sagittarius_perception/sagittarius_perception/3rd_app/apriltag_ros/msg/AprilTagDetection.msg;/home/spark/sagittarius_ws/src/sagittarius_arm_ros/sagittarius_perception/sagittarius_perception/3rd_app/apriltag_ros/msg/AprilTagDetectionArray.msg")
+set(apriltag_ros_SERVICE_FILES "/home/spark/sagittarius_ws/src/sagittarius_arm_ros/sagittarius_perception/sagittarius_perception/3rd_app/apriltag_ros/srv/AnalyzeSingleImage.srv")

@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>ROS News for the Week of December 8th, 2025 - Community News - Open Robotics Discourse</title>
+    <meta name="description" content="ROS News for the Week of December 8th, 2025
+  
+:christmas_tree: All we want for Christmas is for you to become a Build Farm Backer! The ROS Build Farm is one of the largest public Jenkins instances in the world, and it i…">
+    <meta name="generator" content="Discourse 2026.10.0-latest - https://github.com/discourse/discourse version a18e8ffbe6d577fdae6a054256dac71462186a47">
+<link rel="icon" type="image/png" href="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/4/4/4487d2db196c8ca556e8bfac980ed3850ba5cbd5_2_32x32.png">
+<link rel="apple-touch-icon" type="image/png" href="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/4/4/4487d2db196c8ca556e8bfac980ed3850ba5cbd5_2_180x180.png">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111111">
+
+<meta name="color-scheme" content="light dark">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
+<link rel="canonical" href="https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-8th-2025/51376" />
+
+<meta name="discourse-track-view-session-id" content="S5CyTs0TnuJKu06quXyuha1VE7YL2nGg">
+  <link rel="search" type="application/opensearchdescription+xml" href="https://discourse.openrobotics.org/opensearch.xml" title="Open Robotics Discourse Search">
+
+    
+    <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/color_definitions_scheme_-1_4_bdfa201a43b89a6e091b0b5cdc282a9229200544.css?__ws=discourse.openrobotics.org" media="(prefers-color-scheme: light)" rel="stylesheet" class="light-scheme"/><link href="https://sea2.discourse-cdn.com/flex022/stylesheets/color_definitions_dark_1_4_cc5bbb67d14320fc1f109402845a96198f807b7e.css?__ws=discourse.openrobotics.org" media="(prefers-color-scheme: dark)" rel="stylesheet" class="dark-scheme" data-scheme-id="1"/>
+
+<link href="https://sea2.discourse-cdn.com/flex022/stylesheets/common_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="common"  />
+
+
+
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/boards_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="boards"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/checklist_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="checklist"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-ai_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-ai"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-cakeday_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-cakeday"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-chat-integration_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-chat-integration"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-data-explorer_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-data-explorer"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-details_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-details"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-github_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-github"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-lazy-videos_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-lazy-videos"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-local-dates_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-local-dates"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-math_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-math"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-narrative-bot_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-narrative-bot"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-policy_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-policy"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-presence_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-presence"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-reactions_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-reactions"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-templates_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-templates"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-topic-voting_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-topic-voting"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-workflows_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="discourse-workflows"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/footnote_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="footnote"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/hosted-site_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="hosted-site"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/poll_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="poll"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/spoiler-alert_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="spoiler-alert"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-ai_mobile_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="(width < 40rem)" rel="stylesheet" data-target="discourse-ai_mobile"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-reactions_mobile_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="(width < 40rem)" rel="stylesheet" data-target="discourse-reactions_mobile"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-ai_desktop_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-ai_desktop"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/discourse-reactions_desktop_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="(width >= 40rem)" rel="stylesheet" data-target="discourse-reactions_desktop"  />
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/poll_desktop_60c5799bd56c3e75efec41c7f0e32790f84fb0a1.css?__ws=discourse.openrobotics.org" media="(width >= 40rem)" rel="stylesheet" data-target="poll_desktop"  />
+
+  <link href="https://sea2.discourse-cdn.com/flex022/stylesheets/common_theme_4_7c1bcbf923eecd801005ea1e8a292b2dbd96a4e8.css?__ws=discourse.openrobotics.org" media="all" rel="stylesheet" data-target="common_theme" data-theme-id="4" data-theme-name="osrf resources menu"/>
+  
+  
+
+    
+    <meta id="data-ga-universal-analytics" data-tracking-code="G-EVD5Z6G6NH" data-json="{&quot;cookieDomain&quot;:&quot;auto&quot;}" data-auto-link-domains="">
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EVD5Z6G6NH" nonce="WqN67qh0ZDFjec8V2BqFUZoGE"></script>
+  <script defer src="https://us1.discourse-cdn.com/flex022/assets/br/google-universal-analytics-v4-43cb071f.js" data-discourse-entrypoint="js/google-universal-analytics-v4" nonce="WqN67qh0ZDFjec8V2BqFUZoGE"></script>
+
+
+        <link rel="alternate nofollow" type="application/rss+xml" title="RSS feed of &#39;ROS News for the Week of December 8th, 2025&#39;" href="https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-8th-2025/51376.rss" />
+    <meta property="og:site_name" content="Open Robotics Discourse" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/b/0/b0146153908a91725e9ea83d047ed0e4cd4da8d1_2_1024x576.jpeg" />
+<meta property="og:image" content="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/b/0/b0146153908a91725e9ea83d047ed0e4cd4da8d1_2_1024x576.jpeg" />
+<meta property="og:image:width" content="1920" />
+<meta property="og:image:height" content="1080" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:url" content="https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-8th-2025/51376" />
+<meta name="twitter:url" content="https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-8th-2025/51376" />
+<meta property="og:title" content="ROS News for the Week of December 8th, 2025" />
+<meta name="twitter:title" content="ROS News for the Week of December 8th, 2025" />
+<meta property="og:description" content="ROS News for the Week of December 8th, 2025    🎄 All we want for Christmas is for you to become a Build Farm Backer! The ROS Build Farm is one of the largest public Jenkins instances in the world, and it is also one of our largest expenses. If you’ve ever saved yourself a few hours of compile time by downloading one of our pre-compiled ROS binaries, please consider pitching in to support our server costs. The money raised by this campaign goes directly to the OSRF, a 501(c)(3) non..." />
+<meta name="twitter:description" content="ROS News for the Week of December 8th, 2025    🎄 All we want for Christmas is for you to become a Build Farm Backer! The ROS Build Farm is one of the largest public Jenkins instances in the world, and it is also one of our largest expenses. If you’ve ever saved yourself a few hours of compile time by downloading one of our pre-compiled ROS binaries, please consider pitching in to support our server costs. The money raised by this campaign goes directly to the OSRF, a 501(c)(3) non..." />
+<meta property="og:article:section" content="Community News" />
+<meta property="og:article:section:color" content="92278F" />
+<meta property="og:article:tag" content="weekly-update" />
+<meta name="twitter:label1" value="Reading time" />
+<meta name="twitter:data1" value="3 mins 🕑" />
+<meta name="twitter:label2" value="Likes" />
+<meta name="twitter:data2" value="5 ❤" />
+<meta property="article:published_time" content="2025-12-12T20:40:20+00:00" />
+<meta property="og:ignore_canonical" content="true" />
+
+
+    <link rel="alternate" type="text/markdown" href="https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-8th-2025/51376.md">
+    
+  </head>
+  <body class="crawler ">
+      <nav id="osrf-menu">
+    <input type="checkbox" id="osrf-responsive-menu" onclick="updatemenubutton()">
+    <label id="osrf-responsive-menu-label" class="osrf-responsive-menu-label">
+    </label>
+    <ul>
+      <li><a href="https://openrobotics.org">Open Source Robotics Foundation</a></li>
+      <li><a class="osrf-dropdown-arrow" href="https://ros.org">ROS</a>
+        <ul class="osrf-sub-menus">
+          <li><a href="https://ros.org/">Project homepage</a></li>
+          <li><a href="https://docs.ros.org/">Documentation</a></li>
+          <li><a href="https://docs.ros.org/en/jazzy/Contact.html#support">Getting help and support</a></li>
+          <li><a href="https://index.ros.org/">ROS Packages Index</a></li>
+          <li><a href="https://www.ros.org/blog/media">Media and trademarks</a></li>
+        </ul>
+      </li>
+      <li><a class="osrf-dropdown-arrow" href="https://control.ros.org">ros-controls</a>
+        <ul class="osrf-sub-menus">
+          <li><a href="https://control.ros.org/">Project homepage</a></li>
+          <li><a href="https://control.ros.org/">Documentation</a></li>
+        </ul>
+      </li>
+      <li><a class="osrf-dropdown-arrow" href="https://gazebosim.org">Gazebo</a>
+        <ul class="osrf-sub-menus">
+          <li><a href="https://gazebosim.org/">Project homepage</a></li>
+          <li><a href="https://gazebosim.org/docs/latest/">Documentation</a></li>
+          <li><a href="https://app.gazebosim.org/dashboard">Fuel models database</a></li>
+        </ul>
+      </li>
+      <li><a class="osrf-dropdown-arrow" href="https://open-rmf.org">Open-RMF</a>
+        <ul class="osrf-sub-menus">
+          <li><a href="https://open-rmf.org/">Project homepage</a></li>
+          <li><a href="https://osrf.github.io/ros2multirobotbook/">Documentation</a></li>
+        </ul>
+      </li>
+      <li><a href="https://infrastructure.openrobotics.org/">Infrastructure</a></li>
+      <li><a class="osrf-dropdown-arrow" href="https://openrobotics.zulipchat.com">Community</a>
+        <ul class="osrf-sub-menus">
+          <li><a href="https://openrobotics.zulipchat.com">Chat Server</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdIhzm7-DnAlBIUSsU6lITnV6SHpl1Oo8otnhUKp3pUqUAhSA/viewform?usp=dialog">Submit a related event</a></li>
+          <li><a href="https://calendar.google.com/calendar/embed?src=agf3kajirket8khktupm9go748%40group.calendar.google.com">Official events calendar</a></li>
+          <li><a href="https://calendar.google.com/calendar/embed?src=c_3fc5c4d6ece9d80d49f136c1dcd54d7f44e1acefdbe87228c92ff268e85e2ea0%40group.calendar.google.com">Community events calendar</a></li>
+        </ul>
+      </li>
+      <li><a href="https://status.openrobotics.org/">Service Status</a></li>
+    </ul>
+  </nav>
+    <header>
+  <a href="/">Open Robotics Discourse</a>
+</header>
+
+    <div id="main-outlet" class="wrap" role="main">
+        <div id="topic-title">
+    <h1>
+      <a href="/t/ros-news-for-the-week-of-december-8th-2025/51376">ROS News for the Week of December 8th, 2025</a>
+    </h1>
+
+      <div class="topic-category" itemscope itemtype="http://schema.org/BreadcrumbList">
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="/c/community-news/122" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #92278F'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>Community News</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="1" />
+          </span>
+      </div>
+
+      <div class="topic-category">
+        <div class='discourse-tags list-tags'>
+            <a href='https://discourse.openrobotics.org/tag/weekly-update' class='discourse-tag' rel="tag">weekly-update</a>
+        </div>
+      </div>
+  </div>
+
+  
+
+    <div itemscope="itemscope" itemtype="http://schema.org/DiscussionForumPosting">
+      <meta itemprop='headline' content='ROS News for the Week of December 8th, 2025'>
+      <link itemprop='url' href='https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-8th-2025/51376'>
+      <meta itemprop='datePublished' content='2025-12-12T20:40:20Z'>
+      <meta itemprop='keywords' content='weekly-update'>
+          <meta itemprop='articleSection' content='Community News'>
+        <div itemprop='publisher' itemscope itemtype="http://schema.org/Organization">
+          <meta itemprop='name' content='Open Source Robotics Foundation, Inc.'>
+            <div itemprop='logo' itemscope itemtype="http://schema.org/ImageObject">
+              <meta itemprop='url' content='https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/7/b/7b98914132076b3a570a1e6d77ebf9e752704b7b.svg'>
+            </div>
+        </div>
+
+
+
+          <div id='post_1'  class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope="itemscope" itemtype="http://schema.org/Person">
+                <a rel='nofollow' href='https://discourse.openrobotics.org/u/Katherine_Scott'><span itemprop="name">Katherine_Scott</span></a>
+                  <meta itemprop='url' content='https://discourse.openrobotics.org/u/Katherine_Scott'>
+                
+              </span>
+
+                <link itemprop="mainEntityOfPage" href="https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-8th-2025/51376">
+
+                <link itemprop="image" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/b/0/b0146153908a91725e9ea83d047ed0e4cd4da8d1.jpeg">
+
+              <span class="crawler-post-infos">
+                  <time  datetime='2025-12-12T20:40:20Z' class='post-time'>
+                    December 12, 2025,  8:40pm
+                  </time>
+                  <meta itemprop='dateModified' content='2025-12-12T20:40:20Z'>
+              <span itemprop="position">1</span>
+              </span>
+            </div>
+            <div class='post' itemprop="text">
+              <h1><a name="p-107130-ros-news-for-the-week-of-december-8th-2025-1" class="anchor" href="#p-107130-ros-news-for-the-week-of-december-8th-2025-1" aria-label="Heading link"></a>ROS News for the Week of December 8th, 2025</h1>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/b/0/b0146153908a91725e9ea83d047ed0e4cd4da8d1.jpeg" data-download-href="/uploads/short-url/p7FHltJcN43SYicpiLyPiVGYxzP.jpeg?dl=1" title="The OSRF Build Farm (2)"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/b/0/b0146153908a91725e9ea83d047ed0e4cd4da8d1_2_517x291.jpeg" alt="The OSRF Build Farm (2)" data-base62-sha1="p7FHltJcN43SYicpiLyPiVGYxzP" width="517" height="291" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/b/0/b0146153908a91725e9ea83d047ed0e4cd4da8d1_2_517x291.jpeg, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/b/0/b0146153908a91725e9ea83d047ed0e4cd4da8d1_2_775x436.jpeg 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/b/0/b0146153908a91725e9ea83d047ed0e4cd4da8d1_2_1034x582.jpeg 2x" data-dominant-color="459D65"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">The OSRF Build Farm (2)</span><span class="informations">1920×1080 493 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p><strong><img src="https://emoji.discourse-cdn.com/noto/christmas_tree.png?v=15" title=":christmas_tree:" class="emoji" alt=":christmas_tree:" loading="lazy" width="20" height="20"> All we want for Christmas is for you to become a <a href="https://www.openrobotics.org/blog/2025/12/8/new-build-farm-backer-program-amp-infra-team-swagnbsp">Build Farm Backer</a>!</strong> The ROS Build Farm is one of the largest public Jenkins instances in the world, and it is also one of our largest expenses. If you’ve ever saved yourself a few hours of compile time by downloading one of our pre-compiled ROS binaries, please consider pitching in to support our server costs. The money raised by this campaign goes directly to the OSRF, a 501(c)(3) nonprofit organization, and is tax-deductible in the US.</p>
+<p>As part of our Build Farm Backer campaign we’re also <a href="https://store.openrobotics.org/en-usd/collections/infra-team">offering Infra Team swag for the first time ever</a>.</p>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/f/a/fa3bcef758ce41da1381f6171199f8e24f1014b2.jpeg" data-download-href="/uploads/short-url/zHFvpz0eZtFmWReHKEtRpb7QXzs.jpeg?dl=1" title="OSRF Infra Team Swag Sale (1)"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/a/fa3bcef758ce41da1381f6171199f8e24f1014b2_2_250x250.jpeg" alt="OSRF Infra Team Swag Sale (1)" data-base62-sha1="zHFvpz0eZtFmWReHKEtRpb7QXzs" width="250" height="250" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/a/fa3bcef758ce41da1381f6171199f8e24f1014b2_2_250x250.jpeg, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/a/fa3bcef758ce41da1381f6171199f8e24f1014b2_2_375x375.jpeg 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/f/a/fa3bcef758ce41da1381f6171199f8e24f1014b2_2_500x500.jpeg 2x" data-dominant-color="8E897A"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">OSRF Infra Team Swag Sale (1)</span><span class="informations">1200×1200 379 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<br>
+<p><div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/4/5/454f0b00eb8f79e416e04b0462d9697feae6e27f.png" data-download-href="/uploads/short-url/9T8ifaV2n8BQmmRsYJpKwf7ri6b.png?dl=1" title="image"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/4/5/454f0b00eb8f79e416e04b0462d9697feae6e27f_2_345x201.png" alt="image" data-base62-sha1="9T8ifaV2n8BQmmRsYJpKwf7ri6b" width="345" height="201" srcset="https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/4/5/454f0b00eb8f79e416e04b0462d9697feae6e27f_2_345x201.png, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/4/5/454f0b00eb8f79e416e04b0462d9697feae6e27f_2_517x301.png 1.5x, https://us1.discourse-cdn.com/flex022/uploads/ros/optimized/3X/4/5/454f0b00eb8f79e416e04b0462d9697feae6e27f_2_690x402.png 2x" data-dominant-color="D2D4D3"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">image</span><span class="informations">1383×807 73.1 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+<p>This week our colleagues at <a href="https://rai-inst.com/">RAI</a> released <a href="https://discourse.openrobotics.org/t/announcing-synchros2-from-the-rai-institute/51328">SynchROS2</a>, a package designed to make synchronization in ROS 2 easier, faster, and more reliable. The SynchROS2 package allows for locking in callbacks without creating deadlocks and looping through messages in real time, while providing single node per process semantics like ROS 1. If you are interested in how RAI uses SynchROS2, <a href="https://vimeo.com/1136158846">you can check out their awesome ROSCon 2025 talk here</a>.</p>
+<br>
+<p><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/0/7/079b7f729de90e92c6821febffc3bcfae7678745.gif" alt="trains" data-base62-sha1="15iuGkQEPtto1bbBvRtt7QEZcvX" width="480" height="274" class="animated"><br>
+<img src="https://emoji.discourse-cdn.com/noto/train.png?v=15" title=":train:" class="emoji" alt=":train:" loading="lazy" width="20" height="20"> We’re big fans of trains here at Open Robotics and we are super excited for <a href="https://www.linkedin.com/in/louis-romain-joly/">our colleagues in France</a> who just released <a href="https://www.youtube.com/watch?v=vmE5Kuy-HDQ">this awesome video of their ROS-based railway inspection robot.</a></p>
+<br> 
+<div class="d-image-grid">
+<p><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/5/d/5d65f1967cd1aed2d5b6e0095d4fe7cd7870769a.gif" alt="depth" data-base62-sha1="dkeOISAxcLDqyaRXjVzNaZzAOuu" width="480" height="300" class="animated">  <div class="lightbox-wrapper"><a class="lightbox" href="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/f/7/f7f593b1b3651c901bb9b15320526b738d997670.png" data-download-href="/uploads/short-url/zny52HmIagqbdjXruB0mdFizcNW.png?dl=1" title="image"><img src="https://us1.discourse-cdn.com/flex022/uploads/ros/original/3X/f/7/f7f593b1b3651c901bb9b15320526b738d997670.png" alt="image" data-base62-sha1="zny52HmIagqbdjXruB0mdFizcNW" width="273" height="193"><div class="meta"><svg class="fa d-icon d-icon-far-image svg-icon" aria-hidden="true"><use href="#far-image"></use></svg><span class="filename">image</span><span class="informations">273×193 31.8 KB</span><svg class="fa d-icon d-icon-discourse-expand svg-icon" aria-hidden="true"><use href="#discourse-expand"></use></svg></div></a></div></p>
+</div>
+<p>This week our colleagues at <a href="https://www.luxonis.com/">Luxonis</a> took the plunge and became members of the <a href="https://osralliance.org/">OSRA</a>! The Luxonis team has been a huge supporter of ROS since its inception, and we’re really excited to have them join us. They just released a brand new version of their wildly popular OAK-D depth cameras, the <a href="https://www.luxonis.com/oak4">OAK-D 4 Pro</a>.</p>
+<h1><a name="p-107130-events-2" class="anchor" href="#p-107130-events-2" aria-label="Heading link"></a>Events</h1>
+<ul>
+<li><a href="https://sa2025.conference-schedule.org/presentation/?id=EXT105&amp;sess=sess312&amp;linkId=100000396699262&amp;es_id=bc62688e8a">2025-12-17 Siggraph Asia Accelerating ROS 2 Workloads With NVIDIA GPU-Powered Libraries and Generative AI Models</a></li>
+<li><a href="https://discourse.openrobotics.org/t/moveit-community-meeting-thursday-dec-18/51312">2025-12-18 MoveIt Community Meeting</a></li>
+<li><a href="https://www.rosconindia.in/">2025-12-18 =&gt; 2025-12-20 ROSCon India 2025 Pune</a></li>
+<li><a href="https://www.robot-manipulation.uk/">2026-01-06 =&gt; 2026-01-07 The 7th UK Robot Manipulation Workshop</a></li>
+<li><a href="https://dronecode.org/dronecode-septentrio-meetup-leuven-belgium/">2026-01-30 Dronecode + Septentrio Meetup: Leuven, Belgium </a></li>
+<li><a href="https://fosdem.org/2026/">2026-1-31 =&gt; 2026-02-01 FOSDEM</a> - <a href="https://discourse.openrobotics.org/t/fosdem-2026-robotics-simulation-devroom-2nd-edition/50828">Robot Dev Room</a></li>
+<li><a href="https://www.intrinsic.ai/events/ai-for-industry-challenge">2026-04-17 Intrinsic AI for Industry Challenge Deadline</a></li>
+<li><a href="https://mrs.fel.cvut.cz/summer-school/index.html">2026-07-29 =&gt; 2026-08-04 IEEE RAS Summer School on Multi-Robot Systems in Prague</a></li>
+<li><a href="https://2026.oshwa.org/">2026-05-23 =&gt; 2026-05-24 Open Hardware Summit 2026 in Berlin</a> <img src="https://emoji.discourse-cdn.com/noto/new.png?v=15" title=":new:" class="emoji" alt=":new:" loading="lazy" width="20" height="20"> CFP Now Open!</li>
+<li><a href="https://discourse.openrobotics.org/t/community-meeting-accelerating-physics-based-multibeam-sonar-simulation-for-underwater-robotics-on-cuda/51060">Community meeting: Accelerating Physics-Based Multibeam Sonar Simulation for Underwater Robotics on CUDA</a></li>
+</ul>
+<h1><a name="p-107130-news-3" class="anchor" href="#p-107130-news-3" aria-label="Heading link"></a>News</h1>
+<ul>
+<li><img src="https://emoji.discourse-cdn.com/noto/cool.png?v=15" title=":cool:" class="emoji" alt=":cool:" loading="lazy" width="20" height="20"> <a href="https://www.youtube.com/watch?v=vmE5Kuy-HDQ">FP3-IAM4RAIL - PRIME, an Autonomous Robot Serving the Railway Network (Video)</a></li>
+<li><a href="https://www.youtube.com/watch?v=nCg3aXn5F3M">The Code That Revolutionized Orbital Simulation (Video)</a></li>
+<li><a href="https://harpers.org/archive/2025/12/kicking-robots-james-vincent-humanoids/">Kicking Robots (Harpers)</a></li>
+<li><a href="https://www.youtube.com/watch?v=iarVef8tFiw">I Hate Cleaning Up so I Built This Monstrosity (Video)</a></li>
+<li><a href="https://www.youtube.com/watch?v=3eGusLdh0eI">Meet SwagBot, an AI-powered agriculture robot that runs with the herd in Australia (Video)</a></li>
+<li><a href="https://www.therobotreport.com/zebra-technologies-winding-down-fetch-based-mobile-robot-group/">Zebra Technologies winding down Fetch-based mobile robot group</a></li>
+<li><a href="https://www.therobotreport.com/transforming-solar-farms-ai-robotics-and-industry-partnerships-at-aes/">Transforming solar farms: AI, robotics, and industry partnerships at AES</a></li>
+<li><a href="https://www.therobotreport.com/from-icub-to-humanoids-generative-bionics-raises-81m/">From iCub to humanoids: Generative Bionics raises $81M</a></li>
+<li><a href="https://www.therobotreport.com/skana-robotics-unveils-alligator-autonomous-amphibious-vessel/">Skana Robotics unveils Alligator autonomous amphibious vessel</a></li>
+<li><a href="https://www.therobotreport.com/igus-designs-rebelmove-modular-mobile-robot-new-energy-chain/">igus designs ReBeLMove modular mobile robot, new energy chain</a></li>
+<li><a href="https://www.therobotreport.com/civ-robotics-provides-civnav-ai-navigation-solar-construction-systems/">Civ Robotics provides CivNav AI navigation for solar construction systems</a></li>
+<li><a href="https://www.therobotreport.com/melonee-wise-leads-kuka-new-software-ai-organization/">Melonee Wise to lead KUKA’s new software and AI organization</a></li>
+<li><a href="https://spectrum.ieee.org/ghost-robotics-quadruped-robot-arm?utm_source=homepage&amp;utm_medium=hero&amp;utm_campaign=hero-2025-12-12&amp;utm_content=hero2">Ghost Robotics Adds Arm to Vision 60 Quadruped</a></li>
+<li><a href="https://spectrum.ieee.org/musculoskeletal-robot-dog?utm_source=homepage&amp;utm_medium=hero&amp;utm_campaign=hero-2025-12-12&amp;utm_content=hero3">Videos: Musculoskeletal Robot Dogs, Robot Snails, More</a></li>
+<li><a href="https://www.weeklyrobotics.com/weekly-robotics-338">Weekly Robotics #338</a></li>
+<li><a href="https://discourse.openrobotics.org/t/hello-from-brisbane/51362">Hello from Brisbane - New Local User Groups</a></li>
+<li><a href="https://clearpathrobotics.com/blog/2025/12/2025-round-up-husky-a300-partnerbot-and-community/">Clearpath 2025 Round-Up: Husky A300, Partnerbot, and Community</a></li>
+<li><a href="https://autodrive-ecosystem.github.io/competitions/roboracer-sim-racing-cdc-tf-2025/#results">ROBORACER @ CDC-TF 2025 - AutoDRIVE Ecosystem</a></li>
+<li><a href="https://behavior.stanford.edu/challenge/leaderboard.html">2025 BEHAVIOR Challenge Leaderboard </a></li>
+</ul>
+<h1><a name="p-107130-ros-4" class="anchor" href="#p-107130-ros-4" aria-label="Heading link"></a>ROS</h1>
+<ul>
+<li><a href="https://discourse.openrobotics.org/t/simulating-drones-with-ros-2-and-gazebo-a-bebop-2-tutorial/48797/3">Simulating Drones with ROS 2 and Gazebo: A Bebop 2 Tutorial</a></li>
+<li><a href="https://discourse.openrobotics.org/t/dds-in-ros-2-consolidated-user-insights/51340/10">DDS in ROS 2: Consolidated User Insights</a></li>
+<li><a href="https://discourse.openrobotics.org/t/moveit-2-motion-planning-working-on-ros-2-kilted-for-macos-apple-silicon/51352">MoveIt 2 Motion Planning Working on ROS 2 Kilted for macOS Apple Silicon</a></li>
+<li><a href="https://discourse.openrobotics.org/t/what-do-you-use-for-localization-and-mapping/51346/2">What do you use for localization and mapping?</a></li>
+<li><a href="https://discourse.openrobotics.org/t/multi-map-navigation-system/43917/8">Multi-map navigation system</a></li>
+<li><a href="https://discourse.openrobotics.org/t/ros-2-kilted-running-natively-on-macos-apple-silicon-first-demo/51335">ROS 2 Kilted Running Natively on macOS Apple Silicon</a></li>
+<li><a href="https://joss.theoj.org/papers/10.21105/joss.09140">Journal of Open Source Software: MujocoROS2Control: Seamless MuJoCo Integration with ROS 2 for Robot Simulation and Control</a></li>
+<li><img src="https://emoji.discourse-cdn.com/noto/cool.png?v=15" title=":cool:" class="emoji" alt=":cool:" loading="lazy" width="20" height="20"> <a href="https://discourse.openrobotics.org/t/announcing-synchros2-from-the-rai-institute/51328">Announcing synchros2 from the RAI Institute!</a></li>
+<li><a href="https://discourse.openrobotics.org/t/announcing-a-new-ros-2-compatible-java-library-jros2/51235/8">Announcing a new ROS 2 compatible Java library </a></li>
+<li><a href="https://www.youtube.com/watch?v=vhOcafj1otk&amp;list=PLEBQazB0HUySWueUF2zNyrA8LSX3rDvE7">Introduction to ROS Part 10: Getting Started with TF2 and Turtlesim</a></li>
+<li><a href="https://www.youtube.com/watch?v=4bW7UxwGjl8&amp;list=PLEBQazB0HUySWueUF2zNyrA8LSX3rDvE7">Introduction to ROS Part 11: TF2 Broadcasters and Listeners </a></li>
+<li><a href="https://www.wenlixiao.com/self-improve-VLA-PLD">PLD: Self-Improving Vision-Language-Action Models</a></li>
+<li><a href="https://d4rt-paper.github.io/">Efficiently Reconstructing Dynamic Scenes One  D4RT at a Time</a></li>
+<li><a href="https://github.com/hakuturu583/ros2-claude-code-plugin">ROS 2 Claude Code Plugin</a></li>
+<li><a href="https://github.com/worldbench/SPIRAL">NeurIPS 2025: SPIRAL: Semantic-Aware Progressive LiDAR Scene Generation and Understanding</a></li>
+<li><a href="https://qiita.com/YukiIkeda_robot/items/1c058a33759aa5c969ba">About “Q,” an open-source space station robot (Japanese)</a></li>
+<li><a href="https://github.com/ByteDance-Seed/Depth-Anything-3/blob/main/da3_streaming/README.md">Streaming pipeline that enables Depth Anything 3 on long video sequences</a></li>
+<li><a href="https://projecthub.arduino.cc/Arduino_Genuino/arduino-optatm-opc-ua-with-nodered-a2a4a5">Arduino Opta OPC UA with Node‑RED | Arduino Project Hub</a></li>
+<li><a href="https://www.luxonis.com/oak4">Luxonis releases OAK4 depth camera</a></li>
+<li><a href="https://github.com/mattiadutto/ugv_gazebo_sim">Porting of Agilex robots to Gazebo Fortress / Harmonic</a></li>
+<li><a href="https://github.com/ByteDance-Seed/Depth-Anything-3/blob/main/docs/BENCHMARK.md">Visual Geometry Benchmark for Depth-Anything-3</a></li>
+<li><a href="https://github.com/uos/mesh_mppi">Model Predictive Path Integral control algorithm for MeshNav.</a></li>
+<li><a href="https://www.openrobotics.org/blog/2025/12/8/new-build-farm-backer-program-amp-infra-team-swagnbsp">New Build Farm Backer Program &amp; Infra Team Swag  — Open Robotics</a></li>
+<li><a href="https://www.youtube.com/watch?v=a8QuWhdnsoM">Zenoh Users Meeting 25 (Video)</a></li>
+<li><a href="https://github.com/93won/360_visual_inertial_odometry">Visual-Inertial Odometry using 360 Camera</a></li>
+<li><a href="https://github.com/93won/lidar_odometry">Fast LiDAR SLAM</a></li>
+<li><a href="https://github.com/ycheng517/ros-python-wheels">Self-contained Python wheels of ROS packages</a></li>
+</ul>
+<h1><a name="p-107130-got-a-minute-wrapped_gift-5" class="anchor" href="#p-107130-got-a-minute-wrapped_gift-5" aria-label="Heading link"></a>Got a Minute <img src="https://emoji.discourse-cdn.com/noto/wrapped_gift.png?v=15" title=":wrapped_gift:" class="emoji" alt=":wrapped_gift:" loading="lazy" width="20" height="20"> ?</h1>
+<ul>
+<li>Content filters are now in RCLPy and we’re looking for someone to add <a href="https://github.com/ros2/ros2cli/issues/1126">content filter capabilities to the ROS 2 CLI</a> ahead of the Lyric release.</li>
+<li><img src="https://emoji.discourse-cdn.com/noto/sos_button.png?v=15" title=":sos_button:" class="emoji" alt=":sos_button:" loading="lazy" width="20" height="20"> <strong>We’re drowning in PRs to review right now, and we could really use some help with second pull request reviews.</strong>  If you have a few hours to spare, consider swinging by <a href="https://github.com/ros2/rclcpp/pulls">RCLCpp</a>, <a href="https://github.com/ros2/rclpy/pulls">RCLPy</a>, or any repo in the <a href="https://github.com/ros2/">ROS 2 org</a> and taking a look at any PR you feel comfortable reviewing.
+<ul>
+<li>If you’ve never contributed to ROS before, helping us review pull requests is a great way to familiarize yourself with the code and help us out at the same time.<em>You do not need to be a maintainer or committer to do pull request reviews for any of the core ROS packages.</em></li>
+</ul>
+</li>
+</ul>
+            </div>
+
+              <div itemprop="interactionStatistic" itemscope="itemscope" itemtype="http://schema.org/InteractionCounter">
+                  <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+                  <meta itemprop="userInteractionCount" content="5" />
+                <span class='post-likes'>5 Likes</span>
+              </div>
+
+
+            
+
+
+          </div>
+
+    </div>
+
+
+    <div id="related-topics" class="more-topics__list " role="complementary" aria-labelledby="related-topics-title">
+  <h3 id="related-topics-title" class="more-topics__list-title">
+    Related topics
+  </h3>
+  <div class="topic-list-container" itemscope itemtype='http://schema.org/ItemList'>
+    <meta itemprop='itemListOrder' content='http://schema.org/ItemListOrderDescending'>
+    <table class='topic-list'>
+      <thead>
+        <tr>
+          <th>Topic</th>
+          <th></th>
+          <th class="replies">Replies</th>
+          <th class="views">Views</th>
+          <th>Activity</th>
+        </tr>
+      </thead>
+      <tbody>
+          <tr class="topic-list-item" id="topic-list-item-51298">
+            <td class="main-link" itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'>
+              <meta itemprop='position' content='1'>
+              <span class="link-top-line">
+                <a itemprop='url' href='https://discourse.openrobotics.org/t/ros-news-for-the-week-of-december-2nd-2025/51298' class='title raw-link raw-topic-link'>ROS News for the Week of December 2nd, 2025</a>
+              </span>
+              <div class="link-bottom-line">
+                  <a href='/c/community-news/122' class='badge-wrapper bullet'>
+                    <span class='badge-category-bg' style='background-color: #92278F'></span>
+                    <span class='badge-category clear-badge'>
+                      <span class='category-name'>Community News</span>
+                    </span>
+                  </a>
+                  <div class="discourse-tags">
+                      <a href='https://discourse.openrobotics.org/tag/weekly-update/157' class='discourse-tag'>weekly-update</a>
+                      
+                  </div>
+              </div>
+            </td>
+            <td class="replies">
+              <span class='posts' title='posts'>0</span>
+            </td>
+            <td class="views">
+              <span class='views' title='views'>579</span>
+            </td>
+            <td>
+              December 5, 2025
+            </td>
+          </tr>
+          <tr class="topic-list-item" id="topic-list-item-51328">
+            <td class="main-link" itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'>
+              <meta itemprop='position' content='2'>
+              <span class="link-top-line">
+                <a itemprop='url' href='https://discourse.openrobotics.org/t/announcing-synchros2-from-the-rai-institute/51328' class='title raw-link raw-topic-link'>Announcing synchros2 from the RAI Institute!</a>
+              </span>
+              <div class="link-bottom-line">
+                  <a href='/c/ros/ros-general/8' class='badge-wrapper bullet'>
+                    <span class='badge-category-bg' style='background-color: #22314e'></span>
+                    <span class='badge-category clear-badge'>
+                      <span class='category-name'>ROS General</span>
+                    </span>
+                  </a>
+                  <div class="discourse-tags">
+                      <a href='https://discourse.openrobotics.org/tag/release/8' class='discourse-tag'>release</a>
+                      ,&nbsp;
+                      <a href='https://discourse.openrobotics.org/tag/ros2/12' class='discourse-tag'>ros2</a>
+                      ,&nbsp;
+                      <a href='https://discourse.openrobotics.org/tag/tools/124' class='discourse-tag'>tools</a>
+                      ,&nbsp;
+                      <a href='https://discourse.openrobotics.org/tag/package/530' class='discourse-tag'>package</a>
+                      
+                  </div>
+              </div>
+            </td>
+            <td class="replies">
+              <span class='posts' title='posts'>0</span>
+            </td>
+            <td class="views">
+              <span class='views' title='views'>803</span>
+            </td>
+            <td>
+              December 8, 2025
+            </td>
+          </tr>
+          <tr class="topic-list-item" id="topic-list-item-28263">
+            <td class="main-link" itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'>
+              <meta itemprop='position' content='3'>
+              <span class="link-top-line">
+                <a itemprop='url' href='https://discourse.openrobotics.org/t/ros-news-for-the-week-of-11-7-2022/28263' class='title raw-link raw-topic-link'>ROS News for the Week of 11/7/2022</a>
+              </span>
+              <div class="link-bottom-line">
+                  <a href='/c/community-news/122' class='badge-wrapper bullet'>
+                    <span class='badge-category-bg' style='background-color: #92278F'></span>
+                    <span class='badge-category clear-badge'>
+                      <span class='category-name'>Community News</span>
+                    </span>
+                  </a>
+                  <div class="discourse-tags">
+                      <a href='https://discourse.openrobotics.org/tag/weekly-update/157' class='discourse-tag'>weekly-update</a>
+                      
+                  </div>
+              </div>
+            </td>
+            <td class="replies">
+              <span class='posts' title='posts'>0</span>
+            </td>
+            <td class="views">
+              <span class='views' title='views'>1609</span>
+            </td>
+            <td>
+              November 11, 2022
+            </td>
+          </tr>
+          <tr class="topic-list-item" id="topic-list-item-56937">
+            <td class="main-link" itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'>
+              <meta itemprop='position' content='4'>
+              <span class="link-top-line">
+                <a itemprop='url' href='https://discourse.openrobotics.org/t/ros-news-for-the-week-of-july-20th-2026/56937' class='title raw-link raw-topic-link'>ROS News for the Week of July 20th, 2026</a>
+              </span>
+              <div class="link-bottom-line">
+                  <a href='/c/community-news/122' class='badge-wrapper bullet'>
+                    <span class='badge-category-bg' style='background-color: #92278F'></span>
+                    <span class='badge-category clear-badge'>
+                      <span class='category-name'>Community News</span>
+                    </span>
+                  </a>
+                  <div class="discourse-tags">
+                      <a href='https://discourse.openrobotics.org/tag/weekly-update/157' class='discourse-tag'>weekly-update</a>
+                      
+                  </div>
+              </div>
+            </td>
+            <td class="replies">
+              <span class='posts' title='posts'>2</span>
+            </td>
+            <td class="views">
+              <span class='views' title='views'>631</span>
+            </td>
+            <td>
+              July 28, 2026
+            </td>
+          </tr>
+          <tr class="topic-list-item" id="topic-list-item-20167">
+            <td class="main-link" itemprop='itemListElement' itemscope itemtype='http://schema.org/ListItem'>
+              <meta itemprop='position' content='5'>
+              <span class="link-top-line">
+                <a itemprop='url' href='https://discourse.openrobotics.org/t/ros-news-for-the-week-of-4-25-2021/20167' class='title raw-link raw-topic-link'>ROS News for the Week of 4/25/2021</a>
+              </span>
+              <div class="link-bottom-line">
+                  <a href='/c/community-news/122' class='badge-wrapper bullet'>
+                    <span class='badge-category-bg' style='background-color: #92278F'></span>
+                    <span class='badge-category clear-badge'>
+                      <span class='category-name'>Community News</span>
+                    </span>
+                  </a>
+                  <div class="discourse-tags">
+                      <a href='https://discourse.openrobotics.org/tag/weekly-update/157' class='discourse-tag'>weekly-update</a>
+                      
+                  </div>
+              </div>
+            </td>
+            <td class="replies">
+              <span class='posts' title='posts'>1</span>
+            </td>
+            <td class="views">
+              <span class='views' title='views'>1832</span>
+            </td>
+            <td>
+              May 1, 2021
+            </td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+
+
+
+    </div>
+    <footer class="container wrap">
+  <nav class='crawler-nav'>
+    <ul>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/' itemprop="url">Home </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/categories' itemprop="url">Categories </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='/guidelines' itemprop="url">Guidelines </a>
+        </span>
+      </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='/tos' itemprop="url">Terms of Service </a>
+          </span>
+        </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='/privacy' itemprop="url">Privacy Policy </a>
+          </span>
+        </li>
+    </ul>
+  </nav>
+  <p class='powered-by-link'>Powered by <a href="https://www.discourse.org">Discourse</a>, best viewed with JavaScript enabled</p>
+</footer>
+
+    
+    
+  </body>
+  
+</html>

@@ -1,0 +1,8 @@
+prefix=/home/spark/sagittarius_ws/devel
+
+Name: sagittarius_perception
+Description: Description of sagittarius_perception
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: sagittarius_perception_modules sdk_sagittarius_arm realsense2_camera

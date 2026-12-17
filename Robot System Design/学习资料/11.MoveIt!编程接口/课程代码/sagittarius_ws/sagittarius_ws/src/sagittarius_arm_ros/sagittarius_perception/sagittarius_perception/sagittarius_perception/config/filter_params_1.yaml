@@ -1,0 +1,14 @@
+cluster_max_size: 300
+cluster_min_size: 25
+cluster_tol: 0.02
+plane_dist_thresh: 0.007
+plane_max_iter: 50
+ror_min_neighbors: 1
+ror_radius_search: 0.005
+voxel_leaf_size: 0.005
+x_filter_max: 0.24
+x_filter_min: -0.24
+y_filter_max: 0.10999999999999999
+y_filter_min: -0.21000000000000002
+z_filter_max: 0.78
+z_filter_min: 0.55

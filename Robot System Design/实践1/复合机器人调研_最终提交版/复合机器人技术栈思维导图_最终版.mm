@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0.1">
+<node TEXT="复合机器人技术栈"><node TEXT="一、先看整机在做什么"></node><node TEXT="二、底层硬件"><node TEXT="2.1 移动底盘"></node><node TEXT="2.2 环境感知"></node><node TEXT="2.3 操作机构"></node></node><node TEXT="三、中间算法"><node TEXT="3.1 我的位置在哪里"></node><node TEXT="3.2 我要怎么走"></node><node TEXT="3.3 机械臂怎么动"></node><node TEXT="3.4 我看到的东西到底在哪里"></node><node TEXT="3.5 怎么把目标抓起来"></node></node><node TEXT="四、复合机器人的关键：底盘和机械臂怎么配合"><node TEXT="4.1 为什么不能完全分开"></node><node TEXT="4.2 三种常见方式"></node><node TEXT="4.3 代表研究"></node></node><node TEXT="五、系统层"><node TEXT="5.1 一个机器人怎么完成任务"></node><node TEXT="5.2 多机器人"></node><node TEXT="5.3 工厂系统"></node></node><node TEXT="六、典型场景"></node><node TEXT="七、最终要搞明白的几个问题"></node></node>
+</map>

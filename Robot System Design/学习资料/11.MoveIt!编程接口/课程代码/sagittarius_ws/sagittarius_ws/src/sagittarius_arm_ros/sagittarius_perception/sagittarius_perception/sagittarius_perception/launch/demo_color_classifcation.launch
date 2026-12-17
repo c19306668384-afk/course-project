@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+
+<launch>
+  <arg name="robot_model"                       default="sgr532"/>
+  <arg name="robot_name"                        default="$(arg robot_model)"/>
+  
+  <include file="$(find sagittarius_perception)/launch/do.launch" />
+
+  <node name="color_classifcation" pkg="sagittarius_perception" type="color_classifcation.py" ns="$(arg robot_name)">
+    <param name="use_launch"  value="true" />
+  </node>
+
+</launch>

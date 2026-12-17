@@ -1,0 +1,8 @@
+prefix=/home/spark/sagittarius_ws/devel
+
+Name: sagittarius_drawstar_and_display
+Description: Description of sagittarius_drawstar_and_display
+Version: 1.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
