@@ -1,0 +1,125 @@
+TY  - CONF
+TI  - Action-related place-based mobile manipulation
+AU  - Stulp, Freek; Fedrizzi, Andreas; Beetz, Michael
+T2  - IEEE IROS
+PY  - 2009
+UR  - https://ieeexplore.ieee.org/document/5354281/
+N1  - 用来理解机器人停靠位置与后续操作之间的关系。
+ER  -
+
+TY  - CONF
+TI  - ReLMoGen: Integrating Motion Generation in Reinforcement Learning for Mobile Manipulation
+AU  - Stanford Vision and Learning Lab
+T2  - IEEE ICRA
+PY  - 2021
+UR  - https://ieeexplore.ieee.org/document/9561315/
+N1  - 用于了解移动和操作结合后的决策问题。
+ER  -
+
+TY  - JOUR
+TI  - 移动机器人导航技术综述
+T2  - 中国科学：信息科学
+PY  - 2023
+UR  - http://scis.scichina.com/cn/2023/SSI-2022-0420.pdf
+N1  - 梳理建图、定位、路径规划和导航技术。
+ER  -
+
+TY  - RPRT
+TI  - World Robotics 2025 — Industrial Robots
+AU  - International Federation of Robotics
+T2  - International Federation of Robotics
+PY  - 2025
+UR  - https://ifr.org/ifr-press-releases/news/global-robot-demand-in-factories-doubles-over-10-years
+N1  - 用于产业背景和工业机器人需求趋势。
+ER  -
+
+TY  - RPRT
+TI  - 2025年度中国协作机器人品牌销量
+AU  - 高工机器人
+T2  - 高工机器人产业研究所（GGII）
+PY  - 2026
+UR  - https://caifuhao.eastmoney.com/news/20260316141047259743880
+N1  - 用于观察协作机器人上游市场。
+ER  -
+
+TY  - GEN
+TI  - KMR iiwa
+AU  - KUKA
+T2  - KUKA
+PY  - 2026
+UR  - https://www.kuka.com/en-us/products/amr-autonomous-mobile-robotics/mobile-robot-systems/kmr-iiwa
+N1  - 用于系统构成、导航和定位精度。
+ER  -
+
+TY  - GEN
+TI  - MC600 Mobile Collaborative Robot
+AU  - Mobile Industrial Robots
+T2  - Mobile Industrial Robots
+PY  - 2024
+UR  - https://www.mobile-industrial-robots.com.cn/zh/news-center/new-mobile-collaborative-robot-combines-high-payload-autonomous-mobility-and-precision-robotics-arm-to-drive-industrial-automation-to-new-heights
+N1  - 用于MiR600+UR20/UR30方案。
+ER  -
+
+TY  - GEN
+TI  - LD-250 Autonomous Mobile Robots
+AU  - OMRON
+T2  - OMRON Robotics
+PY  - 2026
+UR  - https://robotics.omron.com/products/mobile-robots/ld-series/ld-250/
+N1  - 用于250kg载荷、SLAM导航、安全和软件。
+ER  -
+
+TY  - GEN
+TI  - LD-250 Specifications
+AU  - OMRON
+T2  - OMRON Industrial Automation
+PY  - 2026
+UR  - https://www.ia.omron.com/products/family/3950/specification.html
+N1  - 用于停靠重复性和具体规格。
+ER  -
+
+TY  - GEN
+TI  - 多可 DUCO 复合机器人机床上下料案例
+AU  - 中科新松
+T2  - 中科新松
+PY  - 2026
+UR  - https://ducorobots.cn/newsinfo/360.html
+N1  - 用于国产方案的工业案例。
+ER  -
+
+TY  - GEN
+TI  - 斯坦德复合机器人/1+N+X方案
+AU  - 斯坦德机器人
+T2  - 斯坦德机器人
+PY  - 2025
+UR  - https://baijiahao.baidu.com/s?id=1827668368398750557
+N1  - 用于平台化、模块化方案的案例。
+ER  -
+
+TY  - ELEC
+TI  - ISO 3691-4
+AU  - ISO
+T2  - International Organization for Standardization
+PY  - 2020
+UR  - https://www.iso.org/standard/70203.html
+N1  - 移动机器人安全相关标准。
+ER  -
+
+TY  - ELEC
+TI  - ISO 10218-1 / ISO 10218-2
+AU  - ISO
+T2  - International Organization for Standardization
+PY  - 2025
+UR  - https://www.iso.org/standard/73922.html
+N1  - 工业机器人和机器人系统安全相关标准。
+ER  -
+
+TY  - ELEC
+TI  - ISO/TS 15066
+AU  - ISO
+T2  - International Organization for Standardization
+PY  - 2016
+UR  - https://www.iso.org/standard/62996.html
+N1  - 协作机器人安全相关标准。
+ER  -
+

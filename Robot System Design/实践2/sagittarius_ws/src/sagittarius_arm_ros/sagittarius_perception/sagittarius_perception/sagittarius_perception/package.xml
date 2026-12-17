@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>sagittarius_perception</name>
+  <version>0.0.0</version>
+  <description>The sagittarius_perception package</description>
+  <maintainer email="hi@nxrobo.com">litian.zhuang</maintainer>
+  <license>BSD</license>
+  <author email="litian.zhuang@nxrobo.com">litian.zhuang</author>
+
+  <!-- The *depend tags are used to specify dependencies -->
+  <!-- Dependencies can be catkin packages or system dependencies -->
+  <buildtool_depend>catkin</buildtool_depend>
+  <build_depend>sagittarius_perception_modules</build_depend>
+  <build_depend>sdk_sagittarius_arm</build_depend>
+  <build_depend>realsense2_camera</build_depend>
+  <build_export_depend>sagittarius_perception_modules</build_export_depend>
+  <build_export_depend>sdk_sagittarius_arm</build_export_depend>
+  <build_export_depend>realsense2_camera</build_export_depend>
+  <exec_depend>sagittarius_perception_modules</exec_depend>
+  <exec_depend>sdk_sagittarius_arm</exec_depend>
+  <exec_depend>realsense2_camera</exec_depend>
+
+  <!-- The export tag contains other, unspecified, tags -->
+  <export>
+    <!-- Other tools can request additional information be placed here -->
+
+  </export>
+</package>

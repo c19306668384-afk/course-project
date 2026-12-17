@@ -1,0 +1,79 @@
+<launch>
+  <arg name="robot_name" default="sgr532"/>
+  <arg name="robot_model" default="$(arg robot_name)"/>
+  <arg name="base_frame" default="$(arg robot_name)/base_link"/>
+  <arg name="start_robot_stack" default="true"/>
+  <arg name="show_rviz" default="true"/>
+  <arg name="start_turn_action_server" default="false"/>
+  <arg name="trajectory_execution_duration_scaling" default="2.0"/>
+  <arg name="trajectory_goal_duration_margin" default="2.0"/>
+  <arg name="camera_type" default="d435"/>
+  <arg name="camera_frame" default="camera_link"/>
+  <arg name="publish_static_camera_tf" default="false"/>
+  <arg name="camera_tf_x" default="0.0504495"/>
+  <arg name="camera_tf_y" default="0.0175"/>
+  <arg name="camera_tf_z" default="0.5292"/>
+  <arg name="camera_tf_yaw" default="0.0"/>
+  <arg name="camera_tf_pitch" default="1.0471975512"/>
+  <arg name="camera_tf_roll" default="0.0"/>
+  <arg name="lidar_type" default="3iroboticslidar2"/>
+  <arg name="config_file" default="$(find spark_vision_grasp)/config/vision_grasp.yaml"/>
+  <arg name="color_order" default=""/>
+  <arg name="place_order" default=""/>
+  <arg name="vision_only" default="false"/>
+  <arg name="depth_position_only" default="false"/>
+  <arg name="single_grasp_test" default="false"/>
+  <arg name="test_color" default=""/>
+  <arg name="test_position" default="1"/>
+  <arg name="placement_fixed_frame" default="odom"/>
+
+  <include file="$(find sagittarius_moveit)/launch/sgr532_moveit_in_spark.launch"
+           if="$(arg start_robot_stack)">
+    <arg name="robot_name" value="$(arg robot_name)"/>
+    <arg name="robot_model" value="$(arg robot_model)"/>
+    <arg name="use_rviz" value="$(arg show_rviz)"/>
+    <arg name="allowed_execution_duration_scaling"
+         value="$(arg trajectory_execution_duration_scaling)"/>
+    <arg name="allowed_goal_duration_margin"
+         value="$(arg trajectory_goal_duration_margin)"/>
+  </include>
+
+  <include file="$(find spark_bringup)/launch/driver_bringup.launch"
+           if="$(arg start_robot_stack)">
+    <arg name="camera_type_tel" value="$(arg camera_type)"/>
+    <arg name="lidar_type_tel" value="$(arg lidar_type)"/>
+    <arg name="enable_arm_tel" value="yes"/>
+    <arg name="arm_type_tel" value="sagittarius_arm"/>
+  </include>
+
+  <!-- Disabled by default: replace all six values with measured extrinsics
+       and ensure no other node already publishes this base-to-camera edge. -->
+  <node pkg="tf2_ros" type="static_transform_publisher"
+        name="base_to_camera_static_tf"
+        args="$(arg camera_tf_x) $(arg camera_tf_y) $(arg camera_tf_z) $(arg camera_tf_yaw) $(arg camera_tf_pitch) $(arg camera_tf_roll) $(arg base_frame) $(arg camera_frame)"
+        if="$(arg publish_static_camera_tf)"/>
+
+  <node pkg="b_turnbody_node" type="b_turnbody_actionlib"
+        name="b_turnbody_actionlib" output="screen"
+        if="$(arg start_turn_action_server)">
+    <param name="angular_p" value="0.0308"/>
+    <param name="angular_i" value="0.0"/>
+    <param name="max_rotation_vel" value="1.0"/>
+    <param name="min_rotation_vel" value="0.50"/>
+    <param name="dead_degree" value="3.0"/>
+  </node>
+
+  <node pkg="spark_vision_grasp" type="vision_grasp_node.py"
+        name="vision_grasp_node" ns="$(arg robot_name)" output="screen">
+    <rosparam command="load" file="$(arg config_file)"/>
+    <param name="base_frame" value="$(arg base_frame)"/>
+    <param name="placement_fixed_frame" value="$(arg placement_fixed_frame)"/>
+    <param name="color_order" value="$(arg color_order)"/>
+    <param name="place_order" value="$(arg place_order)"/>
+    <param name="vision_only" value="$(arg vision_only)"/>
+    <param name="depth_position_only" value="$(arg depth_position_only)"/>
+    <param name="single_grasp_test" value="$(arg single_grasp_test)"/>
+    <param name="test_color" value="$(arg test_color)"/>
+    <param name="test_position" value="$(arg test_position)"/>
+  </node>
+</launch>
