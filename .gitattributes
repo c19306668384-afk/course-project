@@ -5,3 +5,16 @@ Conputer_basics/ispace/data/venv/Lib/site-packages/tensorflow/python/_pywrap_ten
 robot_basis/陈丽婷、刘娅逸、王睿.zip filter=lfs diff=lfs merge=lfs -text
 robot_basis/陈丽婷、刘娅逸、王睿/项目期末汇报PPT.pptx filter=lfs diff=lfs merge=lfs -text
 量化工程分析/简单几何的漂浮稳定性.docx filter=lfs diff=lfs merge=lfs -text
+
+# 本次新增：D:/course 四个课程文件夹的大文件
+"Business and Marketing/用户研究/用户访谈/视频/S001.mp4" filter=lfs diff=lfs merge=lfs -text
+"Business and Marketing/用户研究/用户访谈/视频/S005.mp4" filter=lfs diff=lfs merge=lfs -text
+"System Control and Optimization/LIFTOFF/Liftoff_Data/level10" filter=lfs diff=lfs merge=lfs -text
+"System Control and Optimization/LIFTOFF/Liftoff_Data/level11" filter=lfs diff=lfs merge=lfs -text
+"System Control and Optimization/LIFTOFF/Liftoff_Data/level3" filter=lfs diff=lfs merge=lfs -text
+"System Control and Optimization/LIFTOFF/Liftoff_Data/resources.assets" filter=lfs diff=lfs merge=lfs -text
+"System Control and Optimization/LIFTOFF/Liftoff_Data/sharedassets11.assets" filter=lfs diff=lfs merge=lfs -text
+"System Control and Optimization/LIFTOFF/Liftoff_Data/sharedassets12.assets" filter=lfs diff=lfs merge=lfs -text
+"System Control and Optimization/LIFTOFF/Liftoff_Data/sharedassets3.assets" filter=lfs diff=lfs merge=lfs -text
+"System Control and Optimization/LIFTOFF/Liftoff_Data/sharedassets4.assets" filter=lfs diff=lfs merge=lfs -text
+"System Control and Optimization/LIFTOFF/Liftoff_Data/sharedassets5.assets" filter=lfs diff=lfs merge=lfs -text
