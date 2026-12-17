@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(pandoc \"《何以为深——南头古城青年租户的融入与坚守》课程结课汇报.docx\" -t markdown --wrap=none -o \"课程结课汇报_extracted.md\")",
-      "Bash(pandoc \"《让\\\\\"深漂\\\\\"惬意的栖居在古城里》主题摄影集 \\(2\\).docx\" -t markdown --wrap=none -o \"主题摄影集_extracted.md\")"
-    ]
-  }
-}
