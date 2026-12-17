@@ -1,0 +1,110 @@
+<Slide style={{
+    position: 'relative',
+    overflow: 'hidden',
+    backgroundColor: '#FFFFFF',
+    width: 1280,
+    height: 720
+}}>
+    {/* template-source: slides/13.slide */}
+    {/* 形状 */}
+    <Shape id="00005f"  preset="rect" background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} style={{ position: 'absolute', left: 0, top: -1, width: 1282, height: 723, background: '#FFFFFF' }} />
+    {/* 文本框 */}
+    <Shape id="00007b"  preset="rect" prstGeom={{"prst":5}} style={{ position: 'absolute', left: 1218, top: 50, width: 427, height: 39 }} />
+
+    {/* 分组 */}
+    <Box id="000084" style={{ position: 'absolute', left: 0, top: 14, width: 870, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+      {/* 分组 */}
+      <Box id="00007e" style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+        {/* 形状 */}
+        <Shape id="00007c"  preset="rect" background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+          {"pPr":{"algn":2},"egTextRun":[
+            {"r":{"t":"市场分析","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+          ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+        ]}} style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+        {/* 形状 */}
+        <Shape id="00007d"  rotate={270} background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":4}} style={{ position: 'absolute', left: 126, top: 11, width: 38, height: 16, background: '#FFFFFF' }} />
+      </Box>
+
+      {/* 形状 */}
+      <Shape id="00007f"  adjustValues={[41.114]} background={{"color":"#FF6900"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"用户调研","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 142, top: 0, width: 154, height: 38, background: '#FF6900', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000080"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"竞品分析","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 285, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000081"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"产品定义","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 428, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000082"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"设计实现","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 571, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000083"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"营销策划","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 715, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    </Box>
+
+    {/* 形状 */}
+    <Shape id="000085"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+      {"pPr":{"algn":2},"egTextRun":[
+        {"r":{"t":"财务预测","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+    ]}} style={{ position: 'absolute', left: 860, top: 15, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    {/* 形状 */}
+    <Shape id="000138"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"2-1 用户画像分析","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"B45309"}}},"lang":"zh-CN","altLang":"en-US","sz":2800,"b":true,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{ position: 'absolute', left: 0, top: 63, width: 1152, height: 66, display: 'flex' }} />
+
+    {/* 连接线 */}
+    <Connector
+      id="000139"
+      type="line"
+      style={{ position: 'absolute', left: 104, top: 123, width: 1073, height: 0, stroke: '#DCDADA', strokeWidth: 1 }}
+    />
+
+    {/* 形状 */}
+    <Shape id="00013a"  preset="rect" ln={{"egLineFillProperties":{"noFill":true},"w":0}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"1V+3W 画像｜人群A＝自己扛族(b层主体)，人群B＝已自管者(a层次要)","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"404040"}}},"lang":"zh-CN","altLang":"en-US","sz":1600,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{ position: 'absolute', left: 104, top: 139, width: 1074, height: 27, display: 'flex', justifyContent: 'center' }} />
+
+    {/* 形状 */}
+    <Shape id="00013b"  preset="rect" ln={{"egLineFillProperties":{"noFill":true},"w":0}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"lIns":0,"tIns":0,"rIns":0,"bIns":0,"noAutofit":true},"lstStyle":{"defPPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1200,"b":false}},"lvl1pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1200,"b":false}},"lvl2pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1200,"b":false}},"lvl3pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1200,"b":false}},"lvl4pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1200,"b":false}},"lvl5pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1200,"b":false}},"lvl6pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1200,"b":false}},"lvl7pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1200,"b":false}},"lvl8pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1200,"b":false}},"lvl9pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1200,"b":false}}},"p":[
+      {"egTextRun":[
+        {"r":{"t":"聚类依据：［共同需求／情境］    每格写共性，并用编号标注差异，避免把同龄人直接视为一类。","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"sz":1200,"b":false,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"sz":1200,"b":false}}
+    ]}} style={{ position: 'absolute', left: 104, top: 175, width: 1074, height: 27, display: 'flex', justifyContent: 'center' }} />
+
+    {/* 表格 109 */}
+
+    {/* 形状 */}
+
+    {/* 形状 */}
+    <Shape id="SRCPAD" preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"数据来源：[3]《主要用户分析》§0/§1.6；[2] 问卷；[4]《产品定义 FINAL v1.3》§2","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"8C8C8C"}}},"lang":"zh-CN","altLang":"en-US","sz":1000,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{position:'absolute',left:119,top:680,width:1070,height:38}} />
+    <Table id="t13" style={{position:'absolute',left:119,top:208,width:1072,height:390}} defaultTextStyle={{fontSize:8.5,fontFamily:'微软雅黑',color:'#404040'}} defaultParagraphStyle={{textAlign:1,lineHeight:1.15}} cells={[
+      [{ text: "画像维度", textStyle: { fontSize: 9.0, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } },{ text: "提炼要点", textStyle: { fontSize: 9.0, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } },{ text: "人群A：自己扛族（b层·主体）", textStyle: { fontSize: 9.0, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } },{ text: "人群B：已自管者（a层·次要）", textStyle: { fontSize: 9.0, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } }],
+      [{ text: "Who 身份", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "年龄/职业/居住", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "25–40岁都市久坐上班族(≥6h/天)、独居或合租、非规律运动型；自买自用", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "有长期自管习惯的慢性痛者(S004,43岁办公室职员)；自买自用", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "When 情境", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "阶段/触发", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "身体刚报警、未形成自管习惯的起步期；睡前/久坐间隙反复不适", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "已自管一年多、跨过起步期；想起来就用、一周三次", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }],
+      [{ text: "疼痛基础", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "部位/就医", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "颈肩腰反复不适；就医经历不限定(S005-L37/L84)；医院有效但难持续", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "肩颈背痛两年，医院排除器质性、膏药无效(S004-L21/33)", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "Values 取舍", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "优先/牺牲", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "不想被当病人、想自己把小事搞定；搞不定直接放弃而非求助(S005-L99)", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "明确\"没有治疗只有缓解\"(S004-L45)，要\"我在管自己\"的秩序感", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }],
+      [{ text: "Why 动因", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "为何买/缺口", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "买\"今天这件事我自己处理掉了\"的确定感；旧办法仍解决不了判断/单人/效果确认", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "泡沫轴/膏药不够，买电刺激+热敷；缺口是久置后突然用会\"电击流\"(S004-L77)", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "能力限制", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "独立操作门槛", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "单人搞不定是准入门槛：需人帮46.7%、一个人弄不了放弃93.3%；档位跨度大", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "能独立用但追求精确参数，对\"自动\"不信任(S001-L144)", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }]
+    ]} />
+
+    <Shape id="n13" preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"人群定义：自己扛族在身体刚报警时，希望独自、当场确认地把不适缓解下去，但受限于不敢判断、单人搞不定、效果说不清。","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"1D4ED8"}}},"lang":"zh-CN","altLang":"en-US","sz":1100,"b":true,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{position:'absolute',left:119,top:608,width:1072,height:30}} />
+
+    <Shape id="n13b" preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"证据：S001–S005 逐字转写 + 问卷A(125)/B(15)。聚类不代表市场占比，未证实标待验证。","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"lang":"zh-CN","altLang":"en-US","sz":1050,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{position:'absolute',left:119,top:642,width:1072,height:30}} />
+</Slide>

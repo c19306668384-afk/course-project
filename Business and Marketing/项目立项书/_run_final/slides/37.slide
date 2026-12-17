@@ -1,0 +1,110 @@
+<Slide style={{
+    position: 'relative',
+    overflow: 'hidden',
+    backgroundColor: '#FFFFFF',
+    width: 1280,
+    height: 720
+}}>
+    {/* template-source: slides/37.slide */}
+    {/* 形状 */}
+    <Shape id="00005f"  preset="rect" background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} style={{ position: 'absolute', left: 0, top: -1, width: 1282, height: 723, background: '#FFFFFF' }} />
+    {/* 分组 */}
+    <Box id="0000ac" style={{ position: 'absolute', left: 0, top: 14, width: 870, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+      {/* 分组 */}
+      <Box id="0000a6" style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+        {/* 形状 */}
+        <Shape id="0000a4"  preset="rect" background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+          {"pPr":{"algn":2},"egTextRun":[
+            {"r":{"t":"市场分析","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+          ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+        ]}} style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+        {/* 形状 */}
+        <Shape id="0000a5"  rotate={270} background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":4}} style={{ position: 'absolute', left: 126, top: 11, width: 38, height: 16, background: '#FFFFFF' }} />
+      </Box>
+
+      {/* 形状 */}
+      <Shape id="0000a7"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"用户调研","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 142, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="0000a8"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"竞品分析","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 285, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="0000a9"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"产品定义","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 428, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="0000aa"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"设计实现","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 571, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="0000ab"  adjustValues={[41.114]} background={{"color":"#FF6900"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"营销策划","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 715, top: 0, width: 154, height: 38, background: '#FF6900', display: 'flex', justifyContent: 'center' }} />
+    </Box>
+
+    {/* 形状 */}
+    <Shape id="0000ad"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+      {"pPr":{"algn":2},"egTextRun":[
+        {"r":{"t":"财务预测","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+    ]}} style={{ position: 'absolute', left: 860, top: 15, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    {/* 形状 */}
+    <Shape id="0001d3"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"7-1 研发预算表","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"B45309"}}},"lang":"zh-CN","altLang":"en-US","sz":2800,"b":true,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{ position: 'absolute', left: 0, top: 63, width: 1152, height: 66, display: 'flex' }} />
+
+    {/* 形状 */}
+
+    {/* 形状 */}
+
+    {/* 文本框 */}
+    <Shape id="0001d6"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"产品硬件出厂成本与研发费用分解｜⚠ 规划假设，须按实际重算","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"404040"}}},"lang":"zh-CN","altLang":"en-US","sz":1600,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{ position: 'absolute', left: 119, top: 116, width: 1040, height: 44, display: 'flex' }} />
+
+    {/* 表格 3 */}
+
+    {/* 表格 5 */}
+    <Shape id="SRCPAD" preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"测算逻辑：目标定价199–499元，毛利率需留足渠道费用(18%–53%)，出厂价倒推BOM上限。保持消费级定位、不申报二类证；但需预留 GB/T 4706.10-2024 带来的成本上涨(约40%)。所有金额均为规划假设，非既成数据。","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"8C8C8C"}}},"lang":"zh-CN","altLang":"en-US","sz":1000,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{position:'absolute',left:119,top:680,width:1070,height:38}} />
+    <Shape id="l37t" preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"表1 · 出厂成本 BOM（示例测算）","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"B45309"}}},"lang":"zh-CN","altLang":"en-US","sz":1250,"b":true,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{position:'absolute',left:119,top:168,width:500,height:26}} />
+
+    <Table id="t37a" style={{position:'absolute',left:119,top:198,width:500,height:420}} defaultTextStyle={{fontSize:9.0,fontFamily:'微软雅黑',color:'#404040'}} defaultParagraphStyle={{textAlign:1,lineHeight:1.15}} cells={[
+      [{ text: "配件名称", textStyle: { fontSize: 9.5, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } },{ text: "生产费用(元·示例)", textStyle: { fontSize: 9.5, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } }],
+      [{ text: "柔性颈环主体", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "28", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "电极/接触组件", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "12", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }],
+      [{ text: "控制主板", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "35", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "电池", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "18", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }],
+      [{ text: "发热膜(热敷)", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "9", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "按键/显示", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "7", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }],
+      [{ text: "导线与接口", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "5", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "包材(彩盒)", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "8", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }],
+      [{ text: "加工组装费", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "15", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }]
+    ]} />
+
+    <Shape id="r37t" preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"表2 · 研发费用（示例测算）","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"1D4ED8"}}},"lang":"zh-CN","altLang":"en-US","sz":1250,"b":true,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{position:'absolute',left:640,top:168,width:550,height:26}} />
+
+    <Table id="t37b" style={{position:'absolute',left:640,top:198,width:550,height:420}} defaultTextStyle={{fontSize:8.5,fontFamily:'微软雅黑',color:'#404040'}} defaultParagraphStyle={{textAlign:1,lineHeight:1.15}} cells={[
+      [{ text: "费用类别", textStyle: { fontSize: 9.0, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } },{ text: "金额(万元·示例)", textStyle: { fontSize: 9.0, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } },{ text: "明细", textStyle: { fontSize: 9.0, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } }],
+      [{ text: "ID设计费", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "8", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "造型/CMF/三视图", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "功能手板", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "6", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "3轮打样", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }],
+      [{ text: "模具费", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "25", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "主体+配件模", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "认证费用", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "5", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "消费级安规(非二类证)", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }],
+      [{ text: "专利费用", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "3", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "实用新型×3", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "差旅费用", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "2", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "供应商/工厂", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }],
+      [{ text: "质量管控", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "4", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "可靠性测试", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "其他(竞品购买)", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "1", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "8款对标机", textStyle: { fontSize: 8.5, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }]
+    ]} />
+</Slide>

@@ -1,0 +1,97 @@
+<Slide style={{
+    position: 'relative',
+    overflow: 'hidden',
+    backgroundColor: '#FFFFFF',
+    width: 1280,
+    height: 720
+}}>
+    {/* template-source: slides/19.slide */}
+    {/* 形状 */}
+    <Shape id="00005f"  preset="rect" background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} style={{ position: 'absolute', left: 0, top: -1, width: 1282, height: 723, background: '#FFFFFF' }} />
+    {/* 分组 */}
+    <Box id="00008e" style={{ position: 'absolute', left: 0, top: 14, width: 870, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+      {/* 分组 */}
+      <Box id="000088" style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+        {/* 形状 */}
+        <Shape id="000086"  preset="rect" background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+          {"pPr":{"algn":2},"egTextRun":[
+            {"r":{"t":"市场分析","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+          ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+        ]}} style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+        {/* 形状 */}
+        <Shape id="000087"  rotate={270} background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":4}} style={{ position: 'absolute', left: 126, top: 11, width: 38, height: 16, background: '#FFFFFF' }} />
+      </Box>
+
+      {/* 形状 */}
+      <Shape id="000089"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"用户调研","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 142, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="00008a"  adjustValues={[41.114]} background={{"color":"#FF6900"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"竞品分析","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 285, top: 0, width: 154, height: 38, background: '#FF6900', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="00008b"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"产品定义","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 428, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="00008c"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"设计实现","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 571, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="00008d"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"营销策划","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 715, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    </Box>
+
+    {/* 形状 */}
+    <Shape id="00008f"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+      {"pPr":{"algn":2},"egTextRun":[
+        {"r":{"t":"财务预测","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+    ]}} style={{ position: 'absolute', left: 860, top: 15, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    {/* 表格 3 (Box layout - has merged cells) */}
+    
+
+    {/* 文本框 */}
+    <Shape id="000177"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"5 款逐项对照｜正向反馈没有一条夸\"力度大\"，全部奖励\"低打扰、能并行、每天用\"","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"404040"}}},"lang":"zh-CN","altLang":"en-US","sz":1600,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{ position: 'absolute', left: 458, top: 80, width: 822, height: 40, display: 'flex' }} />
+
+    {/* 文本框 */}
+    <Shape id="000178"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"数据来源：[5]《主要竞争者分析》§2；[7]《颈部专项用户研究再分析》§6.3","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"8C8C8C"}}},"lang":"zh-CN","altLang":"en-US","sz":1050,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{ position: 'absolute', left: 119, top: 682, width: 1060, height: 30, display: 'flex' }} />
+
+    {/* 图片 */}
+
+    {/* 图片 */}
+
+    {/* 图片 */}
+
+    {/* 图片 */}
+
+    {/* 图片 */}
+
+    {/* 形状 */}
+    <Shape id="00017e"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"3-3 竞品体验对比分析","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"B45309"}}},"lang":"zh-CN","altLang":"en-US","sz":2800,"b":true,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{ position: 'absolute', left: 0, top: 63, width: 1152, height: 66, display: 'flex' }} />
+    <Table id="t19" style={{position:'absolute',left:119,top:170,width:1072,height:420}} defaultTextStyle={{fontSize:9.0,fontFamily:'微软雅黑',color:'#404040'}} defaultParagraphStyle={{textAlign:1,lineHeight:1.15}} cells={[
+      [{ text: "维度", textStyle: { fontSize: 9.5, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } },{ text: "SKG K5-3", textStyle: { fontSize: 9.5, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } },{ text: "京造 K5", textStyle: { fontSize: 9.5, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } },{ text: "iPerMove 6688", textStyle: { fontSize: 9.5, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } },{ text: "MOLIWEI sox1-1", textStyle: { fontSize: 9.5, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } },{ text: "SKG H5", textStyle: { fontSize: 9.5, bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#4874CB' } } }],
+      [{ text: "优点跟进", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "品牌+中频专业感；8款唯一禁忌提示", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "90万+销量即信任锚；无耗材；语音播报", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "\"跑完10km放松、可干别的事\"(F34)", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "低价+19档+热敷+多部位", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "背戴解放双手；大面积热敷；可拆洗；10万+", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }],
+      [{ text: "痛点解决", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "9档毫无反应直接退；11档没反应过会电到(F03/F04)", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "纯脉冲无实感；档位无记忆每次重调", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "贴片需他人帮+凝胶耗材；把\"不针扎\"当卖点反证针扎是通病", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "\"智商税……两三次一撕就跳下来、没啥感觉\"", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } },{ text: "约1.35kg偏重；力度不可调；低头卡不住(F26)", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#F3F6FB' } } }],
+      [{ text: "其他要素", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#E8EEF8' } } },{ text: "¥514有专业感期待；体感两极分化", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "低价段品牌失灵(飞利浦¥125仅100+)", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "场景绑定跑步恢复，正向浓度最高", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "贴片式国内未被品牌化", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } },{ text: "物理销量霸主，但没有\"剂量可见\"概念", textStyle: { fontSize: 9.0, color: '#404040' }, paragraphStyle: { textAlign: 1 }, cellStyle: { background: { color: '#FFFFFF' } } }]
+    ]} />
+
+    <Shape id="n19" preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"egTextRun":[{"r":{"t":"结论：品类正向奖励的是\"低打扰、能并行、每天用\"——直接支撑我们的轻角色与\"可确定性交付\"。","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"B45309"}}},"lang":"zh-CN","altLang":"en-US","sz":1250,"b":true,"ea":{"typeface":"微软雅黑"},"latin":{"typeface":"微软雅黑"}}}}]}]}} style={{position:'absolute',left:119,top:604,width:1072,height:48}} />
+</Slide>

@@ -1,0 +1,656 @@
+<Slide style={{
+    position: 'relative',
+    overflow: 'hidden',
+    backgroundColor: '#FFFFFF',
+    width: 1280,
+    height: 720
+}}>
+    {/* template-source: slides/39.slide */}
+    {/* 形状 */}
+    <Shape id="00005f"  preset="rect" background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} style={{ position: 'absolute', left: 0, top: -1, width: 1282, height: 723, background: '#FFFFFF' }} />
+    {/* 分组 */}
+    <Box id="0000ac" style={{ position: 'absolute', left: 0, top: 14, width: 870, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+      {/* 分组 */}
+      <Box id="0000a6" style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+        {/* 形状 */}
+        <Shape id="0000a4"  preset="rect" background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+          {"pPr":{"algn":2},"egTextRun":[
+            {"r":{"t":"市场分析","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+          ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+        ]}} style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+        {/* 形状 */}
+        <Shape id="0000a5"  rotate={270} background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":4}} style={{ position: 'absolute', left: 126, top: 11, width: 38, height: 16, background: '#FFFFFF' }} />
+      </Box>
+
+      {/* 形状 */}
+      <Shape id="0000a7"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"用户调研","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 142, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="0000a8"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"竞品分析","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 285, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="0000a9"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"产品定义","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 428, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="0000aa"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"设计实现","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 571, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="0000ab"  adjustValues={[41.114]} background={{"color":"#FF6900"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"营销策划","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 715, top: 0, width: 154, height: 38, background: '#FF6900', display: 'flex', justifyContent: 'center' }} />
+    </Box>
+
+    {/* 形状 */}
+    <Shape id="0000ad"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+      {"pPr":{"algn":2},"egTextRun":[
+        {"r":{"t":"财务预测","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1800}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+    ]}} style={{ position: 'absolute', left: 860, top: 15, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    {/* 形状 */}
+    <Shape id="0001e9"  preset="rect" prstGeom={{"prst":5}} txBody={{"p":[
+      {"egTextRun":[
+        {"r":{"t":"7-3 销售预估表","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"en-US","altLang":"zh-CN","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"sz":2800,"b":true}}
+    ]}} style={{ position: 'absolute', left: 0, top: 63, width: 1152, height: 66, display: 'flex' }} />
+
+    {/* 形状 */}
+    <Shape id="0001ea"  adjustValues={[41.114]} background={{"color":"#FF6900"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+      {"pPr":{"algn":2},"egTextRun":[
+        {"r":{"t":"财务预测","rPr":{"lang":"zh-CN","altLang":"en-US","solidFill":{"egColorChoice":{"srgbClr":{"val":"FFFFFF"}}},"latin":{"typeface":"Segoe UI"},"ea":{"typeface":"思源黑体 CN"},"cs":{"typeface":"+mn-cs"},"sz":1800}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+    ]}} style={{ position: 'absolute', left: 860, top: 15, width: 154, height: 38, background: '#FF6900', display: 'flex', justifyContent: 'center' }} />
+
+    {/* 形状 */}
+    <Shape id="0001eb"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+      {"pPr":{"algn":2},"egTextRun":[
+        {"r":{"t":"营销策划","rPr":{"lang":"zh-CN","altLang":"en-US","solidFill":{"egColorChoice":{"srgbClr":{"val":"FFFFFF"}}},"latin":{"typeface":"Segoe UI"},"ea":{"typeface":"思源黑体 CN"},"cs":{"typeface":"+mn-cs"},"sz":1800}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+    ]}} style={{ position: 'absolute', left: 716, top: 14, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+    {/* 表格 7 (Box layout - has merged cells) */}
+    <Box id="0001ec" style={{ position: 'absolute', display: 'flex', left: 104, top: 495, width: 1011, height: 204 }}>
+        {/* Row 1 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 13 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>销售预测</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'center', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>首年销量</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>Total</Text>
+          </Box>
+        </Box>
+        {/* Row 2 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 12 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年7月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年8月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年9月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年10月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年11月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年12月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年1月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年2月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年3月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年4月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年5月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年6月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>合计</Text>
+          </Box>
+        </Box>
+        {/* Row 3 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 12 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>Amazon CA</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>100</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>200</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>500</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>900</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>1200</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>1200</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>100</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>200</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>400</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>500</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>600</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>800</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>6700</Text>
+          </Box>
+        </Box>
+        {/* Row 4 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 12 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>Amazon US</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>300</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>900</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>1500</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>3000</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>5000</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>5000</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>300</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>400</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>800</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>1000</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>1200</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>1800</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>21200</Text>
+          </Box>
+        </Box>
+        {/* Row 5 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 12 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>Walmart</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>100</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>180</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>200</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>250</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>600</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>300</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>100</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>150</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>200</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>250</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>250</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>300</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2880</Text>
+          </Box>
+        </Box>
+        {/* Row 6 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 12 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>独立站</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>90</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>270</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>450</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>900</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>1500</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>1500</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>90</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>120</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>240</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>300</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>360</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>540</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>6360</Text>
+          </Box>
+        </Box>
+        {/* Row 7 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 12 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>合计</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>590</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>1550</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2650</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>5050</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>8300</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>8000</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>590</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>870</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>1640</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2050</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2410</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>3440</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>37140</Text>
+          </Box>
+        </Box>
+        {/* Row 8 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 13 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>财务预测</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+        </Box>
+        {/* Row 9 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 13 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年7月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年8月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年9月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年10月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年11月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2025年12月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年1月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年2月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年3月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年4月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年5月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>2026年6月</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>合计</Text>
+          </Box>
+        </Box>
+        {/* Row 10 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 12 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>销售额/万</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>59.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>155.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>265.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>505.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>830.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>800.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>59.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>87.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>164.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>205.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>241.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>344.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>3714.00 </Text>
+          </Box>
+        </Box>
+        {/* Row 11 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 12 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>利润/万</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>11.80 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>31.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>53.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>101.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>166.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>160.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>11.80 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>17.40 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>32.80 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>41.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>48.20 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>68.80 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>742.80 </Text>
+          </Box>
+        </Box>
+        {/* Row 12 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 12 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+        </Box>
+        {/* Row 13 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 13 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>出厂价</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>¥300.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+        </Box>
+        {/* Row 14 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 13 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>零售价</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>¥1,000.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+        </Box>
+        {/* Row 15 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 13 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>销售费用（广告、平台、物流）</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>¥500.00 </Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+        </Box>
+        {/* Row 16 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 13 }}>
+          <Box style={{ padding: 8, flex: '0 0 123px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>利润</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 57px', border: '1px solid #E0E0E0', textAlign: 'right', fontSize: 9.33, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>20%</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 64px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 61px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 56px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 69px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 65px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 58px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 101px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+          <Box style={{ padding: 8, flex: '0 0 103px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24 }} />
+        </Box>
+    </Box>
+
+    {/* 图表 8 (barChart) */}
+    <Chart id="0001ed" style={{ position: 'absolute', left: 80, top: 151, width: 1042, height: 372 }} chartType="barChart" data={[
+      ['Category', 'Amazon CA', 'Amazon US', 'Walmart', '独立站', '合计'],
+      ['45839', 100, 300, 100, 90, 590],
+      ['45870', 200, 900, 180, 270, 1550],
+      ['45901', 500, 1500, 200, 450, 2650],
+      ['45931', 900, 3000, 250, 900, 5050],
+      ['45962', 1200, 5000, 600, 1500, 8300],
+      ['45992', 1200, 5000, 300, 1500, 8000],
+      ['46023', 100, 300, 100, 90, 590],
+      ['46054', 200, 400, 150, 120, 870],
+      ['46082', 400, 800, 200, 240, 1640],
+      ['46113', 500, 1000, 250, 300, 2050],
+      ['46143', 600, 1200, 250, 360, 2410],
+      ['46174', 800, 1800, 300, 540, 3440],
+    ]} title='销售预测与财务核算' showLegend={true} showDataLabels={true} grouping="clustered" barDirection="column" colors={['#4874CB', '#EE822F', '#F2BA02', '#75BD42', '#30C0B4']} background='transparent' legendColor="#595959" dataLabelColor="#404040" />
+
+    {/* 图片 */}
+    <Picture id="0001ee" src="assets/D8170B22D13F76AA2448B668D391017FD78D6BA5940CBBB207E1197FE7CE3854.emf" style={{ position: "absolute", left: 1165, top: 349, width: 96, height: 81 }} objectFit="fill" prstGeom={{"avLst":{},"prst":5}} />
+</Slide>
