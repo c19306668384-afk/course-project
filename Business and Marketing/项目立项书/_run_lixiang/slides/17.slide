@@ -1,0 +1,91 @@
+<Slide style={{
+    position: 'relative',
+    overflow: 'hidden',
+    backgroundColor: '#FFFFFF',
+    width: 1280,
+    height: 720
+}}>
+    {/* template-source: slides/17.slide */}
+    {/* 形状 */}
+    <Shape id="00005f"  preset="rect" background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} style={{ position: 'absolute', left: 0, top: -1, width: 1282, height: 723, background: '#FFFFFF' }} />
+    {/* 分组 */}
+    <Box id="00008e" style={{ position: 'absolute', left: 0, top: 14, width: 870, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+      {/* 分组 */}
+      <Box id="000088" style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+        {/* 形状 */}
+        <Shape id="000086"  preset="rect" background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+          {"pPr":{"algn":2},"egTextRun":[
+            {"r":{"t":"市场分析","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+          ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+        ]}} style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+        {/* 形状 */}
+        <Shape id="000087"  rotate={270} background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":4}} style={{ position: 'absolute', left: 126, top: 11, width: 38, height: 16, background: '#FFFFFF' }} />
+      </Box>
+
+      {/* 形状 */}
+      <Shape id="000089"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"用户调研","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 142, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="00008a"  adjustValues={[41.114]} background={{"color":"#FF6900"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"竞品分析","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 285, top: 0, width: 154, height: 38, background: '#FF6900', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="00008b"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"产品定义","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 428, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="00008c"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"设计实现","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 571, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="00008d"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"营销","rPr":{"lang":"zh-CN","altLang":"en-US"}}},
+          {"r":{"t":"策划","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 715, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    </Box>
+
+    {/* 形状 */}
+    <Shape id="00008f"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+      {"pPr":{"algn":2},"egTextRun":[
+        {"r":{"t":"财务","rPr":{"lang":"zh-CN","altLang":"en-US"}}},
+        {"r":{"t":"预测","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+    ]}} style={{ position: 'absolute', left: 860, top: 15, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    {/* 形状 */}
+    <Shape id="00014d"  preset="rect" prstGeom={{"prst":5}} txBody={{"p":[
+      {"egTextRun":[
+        {"r":{"t":"3-1 ","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"en-US","altLang":"zh-CN","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}},
+        {"r":{"t":"竞争品牌矩阵（深度","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"zh-CN","altLang":"en-US","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}},
+        {"r":{"t":"分析）","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"zh-CN","altLang":"en-US","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"zh-CN","altLang":"en-US","sz":2800,"b":true}}
+    ]}} style={{ position: 'absolute', left: 0, top: 63, width: 1152, height: 66, display: 'flex' }} />
+
+    {/* 文本框 */}
+    <Shape id="00014e"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false,"spAutoFit":true},"p":[
+      {"pPr":{"lnSpc":{"spcPct":{"val":130000}},"buFont":{"typeface":"Arial","panose":"020B0604020202020204","pitchFamily":34,"charset":0},"buChar":{"charKeyword":"•"},"marL":285750,"indent":-285750,"fontAlgn":1},"egTextRun":[
+        {"r":{"t":"竞争品牌矩阵","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1600,"solidFill":{"egColorChoice":{"srgbClr":{"val":"000000"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US","sz":1600}}
+    ]}} style={{ position: 'absolute', left: 137, top: 116, width: 1006, height: 40, display: 'flex' }} />
+
+    {/* 文本框 */}
+    <Shape id="00014f"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"pPr":{},"egTextRun":[{"r":{"t":"数据来源：主要竞争者分析 §3/§5（招股书/证券日报、天猫榜单、凤凰网、券商研报）；项目内竞品参数总表","rPr":{"sz":950,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]}]}}  style={{ position: 'absolute', left: 114, top: 681, width: 1060, height: 32, display: 'flex' }} />
+
+    {/* 形状 */}
+    <Shape id="NEWCONTENT" preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"pPr":{},"egTextRun":[{"r":{"t":"品牌阵营（8 款竞品 + 联网补充）","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"阵营          品牌/产品                    价格      核心打法                      销量证据","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"直接(脉冲)    SKG K5-3 尊贵款              ¥514      4000Hz 中频技术叙事、8款唯一禁忌提示  淘宝1万+","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"             京东京造 K5                  ¥127      低价+无耗材+语音                京东90万+","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"             飞利浦 PPM5311N              ¥125      国际品牌(皮肤侦测△渠道自述)      淘宝100+","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"             iPerMove 6688               ¥534      运动恢复场景、180+方案           淘宝2000+","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"             MOLIWEI sox1-1              ¥146      低价+19档+多部位贴片             淘宝3000+","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"间接(物理)    SKG H5 / 康佳A8 / N6mini     ¥80–541   揉捏/筋膜枪/穿戴免手扶          淘宝10万+/10万+/2万+","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"新锐         妙界 MOJE                    ¥378–416  200–500性价比物理揉捏+内容投放   R3累计20万台","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"品牌格局：SKG 颈椎/腰椎按摩器销售额份额 30.5%(第一)、智能舒缓穿戴 GMV 21.6%(第一)","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"低价段品牌失灵：飞利浦 ¥125 仅100+ vs 京造 K5 ¥127 90万+（价差¥2，销量差三个数量级）","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"★ 定位空位：8 款集体缺失“接触质量检测确证 0 / 禁忌提示仅1款 / 脉冲组单人可及最高△”","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]}]}} style={{ position: 'absolute', left: 119, top: 174, width: 1072, height: 440, display: 'flex' }} />
+</Slide>

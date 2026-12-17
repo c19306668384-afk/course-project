@@ -1,0 +1,95 @@
+<Slide style={{
+    position: 'relative',
+    overflow: 'hidden',
+    backgroundColor: '#FFFFFF',
+    width: 1280,
+    height: 720
+}}>
+    {/* template-source: slides/09.slide */}
+    {/* 形状 */}
+    <Shape id="00005f"  preset="rect" background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} style={{ position: 'absolute', left: 0, top: -1, width: 1282, height: 723, background: '#FFFFFF' }} />
+    {/* 形状 */}
+    <Shape id="000070"  preset="rect" background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} style={{ position: 'absolute', left: 9, top: 0, width: 1282, height: 723, background: '#FFFFFF' }} />
+
+    {/* 分组 */}
+    <Box id="000079" style={{ position: 'absolute', left: 0, top: 14, width: 870, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+      {/* 分组 */}
+      <Box id="000073" style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+        {/* 形状 */}
+        <Shape id="000071"  preset="rect" background={{"color":"#FF6900"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+          {"pPr":{"algn":2},"egTextRun":[
+            {"r":{"t":"市场分析","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+          ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+        ]}} style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 38, background: '#FF6900', display: 'flex', justifyContent: 'center' }} />
+
+        {/* 形状 */}
+        <Shape id="000072"  rotate={270} background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":4}} style={{ position: 'absolute', left: 126, top: 11, width: 38, height: 16, background: '#FFFFFF' }} />
+      </Box>
+
+      {/* 形状 */}
+      <Shape id="000074"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"用户调研","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 142, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000075"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"竞品分析","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 285, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000076"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"产品定义","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 428, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000077"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"设计实现","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 571, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000078"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"营销","rPr":{"lang":"zh-CN","altLang":"en-US"}}},
+          {"r":{"t":"策划","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 715, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    </Box>
+
+    {/* 形状 */}
+    <Shape id="00007a"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+      {"pPr":{"algn":2},"egTextRun":[
+        {"r":{"t":"财务","rPr":{"lang":"zh-CN","altLang":"en-US"}}},
+        {"r":{"t":"预测","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+    ]}} style={{ position: 'absolute', left: 860, top: 15, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    {/* 形状 */}
+    <Shape id="00011b"  preset="rect" prstGeom={{"prst":5}} txBody={{"p":[
+      {"egTextRun":[
+        {"r":{"t":"1-4 ","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"en-US","altLang":"zh-CN","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}},
+        {"r":{"t":"品类","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"zh-CN","altLang":"en-US","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}},
+        {"r":{"t":"竞争分析","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"zh-CN","altLang":"en-US","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"sz":2800,"b":true}}
+    ]}} style={{ position: 'absolute', left: 37, top: 63, width: 1152, height: 66, display: 'flex' }} />
+
+    {/* 文本框 */}
+    <Shape id="00011c"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false,"spAutoFit":true},"p":[
+      {"pPr":{"lnSpc":{"spcPct":{"val":130000}},"buFont":{"typeface":"Arial","panose":"020B0604020202020204","pitchFamily":34,"charset":0},"buChar":{"charKeyword":"•"},"marL":285750,"indent":-285750,"fontAlgn":1},"egTextRun":[
+        {"r":{"t":"品类主要竞争","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1600,"solidFill":{"egColorChoice":{"srgbClr":{"val":"000000"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}},
+        {"r":{"t":"者分析","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1600,"solidFill":{"egColorChoice":{"srgbClr":{"val":"000000"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US","sz":1600}}
+    ]}} style={{ position: 'absolute', left: 137, top: 116, width: 1006, height: 43, display: 'flex' }} />
+
+    {/* 文本框 */}
+    <Shape id="00011d"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"pPr":{},"egTextRun":[{"r":{"t":"数据来源：主要竞争者分析(8款全指标，2026-12-08联网交叉验证)；项目内竞品参数总表；7份一手评论表","rPr":{"sz":980,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]}]}}  style={{ position: 'absolute', left: 114, top: 681, width: 1060, height: 32, display: 'flex' }} />
+
+    {/* 表格 3 */}
+    <Shape id="NEWCONTENT" preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"wrap":"square"},"p":[{"pPr":{},"egTextRun":[{"r":{"t":"这个货架被三种力量夹住，参数早已不是差异点","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"力量            代表                       价格      核心打法","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"低价锚         京造K5 / 康佳A8 / MOLIWEI   ¥80–146   极致低价+销量证据，拉低价格锚","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"品牌+形态混战   SKG K5-3 / iPerMove / N6mini ¥514–541 中频技术叙事 / 运动细分 / 物理穿戴","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"内容空档       妙界 MOJE                  ¥200–500  “单品+内容”快速吃掉中间带","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"8 款竞品在三个维度上集体为 0 或接近 0（=我们的定位空位）","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"  · 接触质量检测：8 款中确证 0 款","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"  · 禁忌提示：仅 SKG K5-3 一款（8 款唯一）","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"  · 单人可及：脉冲组最高只有 △（颈挂仅覆盖颈部），两个 ✔ 全在物理穿戴组","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"竞争坐标：CR5 仅约 33%、相关企业超 3000 家，份额本身不构成壁垒","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]},{"pPr":{},"egTextRun":[{"r":{"t":"真正的壁垒是渠道效率与合规资质；差异化应占“安全可见+接触自检+禁忌前置”","rPr":{"sz":1040,"lang":"zh-CN","altLang":"en-US","ea":{"typeface":"微软雅黑"}}}}]}]}} style={{ position: 'absolute', left: 119, top: 174, width: 1072, height: 470, display: 'flex' }} />
+</Slide>

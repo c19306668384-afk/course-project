@@ -1,0 +1,181 @@
+<Slide style={{
+    position: 'relative',
+    overflow: 'hidden',
+    backgroundColor: '#FFFFFF',
+    width: 1280,
+    height: 720
+}}>
+    {/* template-source: slides/15.slide */}
+    {/* 形状 */}
+    <Shape id="00005f"  preset="rect" background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} style={{ position: 'absolute', left: 0, top: -1, width: 1282, height: 723, background: '#FFFFFF' }} />
+    {/* 文本框 */}
+    <Shape id="00007b"  preset="rect" prstGeom={{"prst":5}} style={{ position: 'absolute', left: 1218, top: 50, width: 427, height: 39 }} />
+
+    {/* 分组 */}
+    <Box id="000084" style={{ position: 'absolute', left: 0, top: 14, width: 870, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+      {/* 分组 */}
+      <Box id="00007e" style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+        {/* 形状 */}
+        <Shape id="00007c"  preset="rect" background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+          {"pPr":{"algn":2},"egTextRun":[
+            {"r":{"t":"市场分析","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+          ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+        ]}} style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+        {/* 形状 */}
+        <Shape id="00007d"  rotate={270} background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":4}} style={{ position: 'absolute', left: 126, top: 11, width: 38, height: 16, background: '#FFFFFF' }} />
+      </Box>
+
+      {/* 形状 */}
+      <Shape id="00007f"  adjustValues={[41.114]} background={{"color":"#FF6900"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"用户调研","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 142, top: 0, width: 154, height: 38, background: '#FF6900', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000080"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"竞品分析","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 285, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000081"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"产品定义","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 428, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000082"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"设计实现","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 571, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000083"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"营销","rPr":{"lang":"zh-CN","altLang":"en-US"}}},
+          {"r":{"t":"策划","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 715, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    </Box>
+
+    {/* 形状 */}
+    <Shape id="000085"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+      {"pPr":{"algn":2},"egTextRun":[
+        {"r":{"t":"财务","rPr":{"lang":"zh-CN","altLang":"en-US"}}},
+        {"r":{"t":"预测","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+    ]}} style={{ position: 'absolute', left: 860, top: 15, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    {/* 形状 */}
+    <Shape id="000144"  preset="rect" prstGeom={{"prst":5}} txBody={{"p":[
+      {"egTextRun":[
+        {"r":{"t":"2-3 KANO模型","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"en-US","altLang":"zh-CN","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"sz":2800,"b":true}}
+    ]}} style={{ position: 'absolute', left: 0, top: 63, width: 1152, height: 66, display: 'flex' }} />
+
+    {/* 连接线 */}
+    <Connector
+      id="000145"
+      type="line"
+      style={{ position: 'absolute', left: 104, top: 123, width: 1073, height: 0, stroke: '#DCDADA', strokeWidth: 1 }}
+    />
+
+    {/* 形状 */}
+    <Shape id="000146"  preset="rect" ln={{"egLineFillProperties":{"noFill":true},"w":0}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"lIns":0,"tIns":0,"rIns":0,"bIns":0,"noAutofit":true},"lstStyle":{"defPPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":false}},"lvl1pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":false}},"lvl2pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":false}},"lvl3pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":false}},"lvl4pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":false}},"lvl5pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":false}},"lvl6pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":false}},"lvl7pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":false}},"lvl8pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":false}},"lvl9pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":false}}},"p":[
+      {"egTextRun":[
+        {"r":{"t":"家用中频脉冲理疗仪。目标人群：［聚类名称］    每类保留1项，将真实证据与产品判断对应。","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"sz":1275,"b":false,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"sz":1275,"b":false}}
+    ]}} style={{ position: 'absolute', left: 104, top: 145, width: 1074, height: 28, display: 'flex', justifyContent: 'center' }} />
+
+    {/* 表格 104 */}
+    <Table id="000147" style={{ position: 'absolute', left: 104, top: 202, width: 1074, height: 401 }} defaultTextStyle={{ fontSize: 17, fontFamily: '微软雅黑', color: '#808080' }} defaultParagraphStyle={{ textAlign: 'left' }} cells={[
+      [
+        { text: '期望属性', textStyle: { fontSize: 19, bold: true, color: '#FFFFFF' }, paragraphStyle: { textAlign: 'center' }, cellStyle: { background: { color: '#2683C6' }, border: { left: { width: 1, color: '#D9D9D9' }, right: { width: 1, color: '#D9D9D9' }, top: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: '魅力属性', textStyle: { fontSize: 19, bold: true, color: '#FFFFFF' }, paragraphStyle: { textAlign: 'center' }, cellStyle: { background: { color: '#2683C6' }, border: { right: { width: 1, color: '#D9D9D9' }, top: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: '必备属性', textStyle: { fontSize: 19, bold: true, color: '#FFFFFF' }, paragraphStyle: { textAlign: 'center' }, cellStyle: { background: { color: '#2683C6' }, border: { right: { width: 1, color: '#D9D9D9' }, top: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: '无差异属性', textStyle: { fontSize: 19, bold: true, color: '#FFFFFF' }, paragraphStyle: { textAlign: 'center' }, cellStyle: { background: { color: '#2683C6' }, border: { right: { width: 1, color: '#D9D9D9' }, top: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: '反向属性', textStyle: { fontSize: 19, bold: true, color: '#FFFFFF' }, paragraphStyle: { textAlign: 'center' }, cellStyle: { background: { color: '#2683C6' }, border: { right: { width: 1, color: '#D9D9D9' }, top: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+      ],
+      [
+        { text: `越好越满意
+优先投入`, cellStyle: { background: { color: '#FFFFFF' }, border: { left: { width: 1, color: '#D9D9D9' }, right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `超出预期会惊喜
+选择性投入`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `没有就不接受
+先守住底线`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `有无都不太在意
+不值得卷`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `具备或做过头减分
+应避免`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+      ],
+      [
+        { text: `用户需求／证据
+［想改善什么］
+［现有表现的不足］
+［原话／行为＋编号］`, cellStyle: { background: { color: '#FFFFFF' }, border: { left: { width: 1, color: '#D9D9D9' }, right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `用户需求／证据
+［未主动期待什么］
+［出现后为何加分］
+［原话／反应＋编号］`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `用户需求／证据
+［默认必须具备什么］
+［缺失会如何反应］
+［经历／行为＋编号］`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `用户需求／证据
+［对什么不太在意］
+［有无都无影响的证据］
+［原话／行为＋编号］`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `用户需求／证据
+［排斥什么或何种程度］
+［为何产生负面感受］
+［原话／经历＋编号］`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+      ],
+      [
+        { text: `具体卖点／产品表达
+［需要提升的表现］
+［让用户获得的价值］
+［如何验证改进］`, cellStyle: { background: { color: '#FFFFFF' }, border: { left: { width: 1, color: '#D9D9D9' }, right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `具体卖点／产品表达
+［超出预期的体验］
+［让用户获得的惊喜］
+［适用情境与边界］`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `产品底线／基础表达
+［必须具备的能力］
+［基本标准与保障］
+［需清楚告知什么］`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `产品判断／资源取舍
+［不优先投入的功能］
+［维持基础／暂不做］
+此类不作为核心卖点`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+        { text: `产品判断／设计约束
+［避免的设计或表达］
+［做到何处应停止］
+［如何减少负面体验］`, cellStyle: { background: { color: '#FFFFFF' }, border: { right: { width: 1, color: '#D9D9D9' }, bottom: { width: 1, color: '#D9D9D9' } } } },
+      ],
+    ]} />
+
+    {/* 形状 */}
+    <Shape id="000148"  preset="rect" ln={{"egLineFillProperties":{"noFill":true},"w":0}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"lIns":0,"tIns":0,"rIns":0,"bIns":0,"noAutofit":true},"lstStyle":{"defPPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1350,"b":true}},"lvl1pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1350,"b":true}},"lvl2pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1350,"b":true}},"lvl3pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1350,"b":true}},"lvl4pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1350,"b":true}},"lvl5pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1350,"b":true}},"lvl6pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1350,"b":true}},"lvl7pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1350,"b":true}},"lvl8pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1350,"b":true}},"lvl9pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1350,"b":true}}},"p":[
+      {"egTextRun":[
+        {"r":{"t":"产品资源分配结论：先保障［必备］，重点提升［期望］，选择投入［魅力］；","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"sz":1350,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"sz":1350,"b":true}}
+    ]}} style={{ position: 'absolute', left: 104, top: 621, width: 1074, height: 29, display: 'flex', justifyContent: 'center' }} />
+
+    {/* 形状 */}
+    <Shape id="000149"  preset="rect" ln={{"egLineFillProperties":{"noFill":true},"w":0}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"lIns":0,"tIns":0,"rIns":0,"bIns":0,"noAutofit":true},"lstStyle":{"defPPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":true}},"lvl1pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":true}},"lvl2pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":true}},"lvl3pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":true}},"lvl4pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":true}},"lvl5pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":true}},"lvl6pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":true}},"lvl7pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":true}},"lvl8pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":true}},"lvl9pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1275,"b":true}}},"p":[
+      {"egTextRun":[
+        {"r":{"t":"减少［无差异］投入，避免［反向］。对应本项目最优先的产品定义是：［一句话判断］。","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"sz":1275,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"2683C6"}}},"sz":1275,"b":true}}
+    ]}} style={{ position: 'absolute', left: 104, top: 652, width: 1074, height: 27, display: 'flex', justifyContent: 'center' }} />
+
+    {/* 形状 */}
+    <Shape id="00014a"  preset="rect" ln={{"egLineFillProperties":{"noFill":true},"w":0}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"lIns":0,"tIns":0,"rIns":0,"bIns":0,"noAutofit":true},"lstStyle":{"defPPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1125,"b":false}},"lvl1pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1125,"b":false}},"lvl2pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1125,"b":false}},"lvl3pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1125,"b":false}},"lvl4pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1125,"b":false}},"lvl5pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1125,"b":false}},"lvl6pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1125,"b":false}},"lvl7pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1125,"b":false}},"lvl8pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1125,"b":false}},"lvl9pPr":{"defRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"sz":1125,"b":false}}},"p":[
+      {"egTextRun":[
+        {"r":{"t":"五类均需检视。证据不足填“待验证”；7–8人深访用于形成分类假设，不等同于KANO量化结论。","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"sz":1125,"b":false,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"808080"}}},"sz":1125,"b":false}}
+    ]}} style={{ position: 'absolute', left: 104, top: 686, width: 1074, height: 22, display: 'flex', justifyContent: 'center' }} />
+</Slide>

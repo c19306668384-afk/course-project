@@ -1,0 +1,214 @@
+<Slide style={{
+    position: 'relative',
+    overflow: 'hidden',
+    backgroundColor: '#FFFFFF',
+    width: 1280,
+    height: 720
+}}>
+    {/* template-source: slides/21.slide */}
+    {/* 形状 */}
+    <Shape id="00005f"  preset="rect" background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} style={{ position: 'absolute', left: 0, top: -1, width: 1282, height: 723, background: '#FFFFFF' }} />
+    {/* 分组 */}
+    <Box id="000098" style={{ position: 'absolute', left: 0, top: 14, width: 870, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+      {/* 分组 */}
+      <Box id="000092" style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 39, transform: 'scale(1.0001, 1.0001)' }}>
+        {/* 形状 */}
+        <Shape id="000090"  preset="rect" background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+          {"pPr":{"algn":2},"egTextRun":[
+            {"r":{"t":"市场分析","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+          ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+        ]}} style={{ position: 'absolute', left: 0, top: 0, width: 153, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+        {/* 形状 */}
+        <Shape id="000091"  rotate={270} background={{"color":"#FFFFFF"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"prst":4}} style={{ position: 'absolute', left: 126, top: 11, width: 38, height: 16, background: '#FFFFFF' }} />
+      </Box>
+
+      {/* 形状 */}
+      <Shape id="000093"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"用户调研","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 142, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000094"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"竞品分析","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 285, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000095"  adjustValues={[41.114]} background={{"color":"#FF6900"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"产品定义","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 428, top: 0, width: 154, height: 38, background: '#FF6900', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000096"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"设计实现","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 571, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+
+      {/* 形状 */}
+      <Shape id="000097"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+        {"pPr":{"algn":2},"egTextRun":[
+          {"r":{"t":"营销","rPr":{"lang":"zh-CN","altLang":"en-US"}}},
+          {"r":{"t":"策划","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+        ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+      ]}} style={{ position: 'absolute', left: 715, top: 0, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    </Box>
+
+    {/* 形状 */}
+    <Shape id="000099"  adjustValues={[41.114]} background={{"color":"#F8CDAC"}} ln={{"egLineFillProperties":{"noFill":true}}} prstGeom={{"avLst":{"gd":[{"name":"adj","fmla":"val 41114"}]},"prst":7}} txBody={{"bodyPr":{"rtlCol":false},"p":[
+      {"pPr":{"algn":2},"egTextRun":[
+        {"r":{"t":"财务","rPr":{"lang":"zh-CN","altLang":"en-US"}}},
+        {"r":{"t":"预测","rPr":{"lang":"zh-CN","altLang":"en-US"}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US"}}
+    ]}} style={{ position: 'absolute', left: 860, top: 15, width: 154, height: 38, background: '#F8CDAC', display: 'flex', justifyContent: 'center' }} />
+    {/* 形状 */}
+    <Shape id="000182"  preset="rect" prstGeom={{"prst":5}} txBody={{"p":[
+      {"egTextRun":[
+        {"r":{"t":"4-1 ","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"en-US","altLang":"zh-CN","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}},
+        {"r":{"t":"产品需求分级","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"zh-CN","altLang":"en-US","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}},
+        {"r":{"t":"——","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"en-US","altLang":"zh-CN","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}},
+        {"r":{"t":"技术货架映射表","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"lang":"zh-CN","altLang":"en-US","sz":2800,"b":true,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"FF6900"}}},"sz":2800,"b":true}}
+    ]}} style={{ position: 'absolute', left: 0, top: 63, width: 1152, height: 66, display: 'flex' }} />
+
+    {/* 文本框 */}
+    <Shape id="000183"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false,"spAutoFit":true},"p":[
+      {"pPr":{"lnSpc":{"spcPct":{"val":130000}},"buFont":{"typeface":"Arial","panose":"020B0604020202020204","pitchFamily":34,"charset":0},"buChar":{"charKeyword":"•"},"marL":285750,"indent":-285750,"fontAlgn":1},"egTextRun":[
+        {"r":{"t":"产品需求分级","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1600,"solidFill":{"egColorChoice":{"srgbClr":{"val":"000000"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}},
+        {"r":{"t":"——","rPr":{"lang":"en-US","altLang":"zh-CN","sz":1600,"solidFill":{"egColorChoice":{"srgbClr":{"val":"000000"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}},
+        {"r":{"t":"技术货架映射表","rPr":{"lang":"zh-CN","altLang":"en-US","sz":1600,"solidFill":{"egColorChoice":{"srgbClr":{"val":"000000"}}},"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"lang":"zh-CN","altLang":"en-US","sz":1600}}
+    ]}} style={{ position: 'absolute', left: 137, top: 116, width: 1006, height: 40, display: 'flex' }} />
+
+    {/* 文本框 */}
+    <Shape id="000184"  preset="rect" prstGeom={{"prst":5}} txBody={{"bodyPr":{"rtlCol":false,"spAutoFit":true},"p":[
+      {"egTextRun":[
+        {"r":{"t":"数据来源：","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"000000","egColorTransform":[{"alpha":{"val":21000}}]}}},"lang":"zh-CN","altLang":"en-US","sz":1400,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}},
+        {"r":{"t":"xxxxxxx","rPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"000000","egColorTransform":[{"alpha":{"val":21000}}]}}},"lang":"en-US","altLang":"zh-CN","sz":1400,"latin":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"ea":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122},"cs":{"typeface":"微软雅黑","panose":"020B0503020204020204","charset":-122}}}}
+      ],"endParaRPr":{"solidFill":{"egColorChoice":{"srgbClr":{"val":"000000","egColorTransform":[{"alpha":{"val":21000}}]}}},"lang":"en-US","altLang":"zh-CN","sz":1400}}
+    ]}} style={{ position: 'absolute', left: 454, top: 610, width: 384, height: 32, display: 'flex' }} />
+
+    {/* 表格 2 (Box layout - has merged cells) */}
+    <Box id="000185" style={{ position: 'absolute', display: 'flex', left: 153, top: 173, width: 973, height: 443 }}>
+        {/* Row 1 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 40 }}>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#FFFFFF', fontFamily: 'Segoe UI' }}>
+            <Text>需求等级</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#FFFFFF', fontFamily: 'Segoe UI' }}>
+            <Text>需求项目</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#FFFFFF', fontFamily: 'Segoe UI' }}>
+            <Text>创新方向</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#FFFFFF', fontFamily: 'Segoe UI' }}>
+            <Text>技术方案</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#FFFFFF', fontFamily: 'Segoe UI' }}>
+            <Text>备注</Text>
+          </Box>
+        </Box>
+        {/* Row 2 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 64 }}>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', textAlign: 'center', fontSize: 24, fontWeight: 'bold', color: '#E54C5E', fontFamily: 'Segoe UI' }}>
+            <Text>S级</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>需求S1</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>创新策略</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>方案1
+方案2</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24 }} />
+        </Box>
+        {/* Row 3 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 64 }}>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>需求S1</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>创新策略</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>方案1
+方案2</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24 }} />
+        </Box>
+        {/* Row 4 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 64 }}>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', textAlign: 'center', fontSize: 24, fontWeight: 'bold', color: '#EE822F', fontFamily: 'Segoe UI' }}>
+            <Text>A级</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>需求A1</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI', lineHeight: 1 }}>
+            <Text>创新策略</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>方案1
+方案2</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24 }} />
+        </Box>
+        {/* Row 5 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 64 }}>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>需求A2</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI', lineHeight: 1 }}>
+            <Text>创新策略</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>方案1
+方案2</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24 }} />
+        </Box>
+        {/* Row 6 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 64 }}>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', textAlign: 'center', fontSize: 24, fontWeight: 'bold', color: '#75BD42', fontFamily: 'Segoe UI' }}>
+            <Text>B级别</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>需求B1</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI', lineHeight: 1 }}>
+            <Text>创新策略</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>方案1
+方案2</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24 }} />
+        </Box>
+        {/* Row 7 */}
+        <Box style={{ display: 'flex', flexDirection: 'row', height: 64 }}>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0' }} />
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>需求B2</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', textAlign: 'left', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI', lineHeight: 1 }}>
+            <Text>创新策略</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24, color: '#000000', fontFamily: 'Segoe UI' }}>
+            <Text>方案1
+方案2</Text>
+          </Box>
+          <Box style={{ padding: 8, flex: '0 0 195px', border: '1px solid #E0E0E0', fontSize: 24 }} />
+        </Box>
+    </Box>
+</Slide>
