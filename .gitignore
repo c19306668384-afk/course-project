@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+# IDE
+.idea/
+*.iml
+# 编译产物
+*.o
+*.a
+# Office / 系统临时文件
+~$*
+*.bak
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+._*
