@@ -2,7 +2,7 @@
 
 > 课程资料归档仓库。按课程分文件夹存放，每个文件夹对应一门课程，保留课件、实验代码、作业、项目文档与汇报材料。
 
-**作者**：陈丽婷｜学生 · 产品经理方向
+**作者**：｜学生 · 产品经理方向
 **在线作品集**：https://chenliting-portfolio.app.workbuddy.host/?sharecode=L57DNC6WJH
 **配套仓库**：[personal-project](https://github.com/c19306668384-afk/personal-project)
 
@@ -143,7 +143,7 @@ course-project/
 
 ## 使用说明
 
-- 超过 100MB 的 6 个大文件（共约 3GB）通过 Git LFS 存储，clone 后需安装 Git LFS 并执行 `git lfs pull` 获取完整文件。
+- 已清理软件安装包、厂商 SDK 驱动、编译产物、原始访谈录音/视频与第三方资料，只保留报告、代码与成果文件。
 - 上传时已排除 `.pyc` 缓存、Office 锁文件、依赖目录等临时文件。
 - 配套的个人产品仓库：[personal-project](https://github.com/c19306668384-afk/personal-project)。
 
