@@ -1,9 +1,22 @@
 # course-project
 
-课程资料归档仓库。按课程分文件夹存放，每个文件夹对应一门课程，保留课件、实验代码、作业、项目文档与汇报材料。
+> 课程资料归档仓库。按课程分文件夹存放，每个文件夹对应一门课程，保留课件、实验代码、作业、项目文档与汇报材料。
 
 **作者**：陈丽婷｜学生 · 产品经理方向
 **在线作品集**：https://chenliting-portfolio.app.workbuddy.host/?sharecode=L57DNC6WJH
+**配套仓库**：[personal-project](https://github.com/c19306668384-afk/personal-project)
+
+**能力标签**：`用户研究` `竞品分析` `产品定义` `Vue 3` `Spring Boot` `STM32` `CAN 通信` `FreeRTOS` `ROS` `SLAM` `MoveIt` `PID` `MPC` `LabVIEW` `LMS 自适应滤波` `SolidWorks` `Python` `Git LFS`
+
+## 目录
+
+- [课程总览](#课程总览)
+- [仓库结构](#仓库结构)
+- [课程详情](#课程详情)
+- [使用说明](#使用说明)
+- [相关链接](#相关链接)
+
+---
 
 ## 课程总览
 
@@ -22,6 +35,29 @@
 | `Medical Device Design/` | 医疗器械设计 | 仿真资料 |
 | `Robot System Design/` | 机器人系统设计 | 智能复合机器人：视觉识别 + 抓取联动（ROS / MoveIt） |
 | `System Control and Optimization/` | 系统控制与优化 | 无人机 PID 姿态控制 + ego-planner + MPC 轨迹跟踪 |
+
+## 仓库结构
+
+```text
+course-project/
+├── README.md
+├── .gitattributes                       # Git LFS 规则
+├── Business and Marketing/              # 商业与市场
+├── Conputer_basics/                     # 计算机基础
+├── Emnedded/                            # 嵌入式系统
+├── Humanities and Society/              # 人文与社会
+├── Medical Device Design/               # 医疗器械设计
+├── Robot System Design/                 # 机器人系统设计
+├── Signals_and_Systems/                 # 信号与系统
+├── System Control and Optimization/     # 系统控制与优化
+├── quantifying engineering design/      # 量化工程设计
+├── robot_basis/                         # 移动机器人基础
+├── 三维建模与仿真/                      # 三维建模与仿真
+├── 工程原理/                            # 工程原理
+└── 量化工程分析/                        # 量化工程分析
+```
+
+---
 
 ## 课程详情
 
@@ -103,8 +139,15 @@
 
 **目录**：`matlab/`、`作业/`、`课程项目1/`、`课程项目2-无人机轨迹规划与跟踪/`、`课程项目2-模型参数辨识/`、`课程项目3_MPC/`、`课程项目3_simulink/`。
 
+---
+
 ## 使用说明
 
 - 超过 100MB 的 6 个大文件（共约 3GB）通过 Git LFS 存储，clone 后需安装 Git LFS 并执行 `git lfs pull` 获取完整文件。
 - 上传时已排除 `.pyc` 缓存、Office 锁文件、依赖目录等临时文件。
 - 配套的个人产品仓库：[personal-project](https://github.com/c19306668384-afk/personal-project)。
+
+## 相关链接
+
+- 在线作品集：https://chenliting-portfolio.app.workbuddy.host/?sharecode=L57DNC6WJH
+- 个人产品仓库：[personal-project](https://github.com/c19306668384-afk/personal-project)
