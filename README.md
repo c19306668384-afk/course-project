@@ -71,7 +71,7 @@ course-project/
 
 三轴机械臂制作：把"用遥控器控制三轴机械臂多种模式运动"这个目标拆成 4 阶段可执行路径 —— 控制板基础（GPIO / 中断 / PWM / 串口）→ CAN 通信一拖三（使能 / 零点 / 速度 / MIT / 位置-速度模式）→ 正逆运动学与轨迹规划 → Webots 仿真 + FreeRTOS；硬件并行 3D 建模打印。
 
-**目录**：`HAL/`、`STM32芯片原理手册/`、`Tool2.0/`、`matlab/`、`python/`、`solidworks/`、`webots/`、`串口/`、`嘉立创/`、`陈丽婷-240110018-嵌入式项目资料/`，含 Debug 笔记。
+**目录**：`HAL/`、`STM32芯片原理手册/`、`Tool2.0/`、`matlab/`、`python/`、`solidworks/`、`webots/`、`串口/`、`嘉立创/`、`嵌入式项目资料/`，含 Debug 笔记。
 
 ### 人文与社会（`Humanities and Society/`）
 
